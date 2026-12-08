@@ -18,10 +18,10 @@ Rules, applied to every `briefs/*/matrix/*.yaml` carrying a `cells` list:
   3. Every `matrix_run_id` on a cell matches the file's top-level
      `matrix_run_id` when the file declares one.
 
-When `jsonschema` is not installed the script falls back to checking the
-enums and required keys directly, so the gate still runs on a bare install.
+PyYAML is required to read the cell files. When `jsonschema` is not installed
+the script falls back to checking the enums and required keys directly.
 
-Exit codes: 0 OK, 1 violations found.
+Exit codes: 0 OK, 1 violations found or a required input or dependency is missing.
 """
 
 from __future__ import annotations
@@ -34,18 +34,6 @@ from typing import Any
 ROOT = Path(__file__).resolve().parents[1]
 SCHEMA_PATH = ROOT / "schemas" / "matrix_cell.schema.json"
 SEARCH_GLOB = "briefs/*/matrix/*.yaml"
-
-
-def load_yaml(path: Path) -> Any:
-    try:
-        import yaml  # type: ignore[import-not-found]
-    except ImportError:
-        print(
-            "validate_matrix_cells: pyyaml is required to read cell files; "
-            "install it or run this gate in CI"
-        )
-        raise SystemExit(0)
-    return yaml.safe_load(path.read_text(encoding="utf-8"))
 
 
 def fallback_check(cell: dict[str, Any], schema: dict[str, Any]) -> list[str]:
@@ -80,6 +68,13 @@ def main() -> int:
         print(f"validate_matrix_cells: {SCHEMA_PATH.name} missing; nothing to check against")
         return 1
 
+    try:
+        import yaml  # type: ignore[import-not-found]
+    except ImportError:
+        print("validate_matrix_cells: PyYAML is required to read cell files. "
+              "Install it with python -m pip install PyYAML.", file=sys.stderr)
+        return 1
+
     schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
     validator = None
     try:
@@ -94,7 +89,7 @@ def main() -> int:
     cells_checked = 0
 
     for path in sorted(ROOT.glob(SEARCH_GLOB)):
-        data = load_yaml(path)
+        data = yaml.safe_load(path.read_text(encoding="utf-8"))
         if not isinstance(data, dict):
             continue
         cells = data.get("cells")
