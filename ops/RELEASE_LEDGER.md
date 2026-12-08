@@ -336,3 +336,9 @@ Each entry has the shape:
     no live LLM re-execution is claimed
 - publication: pull request for branch CI and owner review; this record does not claim a deployment
   or email delivery.
+
+## 2026-12-08 — ae9373c publishes the five weekly briefs for W45 through W49
+
+The five issues cover the weeks ending November 6 through December 4. They draw on 35 daily Systems Briefs, four weekly GenAI digests and dated public primary sources. The November 13 digest was unavailable. Each issue records its sources, evidence and the observation that would change each of its three calls.
+
+Fifteen Python publication checks and the lint, typecheck, test and production build tasks passed on the content tree. The matrix validator checked 6,581 cells across 39 files. The five records under `ops/run-records/run-w{45..49}-20261208.json` reference commit `ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3`. Each corresponding artifact replay under `ops/replay-records/` returned equivalent.
