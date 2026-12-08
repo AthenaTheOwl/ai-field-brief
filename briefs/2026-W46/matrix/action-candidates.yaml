@@ -1,0 +1,69 @@
+matrix_run_id: MTRX-W46-which-runs-count
+profile_id: personal
+candidates:
+- cell_id: MTRX-W46-ADK-adoption_action
+  source_support:
+  - MTRX-W46-ADK-source_gist
+  - MTRX-W46-ADK-mechanism_extraction
+  - MTRX-W46-ADK-risk_and_caveats
+  surface: eval
+  test_plan: Use a local four-run fixture with three passes and one runner error. Check the final verdict twice,
+    once at the default limit and once with one crash allowed. Both reports should still account for four attempts.
+  success_metric: The four attempts give a failing case at zero allowed crashes and a passing case when one
+    is allowed, with all four outcomes visible.
+  expected_benefit: Publish attempts, completed judgments and passes as three integers.
+  risk: In the manual’s example, one crash is explicitly allowed. Default crash tolerance is zero. The observed
+    runs always give a 1.0 pass rate, while the final case verdict changes with the allowance.
+  disposition: prototype
+  rollback: Remove the fixture after restoring the prior summary renderer.
+  kill_criterion: Stop the release check if it has only the aggregate and cannot reconstruct the attempts.
+  scoring:
+    source_quality: 5
+    profile_relevance: 5
+    actionability: 5
+    penalties_total: 0
+    final_score: 20.0
+- cell_id: MTRX-W46-BU-adoption_action
+  source_support:
+  - MTRX-W46-BU-source_gist
+  - MTRX-W46-BU-mechanism_extraction
+  - MTRX-W46-BU-risk_and_caveats
+  surface: experiment
+  test_plan: Stage a matched comparison on saved, read-only browser tasks. Pin the model in both arms. Record
+    an outcome row for every attempt, including anything the judge cannot score.
+  success_metric: Per-task paired cost and time, with accepted outcomes and judged coverage on the same sheet.
+  expected_benefit: Put the exact model, browser and judging coverage beside a performance claim.
+  risk: The vendor ran its own suite and judge, with incomplete judging. The default gateway and reasoning configuration
+    were outside the comparison.
+  disposition: prototype
+  rollback: Keep the previous harness available under the same pinned model.
+  kill_criterion: Stop if the arms differ in model, permissions, task set or required browser state.
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 4.5
+    actionability: 4
+    penalties_total: 0
+    final_score: 17.5
+- cell_id: MTRX-W46-LEAN-adoption_action
+  source_support:
+  - MTRX-W46-LEAN-source_gist
+  - MTRX-W46-LEAN-mechanism_extraction
+  - MTRX-W46-LEAN-risk_and_caveats
+  surface: software-control-plane
+  test_plan: Pick one plain ledger rule, such as conservation of a transfer amount. Write a valid example and
+    a fictional posting that violates it. Have a second reader identify exactly which condition rejects the
+    latter.
+  success_metric: The specific violating example fails the named rule while the balanced example passes.
+  expected_benefit: Give the checker one input the stated rule requires it to refuse.
+  risk: The launch paper concerns a specific build and stated properties under trusted assumptions. A simple
+    ledger example is an editorial analogy and confers no formal guarantee.
+  disposition: prototype
+  rollback: Keep the pair as review examples while rewriting an overbroad or ambiguous rule.
+  kill_criterion: Hold the proposed gate if two reviewers cannot agree which legitimate transactions it should
+    accept.
+  scoring:
+    source_quality: 5
+    profile_relevance: 4
+    actionability: 4
+    penalties_total: 0
+    final_score: 17.6

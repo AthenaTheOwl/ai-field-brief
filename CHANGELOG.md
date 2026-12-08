@@ -5,6 +5,11 @@ go at the top.
 
 ## [Unreleased]
 
+### December 8, 2026
+
+- Published the five Friday issues from November 6 through December 4. The November 13 issue draws on seven daily briefs and dated public research. A separate weekly digest for that date could not be located.
+- The December 4 issue traces two costs that disappear inside a turn count or an eight-hour shift. Each issue links the evidence, source dates and proposed tests behind its conclusions.
+
 ### W43 and W44 issues
 
 - Add W43 (October 19–23, five signals, 18 cells) and W44 (October 24–30, six signals, 24 cells).

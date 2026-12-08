@@ -1,0 +1,80 @@
+matrix_run_id: MTRX-W48-what-matched
+profile_id: personal
+candidates:
+- cell_id: MTRX-W48-RUST-adoption_action
+  source_support:
+  - MTRX-W48-RUST-source_gist
+  - MTRX-W48-RUST-mechanism_extraction
+  - MTRX-W48-RUST-risk_and_caveats
+  surface: eval
+  proposed_action: Feed one recorded synthetic model stream through both versions of a parser. Compare the tool-call
+    arguments and usage events. Give the shadow a recording sink so the fixture can also assert exactly one customer-visible
+    charge.
+  test_plan: Feed one recorded synthetic model stream through both versions of a parser. Compare the tool-call arguments
+    and usage events. Give the shadow a recording sink so the fixture can also assert exactly one customer-visible
+    charge.
+  success_metric: First reproducible difference and zero duplicate writes in the fixture.
+  expected_benefit: Locate behavior changes without spending a second inference call on each comparison.
+  risk: The audit of the ported suite found more than 100 weakened assertions. Traffic also weights common inputs
+    more heavily than a test suite does. The early parity figure counts matching inputs in the sample. Replies had
+    a separate comparison, and the sample changed during the migration.
+  disposition: prototype
+  rollback: Disable the shadow and keep the current parser on the serving path.
+  kill_criterion: Stop if a shadow can bill or write to the customer-facing sink.
+  confidence: high
+  scoring:
+    source_quality: 5
+    profile_relevance: 5
+    actionability: 5
+    penalties_total: 0
+    final_score: 20.0
+- cell_id: MTRX-W48-LOSS-adoption_action
+  source_support:
+  - MTRX-W48-LOSS-source_gist
+  - MTRX-W48-LOSS-mechanism_extraction
+  - MTRX-W48-LOSS-risk_and_caveats
+  surface: observability
+  proposed_action: For the next model comparison, freeze a held-out task set, a tool budget and a pass condition.
+    Enter the provider’s loss result in its own column, with the corpus and dates. Count completed tasks in the next
+    column.
+  test_plan: For the next model comparison, freeze a held-out task set, a tool budget and a pass condition. Enter
+    the provider’s loss result in its own column, with the corpus and dates. Count completed tasks in the next column.
+  success_metric: Prospective change in held-out task completion under the same budget.
+  expected_benefit: Keep a provider trend from silently becoming a release criterion.
+  risk: One code corpus supplies the whole series. A steeper line does not identify which training change caused it
+    or how many more jobs an agent can finish. The as-of-Friday takeaway is that loss fell faster on this sample;
+    the fitted multiple is less stable.
+  disposition: prototype
+  rollback: Retain the current deployment and keep the proxy as a research note.
+  kill_criterion: Drop the proposed comparison if no paired downstream outcome can be measured.
+  confidence: medium
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 4
+    actionability: 4
+    penalties_total: 1
+    final_score: 15.8
+- cell_id: MTRX-W48-PATCH-adoption_action
+  source_support:
+  - MTRX-W48-PATCH-source_gist
+  - MTRX-W48-PATCH-mechanism_extraction
+  - MTRX-W48-PATCH-risk_and_caveats
+  surface: runtime-adapter
+  proposed_action: Capture create and update requests locally using dummy values. Pair the request assertions with
+    a stateful fixture. An update with no local values must leave an existing remote value alone.
+  test_plan: Capture create and update requests locally using dummy values. Pair the request assertions with a stateful
+    fixture. An update with no local values must leave an existing remote value alone.
+  success_metric: Expected field presence and expected final values in every fixture.
+  expected_benefit: Catch an update that changes stored values while every request still succeeds.
+  risk: The old request looked like a request to erase the values. It preserved them on the service described in the
+    patch. The release fixes what the client expresses. It reports no lost credentials.
+  disposition: prototype
+  rollback: Restore the previous client and discard the local fixture.
+  kill_criterion: Stop before any case would need real credentials or a live deployment.
+  confidence: high
+  scoring:
+    source_quality: 5
+    profile_relevance: 4.5
+    actionability: 5
+    penalties_total: 0
+    final_score: 19.3

@@ -1,0 +1,72 @@
+matrix_run_id: MTRX-W45-three-denominators
+profile_id: personal
+candidates:
+- cell_id: MTRX-W45-MOM-adoption_action
+  source_support:
+  - MTRX-W45-MOM-source_gist
+  - MTRX-W45-MOM-mechanism_extraction
+  - MTRX-W45-MOM-risk_and_caveats
+  surface: eval
+  test_plan: Give two QA setups the same seeded UI build and 30 minutes each. Blind the reviewer to the setup.
+    Keep unmatched reports in a separate review queue.
+  success_metric: Distinct seeded defects recovered per area and dollars per confirmed match.
+  expected_benefit: Keep the inventory of known faults alongside the invoice for finding them.
+  risk: Mo’s reported session spend and Codex’s list-price tokens plus estimated browser time use different
+    accounting inputs. Neither includes the E2B sandbox or grading. The benchmark author sells Mo, and unmatched
+    reports sit outside precision.
+  disposition: prototype
+  rollback: Retire the seeding fixture after the comparison.
+  kill_criterion: Stop when the seed labels have leaked to an agent or a reviewer cannot distinguish a match
+    from a new report.
+  scoring:
+    source_quality: 5
+    profile_relevance: 4.5
+    actionability: 4.5
+    penalties_total: 0
+    final_score: 18.8
+- cell_id: MTRX-W45-ROUTE-adoption_action
+  source_support:
+  - MTRX-W45-ROUTE-source_gist
+  - MTRX-W45-ROUTE-mechanism_extraction
+  - MTRX-W45-ROUTE-risk_and_caveats
+  surface: experiment
+  test_plan: Replay a frozen mix of short extractions and long, shared-prefix tasks through the current model
+    and a candidate router. Use identical expected answers and include the classifier charge.
+  success_metric: Total spend per correct answer, with accuracy and latency by task class.
+  expected_benefit: Put the cheapest single configuration that meets the quality bar on the same scorecard as
+    the router.
+  risk: The study used hand-labeled difficulty and one run on 50 short questions. Warm multi-turn prefixes were
+    outside the experiment.
+  disposition: prototype
+  rollback: Route all requests back to the fixed baseline.
+  kill_criterion: Drop the router if it misses a required answer or costs more on held-out traffic with equivalent
+    correctness.
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 4.5
+    actionability: 4
+    penalties_total: 0
+    final_score: 17.5
+- cell_id: MTRX-W45-THREAD-adoption_action
+  source_support:
+  - MTRX-W45-THREAD-source_gist
+  - MTRX-W45-THREAD-mechanism_extraction
+  - MTRX-W45-THREAD-risk_and_caveats
+  surface: runtime-adapter
+  test_plan: Use a synthetic two-turn transcript on an approved endpoint. Record request bytes, time to first
+    token and input tokens. Have a local stub return a thread-not-found error after the first turn and count
+    any repeated tool calls.
+  success_metric: Median first-token delay for uninterrupted sessions and zero repeated tool executions on replay.
+  expected_benefit: Test the long request that follows an idle gap as well as the small request that follows
+    a busy turn.
+  risk: The 35% median comes from Anthropic’s Claude Code cohort of long requests. It measures first-token delay,
+    not whole-run savings.
+  disposition: prototype
+  rollback: Send full histories using the ordinary request path.
+  kill_criterion: Stop if the client cannot reconstruct a prior result without repeating its side effect.
+  scoring:
+    source_quality: 5
+    profile_relevance: 4
+    actionability: 4.5
+    penalties_total: 0
+    final_score: 18.1

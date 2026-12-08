@@ -1,0 +1,509 @@
+matrix_run_id: MTRX-W47-context-on-demand
+profile_id: personal
+generated_at: '2026-12-08T14:18:02Z'
+schema_ref: schemas/matrix_cell.schema.json
+cells:
+- id: MTRX-W47-MEM-source_gist
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-mem
+  lens_id: source_gist
+  mode: extractive
+  content: On AppWorld’s 168-task normal split, gpt-oss-120b passed 39.9% unaided, 51.2% with all 199 guidelines,
+    and 55.4% with a selected set averaging about 29. The last score averages two runs. DeepSeek-V3.2 went from 79.8%
+    to 89.3% with all 191 of its guidelines.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: false
+  source_refs:
+  - uri: https://arxiv.org/html/2611.26361v1
+    quote_or_span: Measurement Setting, Figure 1, Table 2 and Insight 1
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-MEM-claims_and_bets
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-mem
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: A memory budget is a model-specific setting. The comparison on the normal split helps choose the next experiment.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://arxiv.org/html/2611.26361v1
+    quote_or_span: Measurement Setting, Figure 1, Table 2 and Insight 1
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-MEM-mechanism_extraction
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-mem
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: The agent writes lessons from its training and development runs. Similar lessons merge. At inference the
+    authors can include everything, or keep recurring lessons and retrieve others by task similarity. Each model wrote
+    its own notebook.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: false
+  source_refs:
+  - uri: https://arxiv.org/html/2611.26361v1
+    quote_or_span: Measurement Setting, Figure 1, Table 2 and Insight 1
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-MEM-risk_and_caveats
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-mem
+  lens_id: risk_and_caveats
+  mode: critique
+  content: The team compared configurations on the test split. Adjacent points on DeepSeek’s curve differed by only
+    a few tasks. This is evidence for testing the amount each model receives. It leaves the ideal count for another
+    workload open.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: false
+  source_refs:
+  - uri: https://arxiv.org/html/2611.26361v1
+    quote_or_span: Measurement Setting, Figure 1, Table 2 and Insight 1
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-MEM-reusable_pattern
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-mem
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Keep the notebook. Vary how much of it goes into the prompt.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://arxiv.org/html/2611.26361v1
+    quote_or_span: Measurement Setting, Figure 1, Table 2 and Insight 1
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-MEM-adoption_action
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-mem
+  lens_id: adoption_action
+  mode: synthetic
+  content: Freeze one notebook and compare three settings on tasks held back from mining and selection. Try no notes,
+    the full set and a retrieved subset. Repeat on the same model before trying a second.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://arxiv.org/html/2611.26361v1
+    quote_or_span: Measurement Setting, Figure 1, Table 2 and Insight 1
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-MEM-systems_thinking
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-mem
+  lens_id: systems_thinking
+  mode: synthetic
+  content: Recurring mistakes produce lessons. Consolidation reduces repeats. A selector controls which lessons the
+    model reads, and a task checker measures what it can still finish.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://arxiv.org/html/2611.26361v1
+    quote_or_span: Measurement Setting, Figure 1, Table 2 and Insight 1
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-MEM-transferable_principle
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-mem
+  lens_id: transferable_principle
+  mode: interpretive
+  content: Two models behind one routing rule can need different prompt budgets even when they serve the same application.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://arxiv.org/html/2611.26361v1
+    quote_or_span: Measurement Setting, Figure 1, Table 2 and Insight 1
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-MEM-falsification_test
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-mem
+  lens_id: falsification_test
+  mode: synthetic
+  content: If the full and selected notebooks produce the same held-out completion and spend across repeated runs,
+    a separate retrieval policy earns nothing on that route.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://arxiv.org/html/2611.26361v1
+    quote_or_span: Measurement Setting, Figure 1, Table 2 and Insight 1
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CAT-source_gist
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-cat
+  lens_id: source_gist
+  mode: extractive
+  content: Google put server-side Tool Retrieval into preview in the Interactions API. Mark a function for deferred
+    loading and Gemini initially sees its name and description. On a search by name, the API supplies the parameter
+    schema. The resulting function call appears in the same request.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: false
+  source_refs:
+  - uri: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+    quote_or_span: Server-side tool search example, interaction.steps, prefix caching and pricing
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CAT-claims_and_bets
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-cat
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: A deferred tool still needs to be discoverable by name and description.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+    quote_or_span: Server-side tool search example, interaction.steps, prefix caching and pricing
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CAT-mechanism_extraction
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-cat
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: Loading the schema late preserves the earlier prompt prefix. The search adds a fixed block of input, and
+    a loaded schema keeps counting as input in later turns. A tool the model eventually loads on every conversation
+    is a poor candidate for deferral.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: false
+  source_refs:
+  - uri: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+    quote_or_span: Server-side tool search example, interaction.steps, prefix caching and pricing
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CAT-risk_and_caveats
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-cat
+  lens_id: risk_and_caveats
+  mode: critique
+  content: The announcement describes the billing and request mechanics. Whether a particular catalog saves money
+    depends on which tools its users need and whether the model can tell two similar descriptions apart.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: false
+  source_refs:
+  - uri: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+    quote_or_span: Server-side tool search example, interaction.steps, prefix caching and pricing
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CAT-reusable_pattern
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-cat
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Leave common tools up front. Charge the long tail to the conversations that use it.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+    quote_or_span: Server-side tool search example, interaction.steps, prefix caching and pricing
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CAT-adoption_action
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-cat
+  lens_id: adoption_action
+  mode: synthetic
+  content: Replay requests that need two similarly named read-only tools. Keep the model and permitted catalog fixed.
+    Compare all schemas loaded up front with only the infrequent tools deferred, including the second turn in each
+    bill.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+    quote_or_span: Server-side tool search example, interaction.steps, prefix caching and pricing
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CAT-systems_thinking
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-cat
+  lens_id: systems_thinking
+  mode: synthetic
+  content: Names enter the prompt. A search adds the selected schema after the prefix. Later turns carry it. A mistaken
+    selection can therefore add to the bill again on a later turn.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+    quote_or_span: Server-side tool search example, interaction.steps, prefix caching and pricing
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CAT-transferable_principle
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-cat
+  lens_id: transferable_principle
+  mode: interpretive
+  content: A search over API names needs a test for near-neighbors, just as a search over product names does. Finding
+    a result is cheap. Finding the wrong size is also cheap.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+    quote_or_span: Server-side tool search example, interaction.steps, prefix caching and pricing
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CAT-falsification_test
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-cat
+  lens_id: falsification_test
+  mode: synthetic
+  content: If deferred runs complete fewer tasks or charge as many input tokens over the full conversation, leave
+    these schemas loaded.
+  structured:
+    source_published_at: '2026-11-19'
+    interpretation: true
+  source_refs:
+  - uri: https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/
+    quote_or_span: Server-side tool search example, interaction.steps, prefix caching and pricing
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CLR-source_gist
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-clr
+  lens_id: source_gist
+  mode: extractive
+  content: LangGraph 1.2.24 ships a change to its delta message reducer. A clear-all inside a batch now drops the
+    previous state and messages already written in that batch. Later writes survive. The same patch treats a null
+    checkpoint as an empty starting point.
+  structured:
+    source_published_at: '2026-11-20'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/1.2.24
+    quote_or_span: Changes since 1.2.23, entry for pull request 9735
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9735
+    quote_or_span: Pull request summary and tests test_messages_delta_reducer_remove_all and test_delta_channel_from_none_checkpoint_replays_from_empty
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CLR-claims_and_bets
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-clr
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: A clear that succeeds on a live channel can still require a separate restore test.
+  structured:
+    source_published_at: '2026-11-20'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/1.2.24
+    quote_or_span: Changes since 1.2.23, entry for pull request 9735
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9735
+    quote_or_span: Pull request summary and tests test_messages_delta_reducer_remove_all and test_delta_channel_from_none_checkpoint_replays_from_empty
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CLR-mechanism_extraction
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-clr
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: I replayed the upstream cases against both package versions in isolated Python environments. Starting with
+    `old`, I added `early`, then the clear marker and `keep`. Version 1.2.23 returned `old, early, keep`. Version
+    1.2.24 returned `keep`. From a null checkpoint, the same one-message replay raised `TypeError` on 1.2.23 and returned
+    `keep` on 1.2.24.
+  structured:
+    source_published_at: '2026-11-20'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/1.2.24
+    quote_or_span: Changes since 1.2.23, entry for pull request 9735
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9735
+    quote_or_span: Pull request summary and tests test_messages_delta_reducer_remove_all and test_delta_channel_from_none_checkpoint_replays_from_empty
+    ref_type: chunk
+  - uri: https://github.com/AthenaTheOwl/ai-field-brief/blob/main/briefs/2026-W47/replay.md
+    quote_or_span: Versioned reducer and channel outputs under Results
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CLR-risk_and_caveats
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-clr
+  lens_id: risk_and_caveats
+  mode: critique
+  content: These were local reducer and channel checks. A deployed checkpointer can retain earlier snapshots, and
+    a conversation UI can have its own cache. Clearing this channel establishes the state its next reader sees.
+  structured:
+    source_published_at: '2026-11-20'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/1.2.24
+    quote_or_span: Changes since 1.2.23, entry for pull request 9735
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9735
+    quote_or_span: Pull request summary and tests test_messages_delta_reducer_remove_all and test_delta_channel_from_none_checkpoint_replays_from_empty
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CLR-reusable_pattern
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-clr
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Test a deletion by reading again through the path used for recovery.
+  structured:
+    source_published_at: '2026-11-20'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/1.2.24
+    quote_or_span: Changes since 1.2.23, entry for pull request 9735
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9735
+    quote_or_span: Pull request summary and tests test_messages_delta_reducer_remove_all and test_delta_channel_from_none_checkpoint_replays_from_empty
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CLR-adoption_action
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-clr
+  lens_id: adoption_action
+  mode: synthetic
+  content: Put one harmless marker before the clear and another after it. Reload with the checkpointer your application
+    ships. Assert the full ordered list of IDs and repeat from an empty checkpoint.
+  structured:
+    source_published_at: '2026-11-20'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/1.2.24
+    quote_or_span: Changes since 1.2.23, entry for pull request 9735
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9735
+    quote_or_span: Pull request summary and tests test_messages_delta_reducer_remove_all and test_delta_channel_from_none_checkpoint_replays_from_empty
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CLR-systems_thinking
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-clr
+  lens_id: systems_thinking
+  mode: synthetic
+  content: Batched writes enter the reducer in order. A clear discards the base plus earlier writes. Restoring the
+    channel decides what reaches the next model request.
+  structured:
+    source_published_at: '2026-11-20'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/1.2.24
+    quote_or_span: Changes since 1.2.23, entry for pull request 9735
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9735
+    quote_or_span: Pull request summary and tests test_messages_delta_reducer_remove_all and test_delta_channel_from_none_checkpoint_replays_from_empty
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CLR-transferable_principle
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-clr
+  lens_id: transferable_principle
+  mode: interpretive
+  content: Use the same before-and-after fixture for log compaction. A reader that starts from yesterday’s checkpoint
+    must agree with one that saw today’s edits live.
+  structured:
+    source_published_at: '2026-11-20'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/1.2.24
+    quote_or_span: Changes since 1.2.23, entry for pull request 9735
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9735
+    quote_or_span: Pull request summary and tests test_messages_delta_reducer_remove_all and test_delta_channel_from_none_checkpoint_replays_from_empty
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-CLR-falsification_test
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-clr
+  lens_id: falsification_test
+  mode: synthetic
+  content: If live and restored runs both produce exactly the expected suffix on the installed version and adapter,
+    this failure is absent on that tested path.
+  structured:
+    source_published_at: '2026-11-20'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/1.2.24
+    quote_or_span: Changes since 1.2.23, entry for pull request 9735
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9735
+    quote_or_span: Pull request summary and tests test_messages_delta_reducer_remove_all and test_delta_channel_from_none_checkpoint_replays_from_empty
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W47-OLD-source_gist
+  matrix_run_id: MTRX-W47-context-on-demand
+  source_item_id: src-w47-old
+  lens_id: source_gist
+  mode: abstractive
+  content: The context-inertia essay that resurfaced in the weekly reading was published in October.
+  source_refs:
+  - uri: https://www.dbreunig.com/2026/10/14/context-inertia.html
+    quote_or_span: Publication date and passage on restarting with a written record
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified

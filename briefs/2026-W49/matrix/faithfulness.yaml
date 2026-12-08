@@ -1,0 +1,94 @@
+matrix_run_id: MTRX-W49-price-the-comparison
+reviewer: Codex, same-author source reread
+checks_applied:
+- unsupported_claim
+- overstated_certainty
+- missing_caveat
+- invented_consensus
+- wrong_source_span
+- too_generic
+- unsupported_action
+results:
+- cell_id: MTRX-W49-TAX-source_gist
+  verdict: PASS
+  scope: Kept the model, benchmark or similarity denominator attached to the comparison.
+- cell_id: MTRX-W49-TAX-claims_and_bets
+  verdict: PASS
+  scope: Kept the model, benchmark or similarity denominator attached to the comparison.
+- cell_id: MTRX-W49-TAX-mechanism_extraction
+  verdict: PASS
+  scope: Kept the model, benchmark or similarity denominator attached to the comparison.
+- cell_id: MTRX-W49-TAX-reusable_pattern
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-TAX-adoption_action
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-TAX-risk_and_caveats
+  verdict: PASS
+  scope: Kept the model-tier reversal in the Freehand comparison.
+- cell_id: MTRX-W49-TAX-systems_thinking
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-TAX-transferable_principle
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-TAX-falsification_test
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-PILOT-source_gist
+  verdict: PASS
+  scope: One task, two equal-size analyzed groups, broad intervals; compute and active-time comparisons are distinct.
+- cell_id: MTRX-W49-PILOT-claims_and_bets
+  verdict: PASS
+  scope: One task, two equal-size analyzed groups, broad intervals; compute and active-time comparisons are distinct.
+- cell_id: MTRX-W49-PILOT-mechanism_extraction
+  verdict: PASS
+  scope: One task, two equal-size analyzed groups, broad intervals; compute and active-time comparisons are distinct.
+- cell_id: MTRX-W49-PILOT-reusable_pattern
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-PILOT-adoption_action
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-PILOT-risk_and_caveats
+  verdict: PASS
+  scope: One task, two equal-size analyzed groups, broad intervals; compute and active-time comparisons are distinct.
+- cell_id: MTRX-W49-PILOT-systems_thinking
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-PILOT-transferable_principle
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-PILOT-falsification_test
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-BOUND-source_gist
+  verdict: PASS
+  scope: Release behavior, component tests and the separate Microsoft holdout are identified by source.
+- cell_id: MTRX-W49-BOUND-claims_and_bets
+  verdict: PASS
+  scope: Release behavior, component tests and the separate Microsoft holdout are identified by source.
+- cell_id: MTRX-W49-BOUND-mechanism_extraction
+  verdict: PASS
+  scope: Rechecked Strands evaluator PR 687. An infeasible candidate can remain ranked during search. If no finalist
+    meets the validation constraint, the baseline ships.
+- cell_id: MTRX-W49-BOUND-reusable_pattern
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-BOUND-adoption_action
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-BOUND-risk_and_caveats
+  verdict: PASS
+  scope: Release behavior, component tests and the separate Microsoft holdout are identified by source.
+- cell_id: MTRX-W49-BOUND-systems_thinking
+  verdict: PASS
+  scope: Rechecked Strands evaluator PR 687. An infeasible candidate can remain ranked during search. If no finalist
+    meets the validation constraint, the baseline ships.
+- cell_id: MTRX-W49-BOUND-transferable_principle
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.
+- cell_id: MTRX-W49-BOUND-falsification_test
+  verdict: PASS
+  scope: Editorial proposal or inference; the cited work motivates it.

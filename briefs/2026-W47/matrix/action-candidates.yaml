@@ -1,0 +1,78 @@
+matrix_run_id: MTRX-W47-context-on-demand
+profile_id: personal
+candidates:
+- cell_id: MTRX-W47-MEM-adoption_action
+  source_support:
+  - MTRX-W47-MEM-source_gist
+  - MTRX-W47-MEM-mechanism_extraction
+  - MTRX-W47-MEM-risk_and_caveats
+  surface: context
+  proposed_action: Freeze one notebook and compare three settings on tasks held back from mining and selection. Try
+    no notes, the full set and a retrieved subset. Repeat on the same model before trying a second.
+  test_plan: Freeze one notebook and compare three settings on tasks held back from mining and selection. Try no notes,
+    the full set and a retrieved subset. Repeat on the same model before trying a second.
+  success_metric: Held-out task completion at fixed spend.
+  expected_benefit: Choose a memory budget from completed tasks.
+  risk: The team compared configurations on the test split. Adjacent points on DeepSeek’s curve differed by only a
+    few tasks. This is evidence for testing the amount each model receives. It leaves the ideal count for another
+    workload open.
+  disposition: prototype
+  rollback: Return to the current note selector.
+  kill_criterion: Drop the per-model rule if the held-out gain disappears on repeat.
+  confidence: medium
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 5
+    actionability: 4
+    penalties_total: 1
+    final_score: 17.2
+- cell_id: MTRX-W47-CAT-adoption_action
+  source_support:
+  - MTRX-W47-CAT-source_gist
+  - MTRX-W47-CAT-mechanism_extraction
+  - MTRX-W47-CAT-risk_and_caveats
+  surface: tool-policy
+  proposed_action: Replay requests that need two similarly named read-only tools. Keep the model and permitted catalog
+    fixed. Compare all schemas loaded up front with only the infrequent tools deferred, including the second turn
+    in each bill.
+  test_plan: Replay requests that need two similarly named read-only tools. Keep the model and permitted catalog fixed.
+    Compare all schemas loaded up front with only the infrequent tools deferred, including the second turn in each
+    bill.
+  success_metric: Correct tool and arguments at lower billed input per completed conversation.
+  expected_benefit: Remove repeated schema cost on routes where the tool stays unused.
+  risk: The announcement describes the billing and request mechanics. Whether a particular catalog saves money depends
+    on which tools its users need and whether the model can tell two similar descriptions apart.
+  disposition: prototype
+  rollback: Clear defer_loading on the affected functions.
+  kill_criterion: Stop if either wrong-tool calls or total billed input rise.
+  confidence: high
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 5
+    actionability: 5
+    penalties_total: 0
+    final_score: 19.2
+- cell_id: MTRX-W47-CLR-adoption_action
+  source_support:
+  - MTRX-W47-CLR-source_gist
+  - MTRX-W47-CLR-mechanism_extraction
+  - MTRX-W47-CLR-risk_and_caveats
+  surface: runtime-adapter
+  proposed_action: Put one harmless marker before the clear and another after it. Reload with the checkpointer your
+    application ships. Assert the full ordered list of IDs and repeat from an empty checkpoint.
+  test_plan: Put one harmless marker before the clear and another after it. Reload with the checkpointer your application
+    ships. Assert the full ordered list of IDs and repeat from an empty checkpoint.
+  success_metric: Identical ordered suffix after live execution and restore.
+  expected_benefit: Catch state that reappears after a clear or vanishes on restore.
+  risk: These were local reducer and channel checks. A deployed checkpointer can retain earlier snapshots, and a conversation
+    UI can have its own cache. Clearing this channel establishes the state its next reader sees.
+  disposition: prototype
+  rollback: Remove the disposable checkpoint and retain the previous deployment pin if the adapter fails.
+  kill_criterion: Skip this migration check on paths that never use the delta message reducer.
+  confidence: high
+  scoring:
+    source_quality: 5
+    profile_relevance: 4.5
+    actionability: 5
+    penalties_total: 0
+    final_score: 19.3

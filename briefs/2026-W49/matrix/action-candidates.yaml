@@ -1,0 +1,89 @@
+matrix_run_id: MTRX-W49-price-the-comparison
+profile_id: personal
+candidates:
+- cell_id: MTRX-W49-TAX-adoption_action
+  source_support:
+  - MTRX-W49-TAX-source_gist
+  - MTRX-W49-TAX-claims_and_bets
+  - MTRX-W49-TAX-mechanism_extraction
+  - MTRX-W49-TAX-reusable_pattern
+  - MTRX-W49-TAX-risk_and_caveats
+  - MTRX-W49-TAX-systems_thinking
+  - MTRX-W49-TAX-transferable_principle
+  - MTRX-W49-TAX-falsification_test
+  surface: cost
+  proposed_action: Take a set of completed coding jobs with known acceptance tests. On saved traces, price the input,
+    cached input and output separately for each call. Select one verbose tool for a paired replay with bounded output,
+    keeping the full result available to read on demand.
+  test_plan: Take a set of completed coding jobs with known acceptance tests. On saved traces, price the input,
+    cached input and output separately for each call. Select one verbose tool for a paired replay with bounded output,
+    keeping the full result available to read on demand.
+  expected_benefit: Reduce repeated context charges without losing the diagnostic text the agent needs.
+  risk: Truncation can hide the error line that would have ended a run.
+  disposition: prototype
+  success_metric: Lower total cost for the same accepted tasks, including failed attempts.
+  rollback: Restore the previous output limit.
+  kill_criterion: Stop on the first lost acceptance case until the omitted output is understood.
+  confidence: high
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 4.5
+    actionability: 4.5
+    penalties_total: 0
+    final_score: 18
+- cell_id: MTRX-W49-PILOT-adoption_action
+  source_support:
+  - MTRX-W49-PILOT-source_gist
+  - MTRX-W49-PILOT-claims_and_bets
+  - MTRX-W49-PILOT-mechanism_extraction
+  - MTRX-W49-PILOT-reusable_pattern
+  - MTRX-W49-PILOT-risk_and_caveats
+  - MTRX-W49-PILOT-systems_thinking
+  - MTRX-W49-PILOT-transferable_principle
+  - MTRX-W49-PILOT-falsification_test
+  surface: experiment
+  proposed_action: Rescore one existing work queue twice. Set the first cutoff by recorded human minutes and the
+    second by total compute spend. At each cutoff, count only results that pass the original acceptance check.
+  test_plan: Rescore one existing work queue twice. Set the first cutoff by recorded human minutes and the second
+    by total compute spend. At each cutoff, count only results that pass the original acceptance check.
+  expected_benefit: Keep a change in resource consumption from reading as a change in productivity.
+  risk: The small pilot supplies no universal handoff threshold.
+  disposition: prototype
+  success_metric: Accepted outputs per fixed allowance of developer hours and per fixed allowance of total compute.
+  rollback: Keep the existing routing rule while the second view runs offline.
+  kill_criterion: Stop the comparison if the historical records omit background compute or review time.
+  confidence: medium
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 4.5
+    actionability: 4
+    penalties_total: 0
+    final_score: 17.5
+- cell_id: MTRX-W49-BOUND-adoption_action
+  source_support:
+  - MTRX-W49-BOUND-source_gist
+  - MTRX-W49-BOUND-claims_and_bets
+  - MTRX-W49-BOUND-mechanism_extraction
+  - MTRX-W49-BOUND-reusable_pattern
+  - MTRX-W49-BOUND-risk_and_caveats
+  - MTRX-W49-BOUND-systems_thinking
+  - MTRX-W49-BOUND-transferable_principle
+  - MTRX-W49-BOUND-falsification_test
+  surface: eval
+  proposed_action: Use a saved baseline with known token counts. Pass one candidate just inside the allowance and
+    one just outside through the evaluator, then score any surviving candidate against cases withheld from tuning.
+  test_plan: Use a saved baseline with known token counts. Pass one candidate just inside the allowance and one
+    just outside through the evaluator, then score any surviving candidate against cases withheld from tuning.
+  expected_benefit: Make a spending promise checkable before the candidate becomes the default.
+  risk: A changing baseline or a reused holdout can make a familiar threshold misleading.
+  disposition: prototype
+  success_metric: Reject the over-limit fixture and preserve every required holdout case.
+  rollback: Remove the candidate from consideration and keep the approved agent version.
+  kill_criterion: Stop if the evaluator cannot identify the baseline or distinguish tuning from holdout inputs.
+  confidence: high
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 4
+    actionability: 4.5
+    penalties_total: 0
+    final_score: 17.3

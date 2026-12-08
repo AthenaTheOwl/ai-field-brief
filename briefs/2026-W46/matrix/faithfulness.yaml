@@ -1,0 +1,80 @@
+matrix_run_id: MTRX-W46-which-runs-count
+reviewed_at: '2026-12-08T14:20:48Z'
+reviewer: Codex, author source check
+checks_applied:
+- unsupported_claim
+- overstated_certainty
+- missing_caveat
+- invented_consensus
+- wrong_source_span
+- too_generic
+- unsupported_action
+method: Reread the dated primary against the source gist and mechanism. Checked the denominator and operating
+  conditions before judging each transfer or proposed test. Source references use section locators.
+limits:
+- In the manual’s example, one crash is explicitly allowed. Default crash tolerance is zero. The observed runs
+  always give a 1.0 pass rate, while the final case verdict changes with the allowance.
+- The vendor ran its own suite and judge, with incomplete judging. The default gateway and reasoning configuration
+  were outside the comparison.
+- The launch paper concerns a specific build and stated properties under trusted assumptions. A simple ledger
+  example is an editorial analogy and confers no formal guarantee.
+results:
+- cell_id: MTRX-W46-ADK-source_gist
+  verdict: PASS
+- cell_id: MTRX-W46-ADK-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W46-ADK-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W46-ADK-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W46-ADK-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W46-ADK-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W46-ADK-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W46-ADK-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W46-ADK-falsification_test
+  verdict: PASS
+- cell_id: MTRX-W46-BU-source_gist
+  verdict: PASS
+- cell_id: MTRX-W46-BU-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W46-BU-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W46-BU-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W46-BU-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W46-BU-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W46-BU-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W46-BU-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W46-BU-falsification_test
+  verdict: PASS
+- cell_id: MTRX-W46-LEAN-source_gist
+  verdict: PASS
+- cell_id: MTRX-W46-LEAN-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W46-LEAN-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W46-LEAN-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W46-LEAN-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W46-LEAN-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W46-LEAN-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W46-LEAN-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W46-LEAN-falsification_test
+  verdict: PASS
+independent_review:
+  reviewer: Second Codex research agent, December 8
+  corrections:
+  - Distinguished ADK's graded pass rate from the case verdict at zero versus one allowed crash. Identified
+    bu-fast as the gateway configuration of GPT-6 Luna.

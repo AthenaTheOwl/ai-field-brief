@@ -1,0 +1,604 @@
+matrix_run_id: MTRX-W46-which-runs-count
+generated_at: '2026-12-08T14:20:48Z'
+schema_ref: schemas/matrix_cell.schema.json
+profile_id: personal
+source_items:
+- src-w46-adk
+- src-w46-bu
+- src-w46-lean
+lenses:
+- source_gist
+- claims_and_bets
+- mechanism_extraction
+- risk_and_caveats
+- reusable_pattern
+- adoption_action
+- systems_thinking
+- transferable_principle
+- falsification_test
+cells:
+- id: MTRX-W46-ADK-source_gist
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-adk
+  lens_id: source_gist
+  mode: abstractive
+  content: ADK can repeat a case in fresh sessions and combine the results. Its pass rate divides passes by
+    the number of pass-or-fail verdicts. The guide’s settings allow one crash, so three passes and one crash
+    yield a rate of 1.0 and a passing case. Leave the crash allowance at its default of zero and the case fails
+    on the same four runs.
+  structured:
+    source_published_at: '2026-11-07'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/google/adk-python/releases/tag/v2.14.0
+    quote_or_span: Evaluation highlights, MultiRunConfig and ToolArgsMatcher. Release published November 7 UTC,
+      embedded changelog dated November 4.
+    ref_type: chunk
+  - uri: https://github.com/google/adk-python/blob/v2.14.0/docs/guides/evaluation/eval_config/index.md
+    quote_or_span: Multi-run evaluation, cross-run scoring, and worked example with three passes and one crash
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-ADK-claims_and_bets
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-adk
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: If I’m buying four attempts, the service delivered three usable answers. If I’m investigating the
+    answers that arrived, every one passed. When only one number fits on the dashboard, I’d make another column.
+  structured:
+    source_published_at: '2026-11-07'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/google/adk-python/releases/tag/v2.14.0
+    quote_or_span: Evaluation highlights, MultiRunConfig and ToolArgsMatcher. Release published November 7 UTC,
+      embedded changelog dated November 4.
+    ref_type: chunk
+  - uri: https://github.com/google/adk-python/blob/v2.14.0/docs/guides/evaluation/eval_config/index.md
+    quote_or_span: Multi-run evaluation, cross-run scoring, and worked example with three passes and one crash
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-ADK-mechanism_extraction
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-adk
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: The scorer grades completed work. A separate `max_crashed_runs` check applies the crash budget. The
+    detailed report keeps the four attempts visible. ADK also supports several comparisons for tool arguments.
+    Exact equality makes sense for an account ID. A numeric tolerance may make sense for a rounded estimate.
+    Those choices belong with the task.
+  structured:
+    source_published_at: '2026-11-07'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/google/adk-python/releases/tag/v2.14.0
+    quote_or_span: Evaluation highlights, MultiRunConfig and ToolArgsMatcher. Release published November 7 UTC,
+      embedded changelog dated November 4.
+    ref_type: chunk
+  - uri: https://github.com/google/adk-python/blob/v2.14.0/docs/guides/evaluation/eval_config/index.md
+    quote_or_span: Multi-run evaluation, cross-run scoring, and worked example with three passes and one crash
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-ADK-risk_and_caveats
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-adk
+  lens_id: risk_and_caveats
+  mode: critique
+  content: In the manual’s example, one crash is explicitly allowed. Default crash tolerance is zero. The observed
+    runs always give a 1.0 pass rate, while the final case verdict changes with the allowance.
+  structured:
+    source_published_at: '2026-11-07'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/google/adk-python/releases/tag/v2.14.0
+    quote_or_span: Evaluation highlights, MultiRunConfig and ToolArgsMatcher. Release published November 7 UTC,
+      embedded changelog dated November 4.
+    ref_type: chunk
+  - uri: https://github.com/google/adk-python/blob/v2.14.0/docs/guides/evaluation/eval_config/index.md
+    quote_or_span: Multi-run evaluation, cross-run scoring, and worked example with three passes and one crash
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-ADK-reusable_pattern
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-adk
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Publish attempts, completed judgments and passes as three integers.
+  structured:
+    source_published_at: '2026-11-07'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/google/adk-python/releases/tag/v2.14.0
+    quote_or_span: Evaluation highlights, MultiRunConfig and ToolArgsMatcher. Release published November 7 UTC,
+      embedded changelog dated November 4.
+    ref_type: chunk
+  - uri: https://github.com/google/adk-python/blob/v2.14.0/docs/guides/evaluation/eval_config/index.md
+    quote_or_span: Multi-run evaluation, cross-run scoring, and worked example with three passes and one crash
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-ADK-adoption_action
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-adk
+  lens_id: adoption_action
+  mode: synthetic
+  content: Use a local four-run fixture with three passes and one runner error. Check the final verdict twice,
+    once at the default limit and once with one crash allowed. Both reports should still account for four attempts.
+  structured:
+    source_published_at: '2026-11-07'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/google/adk-python/releases/tag/v2.14.0
+    quote_or_span: Evaluation highlights, MultiRunConfig and ToolArgsMatcher. Release published November 7 UTC,
+      embedded changelog dated November 4.
+    ref_type: chunk
+  - uri: https://github.com/google/adk-python/blob/v2.14.0/docs/guides/evaluation/eval_config/index.md
+    quote_or_span: Multi-run evaluation, cross-run scoring, and worked example with three passes and one crash
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-ADK-systems_thinking
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-adk
+  lens_id: systems_thinking
+  mode: synthetic
+  content: Four attempts → one crash before judgment → three graded passes → rate 1.0 → case fails at the default
+    zero-crash limit, passes with one crash allowed.
+  structured:
+    source_published_at: '2026-11-07'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/google/adk-python/releases/tag/v2.14.0
+    quote_or_span: Evaluation highlights, MultiRunConfig and ToolArgsMatcher. Release published November 7 UTC,
+      embedded changelog dated November 4.
+    ref_type: chunk
+  - uri: https://github.com/google/adk-python/blob/v2.14.0/docs/guides/evaluation/eval_config/index.md
+    quote_or_span: Multi-run evaluation, cross-run scoring, and worked example with three passes and one crash
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-ADK-transferable_principle
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-adk
+  lens_id: transferable_principle
+  mode: interpretive
+  content: A test that grades completed work needs a second count for work that never reached the grader.
+  structured:
+    source_published_at: '2026-11-07'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/google/adk-python/releases/tag/v2.14.0
+    quote_or_span: Evaluation highlights, MultiRunConfig and ToolArgsMatcher. Release published November 7 UTC,
+      embedded changelog dated November 4.
+    ref_type: chunk
+  - uri: https://github.com/google/adk-python/blob/v2.14.0/docs/guides/evaluation/eval_config/index.md
+    quote_or_span: Multi-run evaluation, cross-run scoring, and worked example with three passes and one crash
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-ADK-falsification_test
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-adk
+  lens_id: falsification_test
+  mode: synthetic
+  content: If the consuming release gate already blocks on any missing verdict and retains the attempted count,
+    the displayed rate creates no admission gap there.
+  structured:
+    source_published_at: '2026-11-07'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/google/adk-python/releases/tag/v2.14.0
+    quote_or_span: Evaluation highlights, MultiRunConfig and ToolArgsMatcher. Release published November 7 UTC,
+      embedded changelog dated November 4.
+    ref_type: chunk
+  - uri: https://github.com/google/adk-python/blob/v2.14.0/docs/guides/evaluation/eval_config/index.md
+    quote_or_span: Multi-run evaluation, cross-run scoring, and worked example with three passes and one crash
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-BU-source_gist
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-bu
+  lens_id: source_gist
+  mode: abstractive
+  content: Browser Use compared three browser-agent configurations on 60 tasks, three attempts per task. The
+    release candidate’s usual ultrafast mode had 178 judged attempts. Pi had 179. On the paired comparison the
+    new mode cost $0.016 less and finished 105 seconds sooner per task. Its score advantage was 1.4 points,
+    with a 95% interval from −2.3 to +5.0.
+  structured:
+    source_published_at: '2026-11-09'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/browser-use/browser-use/releases/tag/1.0.0rc5
+    quote_or_span: Benchmark table, paired default-minus-Pi paragraph, task-clustered intervals and judged-run
+      counts
+    ref_type: chunk
+  - uri: https://github.com/browser-use/browser-use/blob/1.0.0rc5/MIGRATING.md
+    quote_or_span: Browser and model defaults for the 0.x to 1.0 migration
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-BU-claims_and_bets
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-bu
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: With defaults, the release candidate sends requests through the vendor’s `bu-fast` gateway, which
+    the migration guide identifies as GPT-6 Luna at medium reasoning. The benchmark called GPT-6 Luna on OpenAI
+    directly. Taking the price of one serving setup and the timing of the other assembles a configuration nobody
+    measured.
+  structured:
+    source_published_at: '2026-11-09'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/browser-use/browser-use/releases/tag/1.0.0rc5
+    quote_or_span: Benchmark table, paired default-minus-Pi paragraph, task-clustered intervals and judged-run
+      counts
+    ref_type: chunk
+  - uri: https://github.com/browser-use/browser-use/blob/1.0.0rc5/MIGRATING.md
+    quote_or_span: Browser and model defaults for the 0.x to 1.0 migration
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-BU-mechanism_extraction
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-bu
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: The maintainers fixed the model to GPT-6 Luna, used cloud browsers and clustered the uncertainty
+    estimates by task. All three arms faced the same task set. That design makes the time and cost differences
+    worth reading. The score interval leaves room for either setup to win.
+  structured:
+    source_published_at: '2026-11-09'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/browser-use/browser-use/releases/tag/1.0.0rc5
+    quote_or_span: Benchmark table, paired default-minus-Pi paragraph, task-clustered intervals and judged-run
+      counts
+    ref_type: chunk
+  - uri: https://github.com/browser-use/browser-use/blob/1.0.0rc5/MIGRATING.md
+    quote_or_span: Browser and model defaults for the 0.x to 1.0 migration
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-BU-risk_and_caveats
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-bu
+  lens_id: risk_and_caveats
+  mode: critique
+  content: The vendor ran its own suite and judge, with incomplete judging. The default gateway and reasoning
+    configuration were outside the comparison.
+  structured:
+    source_published_at: '2026-11-09'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/browser-use/browser-use/releases/tag/1.0.0rc5
+    quote_or_span: Benchmark table, paired default-minus-Pi paragraph, task-clustered intervals and judged-run
+      counts
+    ref_type: chunk
+  - uri: https://github.com/browser-use/browser-use/blob/1.0.0rc5/MIGRATING.md
+    quote_or_span: Browser and model defaults for the 0.x to 1.0 migration
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-BU-reusable_pattern
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-bu
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Put the exact model, browser and judging coverage beside a performance claim.
+  structured:
+    source_published_at: '2026-11-09'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/browser-use/browser-use/releases/tag/1.0.0rc5
+    quote_or_span: Benchmark table, paired default-minus-Pi paragraph, task-clustered intervals and judged-run
+      counts
+    ref_type: chunk
+  - uri: https://github.com/browser-use/browser-use/blob/1.0.0rc5/MIGRATING.md
+    quote_or_span: Browser and model defaults for the 0.x to 1.0 migration
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-BU-adoption_action
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-bu
+  lens_id: adoption_action
+  mode: synthetic
+  content: Stage a matched comparison on saved, read-only browser tasks. Pin the model in both arms. Record
+    an outcome row for every attempt, including anything the judge cannot score.
+  structured:
+    source_published_at: '2026-11-09'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/browser-use/browser-use/releases/tag/1.0.0rc5
+    quote_or_span: Benchmark table, paired default-minus-Pi paragraph, task-clustered intervals and judged-run
+      counts
+    ref_type: chunk
+  - uri: https://github.com/browser-use/browser-use/blob/1.0.0rc5/MIGRATING.md
+    quote_or_span: Browser and model defaults for the 0.x to 1.0 migration
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-BU-systems_thinking
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-bu
+  lens_id: systems_thinking
+  mode: synthetic
+  content: Same task and model → two browser harnesses → task-level paired differences → separate intervals
+    for score, time and cost.
+  structured:
+    source_published_at: '2026-11-09'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/browser-use/browser-use/releases/tag/1.0.0rc5
+    quote_or_span: Benchmark table, paired default-minus-Pi paragraph, task-clustered intervals and judged-run
+      counts
+    ref_type: chunk
+  - uri: https://github.com/browser-use/browser-use/blob/1.0.0rc5/MIGRATING.md
+    quote_or_span: Browser and model defaults for the 0.x to 1.0 migration
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-BU-transferable_principle
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-bu
+  lens_id: transferable_principle
+  mode: interpretive
+  content: One comparison can support a cost decision while leaving the quality decision open.
+  structured:
+    source_published_at: '2026-11-09'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/browser-use/browser-use/releases/tag/1.0.0rc5
+    quote_or_span: Benchmark table, paired default-minus-Pi paragraph, task-clustered intervals and judged-run
+      counts
+    ref_type: chunk
+  - uri: https://github.com/browser-use/browser-use/blob/1.0.0rc5/MIGRATING.md
+    quote_or_span: Browser and model defaults for the 0.x to 1.0 migration
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-BU-falsification_test
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-bu
+  lens_id: falsification_test
+  mode: synthetic
+  content: If the price or time advantage vanishes on paired local tasks with the intended serving configuration,
+    the published savings do not transfer.
+  structured:
+    source_published_at: '2026-11-09'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/browser-use/browser-use/releases/tag/1.0.0rc5
+    quote_or_span: Benchmark table, paired default-minus-Pi paragraph, task-clustered intervals and judged-run
+      counts
+    ref_type: chunk
+  - uri: https://github.com/browser-use/browser-use/blob/1.0.0rc5/MIGRATING.md
+    quote_or_span: Browser and model defaults for the 0.x to 1.0 migration
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-LEAN-source_gist
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-lean
+  lens_id: source_gist
+  mode: abstractive
+  content: 'DeepMind reported about 6.5 million lines of machine-checked Lean proofs over roughly 26,000 lines
+    of trusted specifications and AArch64 semantics. The team studied selected properties of Signal’s PQXDH
+    handshake and Triple Ratchet. Section 5 of the November 10 paper names the executable under test: the researchers’
+    build of `libsignal-cli`, running as a fresh process.'
+  structured:
+    source_published_at: '2026-11-10'
+    interpretation: false
+  source_refs:
+  - uri: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf
+    quote_or_span: November 10 PDF, abstract, sections 5.2–5.3 (scope and trusted computing base) and 6 (bug
+      checks)
+    ref_type: chunk
+  - uri: https://deepmind.google/blog/introducing-alphaproof-code/
+    quote_or_span: How we verified Signal, expert specification review and rejection of two previously fixed
+      bugs
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-LEAN-claims_and_bets
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-lean
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: A proof can settle a claim about a particular binary while leaving another build or an omitted property
+    untouched. The 26,000 lines are a guide to where judgment still goes. The line count alone would make a
+    fairly poor review queue.
+  structured:
+    source_published_at: '2026-11-10'
+    interpretation: true
+  source_refs:
+  - uri: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf
+    quote_or_span: November 10 PDF, abstract, sections 5.2–5.3 (scope and trusted computing base) and 6 (bug
+      checks)
+    ref_type: chunk
+  - uri: https://deepmind.google/blog/introducing-alphaproof-code/
+    quote_or_span: How we verified Signal, expert specification review and rejection of two previously fixed
+      bugs
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-LEAN-mechanism_extraction
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-lean
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: Researchers reviewed the formal statements, agents wrote proofs, and Lean’s kernel checked them.
+    The group also reintroduced two previously fixed defects into isolated code. In both cases the altered program
+    violated the corresponding property. That gives the reader a check on the question the proof was asked.
+  structured:
+    source_published_at: '2026-11-10'
+    interpretation: false
+  source_refs:
+  - uri: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf
+    quote_or_span: November 10 PDF, abstract, sections 5.2–5.3 (scope and trusted computing base) and 6 (bug
+      checks)
+    ref_type: chunk
+  - uri: https://deepmind.google/blog/introducing-alphaproof-code/
+    quote_or_span: How we verified Signal, expert specification review and rejection of two previously fixed
+      bugs
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-LEAN-risk_and_caveats
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-lean
+  lens_id: risk_and_caveats
+  mode: critique
+  content: The launch paper concerns a specific build and stated properties under trusted assumptions. A simple
+    ledger example is an editorial analogy and confers no formal guarantee.
+  structured:
+    source_published_at: '2026-11-10'
+    interpretation: true
+  source_refs:
+  - uri: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf
+    quote_or_span: November 10 PDF, abstract, sections 5.2–5.3 (scope and trusted computing base) and 6 (bug
+      checks)
+    ref_type: chunk
+  - uri: https://deepmind.google/blog/introducing-alphaproof-code/
+    quote_or_span: How we verified Signal, expert specification review and rejection of two previously fixed
+      bugs
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-LEAN-reusable_pattern
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-lean
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Give the checker one input the stated rule requires it to refuse.
+  structured:
+    source_published_at: '2026-11-10'
+    interpretation: true
+  source_refs:
+  - uri: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf
+    quote_or_span: November 10 PDF, abstract, sections 5.2–5.3 (scope and trusted computing base) and 6 (bug
+      checks)
+    ref_type: chunk
+  - uri: https://deepmind.google/blog/introducing-alphaproof-code/
+    quote_or_span: How we verified Signal, expert specification review and rejection of two previously fixed
+      bugs
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-LEAN-adoption_action
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-lean
+  lens_id: adoption_action
+  mode: synthetic
+  content: Pick one plain ledger rule, such as conservation of a transfer amount. Write a valid example and
+    a fictional posting that violates it. Have a second reader identify exactly which condition rejects the
+    latter.
+  structured:
+    source_published_at: '2026-11-10'
+    interpretation: true
+  source_refs:
+  - uri: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf
+    quote_or_span: November 10 PDF, abstract, sections 5.2–5.3 (scope and trusted computing base) and 6 (bug
+      checks)
+    ref_type: chunk
+  - uri: https://deepmind.google/blog/introducing-alphaproof-code/
+    quote_or_span: How we verified Signal, expert specification review and rejection of two previously fixed
+      bugs
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-LEAN-systems_thinking
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-lean
+  lens_id: systems_thinking
+  mode: synthetic
+  content: Human-approved property and assumptions → compiled target → candidate proof → kernel checks it →
+    deliberately invalid case tests the scope of the property.
+  structured:
+    source_published_at: '2026-11-10'
+    interpretation: true
+  source_refs:
+  - uri: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf
+    quote_or_span: November 10 PDF, abstract, sections 5.2–5.3 (scope and trusted computing base) and 6 (bug
+      checks)
+    ref_type: chunk
+  - uri: https://deepmind.google/blog/introducing-alphaproof-code/
+    quote_or_span: How we verified Signal, expert specification review and rejection of two previously fixed
+      bugs
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-LEAN-transferable_principle
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-lean
+  lens_id: transferable_principle
+  mode: interpretive
+  content: Before spending more on checking, check that the written claim distinguishes two outcomes the owner
+    cares about.
+  structured:
+    source_published_at: '2026-11-10'
+    interpretation: true
+  source_refs:
+  - uri: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf
+    quote_or_span: November 10 PDF, abstract, sections 5.2–5.3 (scope and trusted computing base) and 6 (bug
+      checks)
+    ref_type: chunk
+  - uri: https://deepmind.google/blog/introducing-alphaproof-code/
+    quote_or_span: How we verified Signal, expert specification review and rejection of two previously fixed
+      bugs
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W46-LEAN-falsification_test
+  matrix_run_id: MTRX-W46-which-runs-count
+  source_item_id: src-w46-lean
+  lens_id: falsification_test
+  mode: synthetic
+  content: If a deliberately unbalanced posting passes the ledger check, the proposed transfer has uncovered
+    an inadequate specification even if every existing example passes.
+  structured:
+    source_published_at: '2026-11-10'
+    interpretation: true
+  source_refs:
+  - uri: https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf
+    quote_or_span: November 10 PDF, abstract, sections 5.2–5.3 (scope and trusted computing base) and 6 (bug
+      checks)
+    ref_type: chunk
+  - uri: https://deepmind.google/blog/introducing-alphaproof-code/
+    quote_or_span: How we verified Signal, expert specification review and rejection of two previously fixed
+      bugs
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified

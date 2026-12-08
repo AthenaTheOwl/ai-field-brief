@@ -16,12 +16,11 @@ every week.
 when `RESEND_API_KEY`, `RESEND_SEGMENT_ID`, `DIGEST_FROM_EMAIL`, and
 `CRON_SECRET` are set on the deployed app.
 
-**Latest:** [A rejected prompt came back as a successful answer, with another customer's data in it. (2026-W44)](https://ai-field-brief.vercel.app/briefs/2026-W44)
+**Latest:** [Eight hours, two compute bills (2026-W49)](https://ai-field-brief.vercel.app/briefs/2026-W49)
 
-W43 and W44 were written in one run: scripted candidate dating from the daily digests, a GitHub release
-scout and a primary sweep of vendor and practitioner feeds, then one independent skeptic over every
-published signal. Run `python scripts/cadence_check.py --today 2026-10-30 --json` to inspect gaps
-against the Friday deadline, including older weeks a fresh latest issue could otherwise hide.
+The [weekly archive](briefs/INDEX.md) now covers every Friday through December 4.
+Five issues published on December 8 revisit the original weeks. Each pick links
+to the public evidence available at the time. Later corrections carry their own date.
 
 ## What it does
 

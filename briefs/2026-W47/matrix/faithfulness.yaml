@@ -1,0 +1,76 @@
+matrix_run_id: MTRX-W47-context-on-demand
+reviewed_at: '2026-12-08T14:18:02Z'
+method: Author reviewed source dates, locators, measured comparisons, limits and proposed transfers. Scope notes record
+  the distinctions that changed the copy.
+checks_applied:
+- unsupported_claim
+- overstated_certainty
+- missing_caveat
+- invented_consensus
+- wrong_source_span
+- too_generic
+- unsupported_action
+scope_notes:
+- The team compared configurations on the test split. Adjacent points on DeepSeek’s curve differed by only a few tasks.
+  This is evidence for testing the amount each model receives. It leaves the ideal count for another workload open.
+- The announcement describes the billing and request mechanics. Whether a particular catalog saves money depends on
+  which tools its users need and whether the model can tell two similar descriptions apart.
+- These were local reducer and channel checks. A deployed checkpointer can retain earlier snapshots, and a conversation
+  UI can have its own cache. Clearing this channel establishes the state its next reader sees.
+results:
+- cell_id: MTRX-W47-MEM-source_gist
+  verdict: PASS
+- cell_id: MTRX-W47-MEM-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W47-MEM-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W47-MEM-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W47-MEM-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W47-MEM-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W47-MEM-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W47-MEM-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W47-MEM-falsification_test
+  verdict: PASS
+- cell_id: MTRX-W47-CAT-source_gist
+  verdict: PASS
+- cell_id: MTRX-W47-CAT-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W47-CAT-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W47-CAT-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W47-CAT-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W47-CAT-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W47-CAT-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W47-CAT-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W47-CAT-falsification_test
+  verdict: PASS
+- cell_id: MTRX-W47-CLR-source_gist
+  verdict: PASS
+- cell_id: MTRX-W47-CLR-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W47-CLR-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W47-CLR-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W47-CLR-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W47-CLR-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W47-CLR-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W47-CLR-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W47-CLR-falsification_test
+  verdict: PASS
+- cell_id: MTRX-W47-OLD-source_gist
+  verdict: PASS

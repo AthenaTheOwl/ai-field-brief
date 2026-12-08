@@ -1,0 +1,83 @@
+matrix_run_id: MTRX-W45-three-denominators
+reviewed_at: '2026-12-08T14:20:48Z'
+reviewer: Codex, author source check
+checks_applied:
+- unsupported_claim
+- overstated_certainty
+- missing_caveat
+- invented_consensus
+- wrong_source_span
+- too_generic
+- unsupported_action
+method: Reread the dated primary against the source gist and mechanism. Checked the denominator and operating
+  conditions before judging each transfer or proposed test. Source references use section locators.
+limits:
+- Mo’s reported session spend and Codex’s list-price tokens plus estimated browser time use different accounting
+  inputs. Neither includes the E2B sandbox or grading. The benchmark author sells Mo, and unmatched reports
+  sit outside precision.
+- The study used hand-labeled difficulty and one run on 50 short questions. Warm multi-turn prefixes were outside
+  the experiment.
+- The 35% median comes from Anthropic’s Claude Code cohort of long requests. It measures first-token delay,
+  not whole-run savings.
+results:
+- cell_id: MTRX-W45-MOM-source_gist
+  verdict: PASS
+- cell_id: MTRX-W45-MOM-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W45-MOM-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W45-MOM-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W45-MOM-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W45-MOM-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W45-MOM-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W45-MOM-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W45-MOM-falsification_test
+  verdict: PASS
+- cell_id: MTRX-W45-ROUTE-source_gist
+  verdict: PASS
+- cell_id: MTRX-W45-ROUTE-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W45-ROUTE-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W45-ROUTE-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W45-ROUTE-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W45-ROUTE-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W45-ROUTE-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W45-ROUTE-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W45-ROUTE-falsification_test
+  verdict: PASS
+- cell_id: MTRX-W45-THREAD-source_gist
+  verdict: PASS
+- cell_id: MTRX-W45-THREAD-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W45-THREAD-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W45-THREAD-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W45-THREAD-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W45-THREAD-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W45-THREAD-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W45-THREAD-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W45-THREAD-falsification_test
+  verdict: PASS
+- cell_id: MTRX-W45-LG-scout
+  verdict: PASS
+independent_review:
+  reviewer: Second Codex research agent, December 8
+  corrections:
+  - Scoped costs to Mo's reported session spend and Codex list-price tokens plus estimated browser time. Both
+    omit sandbox and grading. Added Terra's lower-price row to the decision.
