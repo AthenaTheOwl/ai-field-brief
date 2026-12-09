@@ -88,9 +88,9 @@ Browser Use published the missing observations beside its benchmark this week. D
 
 **Sources:** [DeepMind’s November 10 technical paper](https://deepmind.google/documents/36/Formal_Verification_of_Signal_4.pdf) · [DeepMind’s launch account](https://deepmind.google/blog/introducing-alphaproof-code/)
 
-**Payload:** DeepMind reported about 6.5 million lines of machine-checked Lean proofs over roughly 26,000 lines of trusted specifications and AArch64 semantics. The team studied selected properties of Signal’s PQXDH handshake and Triple Ratchet. Section 5 of the November 10 paper names the executable under test: the researchers’ build of `libsignal-cli`, running as a fresh process.
+**Payload:** DeepMind reported about 6.5 million lines of machine-checked Lean proofs over roughly 26,000 lines of trusted specifications and AArch64 semantics. The team studied selected properties of Signal’s PQXDH handshake and Triple Ratchet. Section 4 of the November 10 paper names the executable under test: the researchers’ build of `libsignal-cli`, running as a fresh process.
 
-**Mechanism:** Researchers reviewed the formal statements, agents wrote proofs, and Lean’s kernel checked them. The group also reintroduced two previously fixed defects into isolated code. In both cases the altered program violated the corresponding property. That gives the reader a check on the question the proof was asked.
+**Mechanism:** Researchers reviewed the formal statements, agents wrote proofs, and Lean’s kernel checked them. The group also reintroduced two previously fixed defects by reverting each upstream fix and rebuilding the binary. In both cases the altered program violated the corresponding property. That gives the reader a check on the question the proof was asked.
 
 **Why it matters:** A proof can settle a claim about a particular binary while leaving another build or an omitted property untouched. The 26,000 lines are a guide to where judgment still goes. The line count alone would make a fairly poor review queue.
 

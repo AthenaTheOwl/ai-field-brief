@@ -5,6 +5,10 @@ go at the top.
 
 ## [Unreleased]
 
+### December 9, 2026
+
+- Reread the five December 8 issues against their sources. Four sentences in W46, W47 and W48 said more than the source or credited the wrong party; each is corrected with the smallest supported edit. The [review note](ops/editorial-reviews/2026-12-09.md) lists them.
+
 ### December 8, 2026
 
 - Published the five Friday issues from November 6 through December 4. The November 13 issue draws on seven daily briefs and dated public research. A separate weekly digest for that date could not be located.

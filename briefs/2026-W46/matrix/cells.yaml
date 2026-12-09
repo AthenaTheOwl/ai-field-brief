@@ -407,7 +407,7 @@ cells:
   mode: abstractive
   content: 'DeepMind reported about 6.5 million lines of machine-checked Lean proofs over roughly 26,000 lines
     of trusted specifications and AArch64 semantics. The team studied selected properties of Signal’s PQXDH
-    handshake and Triple Ratchet. Section 5 of the November 10 paper names the executable under test: the researchers’
+    handshake and Triple Ratchet. Section 4 of the November 10 paper names the executable under test: the researchers’
     build of `libsignal-cli`, running as a fresh process.'
   structured:
     source_published_at: '2026-11-10'
@@ -453,7 +453,7 @@ cells:
   lens_id: mechanism_extraction
   mode: abstractive
   content: Researchers reviewed the formal statements, agents wrote proofs, and Lean’s kernel checked them.
-    The group also reintroduced two previously fixed defects into isolated code. In both cases the altered program
+    The group also reintroduced two previously fixed defects by reverting each upstream fix and rebuilding the binary. In both cases the altered program
     violated the corresponding property. That gives the reader a check on the question the proof was asked.
   structured:
     source_published_at: '2026-11-10'
