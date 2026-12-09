@@ -342,3 +342,18 @@ Each entry has the shape:
 The five issues cover the weeks ending November 6 through December 4. They draw on 35 daily Systems Briefs, four weekly GenAI digests and dated public primary sources. The November 13 digest was unavailable. Each issue records its sources, evidence and the observation that would change each of its three calls.
 
 Fifteen Python publication checks and the lint, typecheck, test and production build tasks passed on the content tree. The matrix validator checked 6,581 cells across 39 files. The five records under `ops/run-records/run-w{45..49}-20261208.json` reference commit `ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3`. Each corresponding artifact replay under `ops/replay-records/` returned equivalent.
+
+## 2026-12-09 — efb2029 brief: publish the 2026-W50 field brief
+
+- scope: W50, December 5 through 9 of the week ending December 11, in the full format: six Top signals, 24
+  cells and all ten sections. December 10 and 11 are not covered.
+- acceptance: an independent skeptic re-opened 30 primaries live, checked 77 claims and corrected 14, none
+  dropped; record in `ops/w50/skeptic-review.json`.
+- proof:
+  - eighteen repository gates passed locally on the content tree, including `cadence_check` and `voice_lint`;
+    the CI test step passed, 340 passed and 36 skipped
+  - 111 of 111 quoted spans verified verbatim against live sources
+  - `ops/run-records/run-w50-20261209.json` binds to efb202977f51e1c34869b7ba7d5655584f9374cc
+  - the replay record under `ops/replay-records/run-w50-20261209/` reports equivalent at that commit; no live
+    LLM re-execution is claimed
+- publication: pull request for branch CI; this record does not claim a deployment or email delivery.
