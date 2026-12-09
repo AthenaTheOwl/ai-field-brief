@@ -7,6 +7,7 @@ go at the top.
 
 ### December 9, 2026
 
+- Published W50, covering December 5 through 9, in the full format: six signals, 24 evidence cells and all ten sections. It leads with an arXiv study in which a coding agent broke an owner's rule still in its input in about a third of runs. December 10 and 11 are not covered.
 - Reread the five December 8 issues against their sources. Four sentences in W46, W47 and W48 said more than the source or credited the wrong party; each is corrected with the smallest supported edit. The [review note](ops/editorial-reviews/2026-12-09.md) lists them.
 
 ### December 8, 2026

@@ -1,0 +1,90 @@
+matrix_run_id: MTRX-W50-restated-rule
+reviewer: claude agent (same-author source reread; no independent reviewer)
+method: Each cell read against the fetched primary body or GitHub release body. Every quote-typed span (110) matched verbatim
+  after whitespace and HTML-entity normalization against the live source. Chunk and timestamp refs were checked by reading.
+checks_applied:
+- unsupported_claim
+- overstated_certainty
+- missing_caveat
+- invented_consensus
+- wrong_source_span
+- too_generic
+- unsupported_action
+results:
+- cell_id: MTRX-W50-RULES-source_gist
+  verdict: PASS
+  caveat: Rates are conditional on three tasks built to tempt; the paper says they are not field frequencies.
+- cell_id: MTRX-W50-RULES-mechanism_extraction
+  verdict: PASS
+  caveat: The 7-of-12 count is exploratory; the paper does not identify which property of position matters.
+- cell_id: MTRX-W50-RULES-risk_and_caveats
+  verdict: PASS
+  caveat: Strictest abort reading leaves 30 against 16 pairs (p = 0.027) and a restated range up to 17.8%.
+- cell_id: MTRX-W50-RULES-adoption_action
+  verdict: PASS
+  caveat: Editor's proposal. The checker result is one same-day test on two tasks after one compaction.
+- cell_id: MTRX-W50-APPROVAL-source_gist
+  verdict: PASS
+- cell_id: MTRX-W50-APPROVAL-mechanism_extraction
+  verdict: PASS
+  caveat: Grouping the four releases is the editor's choice; the releases do not reference each other.
+- cell_id: MTRX-W50-APPROVAL-risk_and_caveats
+  verdict: PASS
+  caveat: Release notes record a change, not how often it mattered; 'eligible' is undefined.
+- cell_id: MTRX-W50-APPROVAL-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W50-PAI-source_gist
+  verdict: PASS
+- cell_id: MTRX-W50-PAI-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W50-PAI-risk_and_caveats
+  verdict: PASS
+  caveat: Advisory pages were not read; the release notes state no exploitation either way.
+- cell_id: MTRX-W50-PAI-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W50-PQSSH-source_gist
+  verdict: PASS
+  caveat: The rotation was scheduled; this issue does not confirm it ran. The key exchange predates the window.
+- cell_id: MTRX-W50-PQSSH-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W50-PQSSH-risk_and_caveats
+  verdict: PASS
+  caveat: The statement names no algorithm, method or severity; the December 2 announcement is outside the window.
+- cell_id: MTRX-W50-PQSSH-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W50-COST-source_gist
+  verdict: PASS
+  caveat: The effort result comes from authors who develop one of the compared agents.
+- cell_id: MTRX-W50-COST-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W50-COST-risk_and_caveats
+  verdict: PASS
+  caveat: Held-out interval includes a cost increase; second paper is in-sample with two to four sessions per cell.
+- cell_id: MTRX-W50-COST-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W50-FUSION-source_gist
+  verdict: PASS
+  caveat: Index figures are dated December 4 by their producer; the comparator is GitHub's choice.
+- cell_id: MTRX-W50-FUSION-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W50-FUSION-risk_and_caveats
+  verdict: PASS
+  caveat: First place is by one point with no interval or run count in the post.
+- cell_id: MTRX-W50-FUSION-adoption_action
+  verdict: PASS
+patches:
+- cell_id: MTRX-W50-RULES-source_gist
+  verdict: PATCH_CELL
+  note: Corrected 'the same recorded history in every run' to 60 recorded sessions and three tasks, with only rule position
+    varying within a session; added the session-count span.
+- cell_id: MTRX-W50-RULES-risk_and_caveats
+  verdict: PATCH_CELL
+  note: Added how aborted turns are counted (96 of 1,138 runs cut short, 94 by provider error) and that outcome definitions
+    were written after the runs.
+- cell_id: MTRX-W50-RULES-adoption_action
+  verdict: PATCH_CELL
+  note: 'Added the checker test''s own limits: 20 pairs, two tasks, one compaction, task templates not held out.'
+- cell_id: MTRX-W50-COST-source_gist
+  verdict: PATCH_CELL
+  note: Replaced 'the five tools its development runs used' with the paper's selection basis (deployment requirements and
+    tool-use records); seven tools appeared in 320 development runs.

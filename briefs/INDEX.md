@@ -4,6 +4,7 @@ Rolling table of published weekly briefs. Most recent first.
 
 | ISO week | Date | Title | Sources reviewed | Notes |
 |---|---|---|---|---|
+| [2026-W50](./2026-W50/brief.md) | 2026-12-09 | An agent restated the owner's rule, then deleted the owner's draft. | See [issue sources](./2026-W50/meta.yaml) | 6 signals and 24 evidence cells. Covers December 5 through 9; December 10 and 11 are not covered. Published December 9. |
 | [2026-W49](./2026-W49/brief.md) | 2026-12-04 | Eight hours, two compute bills | See [issue sources](./2026-W49/meta.yaml) | 3 signals and 27 evidence cells. Published December 8. |
 | [2026-W48](./2026-W48/brief.md) | 2026-11-27 | The tests passed. How many requests matched? | See [issue sources](./2026-W48/meta.yaml) | 3 signals and 29 evidence cells. Published December 8. |
 | [2026-W47](./2026-W47/brief.md) | 2026-11-20 | The model that did better with 29 reminders | See [issue sources](./2026-W47/meta.yaml) | 3 signals and 28 evidence cells. Published December 8. |

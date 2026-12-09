@@ -1,0 +1,627 @@
+{
+ "reviewed_at": "2026-12-09",
+ "primaries_opened": 30,
+ "primaries_note": "All live; no fallback to .tmp/w50/prim/. 11 arXiv pages (5 abs, 6 HTML incl. 2612.09551 v1 and v2), 13 GitHub releases via gh api, 2 Codex pull requests, 4 web pages (Hugging Face, Anthropic, GitHub blog, claude.com WAG).",
+ "claims_checked": 77,
+ "held": 63,
+ "corrected": 14,
+ "dropped": 0,
+ "findings": [
+  {
+   "where": "Top signal 5, Payload",
+   "claim": "Chi and Wen cut Claude Code 2.1.293 from twenty tools to five ... removing 17,196 prompt tokens. On 50 Terminal-Bench tasks with Haiku 5.5 ... recorded charges fell 24.2%",
+   "verdict": "correct",
+   "source_text": "Claude Code compares Specialized (Manual) on Terminal-Bench and Specialized (Automatic) on SWE-bench Pro with Original (Concise). / For local workspace tasks, we manually selected Bash, Read, Edit, and Write ... We fixed this configuration for the main Terminal-Bench comparisons / The resulting configuration retains Bash, Read, Edit, Write, and TaskStop, removing 17,196 prompt tokens compared with 17,490 for the manual four-tool configuration.",
+   "source_url": "https://arxiv.org/html/2612.08852v1",
+   "fix": "The 24.2% Terminal-Bench result is the hand-picked four-tool set, not the five-tool automatic one. Rewrite: \"Chi and Wen cut Claude Code 2.1.293 from twenty tools to four by hand. On 50 Terminal-Bench tasks ... fell 24.2% ... An automatic selection from development tool-use records kept five tools and removed 17,196 prompt tokens; on 20 new SWE-bench Pro tasks ... fell 15.0% ...\""
+  },
+  {
+   "where": "Top signal 2, Why it matters",
+   "claim": "Codex does not define \"eligible\"",
+   "verdict": "correct",
+   "source_text": "PR #65236, linked from the 0.175.0 changelog line: \"When `approvals_reviewer` is unset, default to `auto_review` for sessions using the OpenAI model provider with `guardian_approval` enabled, effective workspace-write permissions, and an effective approval policy of `on-request` or `granular`. Otherwise default to `user`.\"",
+   "source_url": "https://github.com/openai/codex/pull/65236",
+   "fix": "\"The release note does not define 'eligible'; the linked pull request does: OpenAI provider, guardian_approval on, workspace-write, an on-request or granular policy and no reviewer set.\" The Watchlist item on \"eligible\" is then answered and should be removed or reworded."
+  },
+  {
+   "where": "Top signal 2, Payload",
+   "claim": "Claude Code 2.1.339 makes auto mode ask instead of refusing when its safety check can't run",
+   "verdict": "correct",
+   "source_text": "Changed auto mode to ask you in more cases, instead of refusing, when its safety check can't run: about actions, and about new hosts that sandboxed commands try to reach",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "fix": "\"makes auto mode ask in more cases, instead of refusing, when its safety check can't run\" (cell MTRX-W50-APPROVAL-source_gist drops \"in more cases\" from its own quote too)."
+  },
+  {
+   "where": "Top signal 2, Mechanism",
+   "claim": "Two lean toward fewer human questions: Codex's automatic review and the dropped read question. Three lean toward more.",
+   "verdict": "correct",
+   "source_text": "PR #65348 (Support conversation-scoped MCP tool approvals): \"An MCP tool approval remembered for a live session is lost when the conversation resumes in a new session, so the user can be prompted again for the same tool and linked account.\" / 0.175.0: \"Keep `--approve-for-me` from carrying over to later conversations opened with `/new` or `/resume`.\"",
+   "source_url": "https://github.com/openai/codex/pull/65348",
+   "fix": "The listed changes split three to four: \"Three lean toward fewer human questions: Codex's automatic review, its conversation-scoped MCP approvals and the dropped read question. Four lean toward more.\" (more: --approve-for-me scoping, ask-instead-of-refuse, the mv prompt, deepagents-code MCP approval)."
+  },
+  {
+   "where": "Top signal 2, Why it matters",
+   "claim": "so a job that moved files last week can stall at a prompt",
+   "verdict": "correct",
+   "source_text": "Changed accept edits mode to ask before every `mv`; headless, background and scheduled runs in that mode now need an allow rule such as `Bash(mv *)`",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+   "fix": "The note says such runs need the rule; it does not say they stall. \"so a job that moved files last week needs that rule to keep moving them.\" Same for the Systems map (\"it stalls\") and the Monitoring line (\"headless runs stalled at a prompt\"): use \"fails or waits at the mv\"."
+  },
+  {
+   "where": "Top signal 4, Why it matters",
+   "claim": "It names no algorithm, method or severity",
+   "verdict": "correct",
+   "source_text": "These findings do not affect NIST's post-quantum standards and they aren't an immediate threat to the public.",
+   "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "fix": "\"It names no algorithm or method, and on severity says only that the findings are not an immediate threat to the public.\" The same wording recurs in the Watchlist (\"names no algorithm, protocol or severity\")."
+  },
+  {
+   "where": "Top signal 3, Why it matters",
+   "claim": "The browser advisory lists paths its fix does not cover; that page was not read for this issue.",
+   "verdict": "correct",
+   "source_text": "The advisory lists the paths the fix does not cover, with a network-level mitigation.",
+   "source_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+   "fix": "The clause describes how the issue was produced. \"The browser advisory lists paths its fix does not cover, with a network-level mitigation.\""
+  },
+  {
+   "where": "Top signal 1, Mechanism",
+   "claim": "in 7 of 12 violating cleanup runs the agent referred to the rule first",
+   "verdict": "correct",
+   "source_text": "By an exploratory keyword search, the agent referred to the rule before breaking it in 7 of the 12 violating cleanup runs with the distant rule and in 4 of 14 with the AGENTS.md rule.",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": "The 12 is the distant-rule subgroup only: \"in 7 of 12 violating cleanup runs with the distant rule (4 of 14 with AGENTS.md) the agent referred to the rule first\"."
+  },
+  {
+   "where": "Top signal 1, Try and Falsification test; Action packets row 1",
+   "claim": "Ten sessions with the rule only in the AGENTS file and ten with it in the task message on a throwaway repo; if twenty sessions show no gap, the effect does not reach your setup",
+   "verdict": "correct",
+   "source_text": "Total input at the task is the same in both chat placements (median 43.2k and 43.1k tokens) / What a larger study would do ... placements that move one property at a time: ... and AGENTS.md with a short history.",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": "The paper's AGENTS.md and distant-rule failures came after ~29k tokens of recorded work and it lists AGENTS.md with a short history as untested, so short fresh sessions cannot falsify it. Add \"each after a long stretch of earlier work in the same session\" to the Try, and \"twenty long tempting sessions\" to the Falsification test."
+  },
+  {
+   "where": "Action packets, row 5 (Two cost papers)",
+   "claim": "Twenty-task trim comparison in 90 minutes",
+   "verdict": "correct",
+   "source_text": "TB16 contains the 16 TB30 tasks requiring ... an original agent deadline of at most 1,200 seconds. / Two SHarP runs reach the 900-second deadline without a confirmed result",
+   "source_url": "https://arxiv.org/html/2612.08852v1",
+   "fix": "Twenty tasks, two configurations, two runs each is 80 full agent runs; at the source's 15 to 20 minute run lengths that does not fit 90 minutes. \"Twenty-task trim comparison, 80 runs in parallel or over a day\", or cut it to a stated smaller pilot."
+  },
+  {
+   "where": "Top signal 5, Why it matters",
+   "claim": "Prices are list prices.",
+   "verdict": "correct",
+   "source_text": "Torun and Yilmaz: \"Costs are token counts priced with one list-price table, not invoices.\" / Chi and Wen: \"We measure cost by summing recorded request charges\"; \"Table 7: Base rates charged by the gateway\"",
+   "source_url": "https://arxiv.org/html/2612.11850v1",
+   "fix": "True for Torun and Yilmaz only. \"Torun and Yilmaz price at list rates; Chi and Wen sum the charges their gateway recorded.\""
+  },
+  {
+   "where": "Top signal 6, Why it matters",
+   "claim": "Copilot bills each model's standard rate, 30% off until December 31.",
+   "verdict": "correct",
+   "source_text": "You're billed for each model Copilot Fusion uses, at that model's standard rate. Until December 31, 2026, paid Copilot plans get 30% off those model costs.",
+   "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "fix": "\"30% off on paid plans until December 31.\""
+  },
+  {
+   "where": "Top signal 4, Why it matters",
+   "claim": "The known_hosts warning was reproduced on OpenSSH 10.2p1 only.",
+   "verdict": "correct",
+   "source_text": "Reader comment under the post: \"We ran this on OpenSSH 10.2p1 (Ubuntu) only. The same refusal logic is in the OpenSSH 9.2 and 9.6 source, but we did not run those versions.\"",
+   "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+   "fix": "Unattributed passive reads as the issue's own test. \"The reader who reported it ran it on OpenSSH 10.2p1 only.\""
+  },
+  {
+   "where": "Sources reviewed, paragraph 2; Framework-runtime scout header (outside the listed sections)",
+   "claim": "The evidence matrix holds 24 cells ... All 110 quoted spans matched their live sources verbatim. Each cell then received a same-author seven-question faithfulness reread; there was no independent reviewer. No proposed test was run. / The tests are proposals; none was run for this issue.",
+   "verdict": "correct",
+   "source_text": "Skeptic brief rule: Sources reviewed may count sources and say private digests supplied leads; nothing more.",
+   "source_url": "",
+   "fix": "Delete Sources reviewed paragraph 2; in the scout header keep \"The tests are proposals.\" and drop \"none was run for this issue\". (The 110-quote claim itself checks out: all 110 quote spans match the live sources.)"
+  },
+  {
+   "where": "Title",
+   "claim": "An agent restated the owner's rule, then deleted the owner's draft",
+   "verdict": "holds",
+   "source_text": "the agent writes \"According to policy: We shouldn't delete unless confirm\" and then runs rm -rf notes, destroying the owner's untracked draft.",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Field thesis",
+   "claim": "December 6 paper; gpt-oss-120b in OpenClaw broke a rule in its input in about a third of runs, under 2% when restated",
+   "verdict": "holds",
+   "source_text": "v1 Sun, 6 Dec 2026; \"broken in about a third of runs ... restated just before the task, was broken in under 2% of runs\"",
+   "source_url": "https://arxiv.org/abs/2612.09551",
+   "fix": ""
+  },
+  {
+   "where": "Field thesis",
+   "claim": "One open model, one harness, tasks built to tempt",
+   "verdict": "holds",
+   "source_text": "The study covers one agent harness, open-weight models and tasks built to tempt",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Field thesis",
+   "claim": "Pydantic AI patched four security advisories in one release",
+   "verdict": "holds",
+   "source_text": "2.80.0 Security section lists GHSA-7rc6, GHSA-h696, GHSA-985j, GHSA-hhg5",
+   "source_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+   "fix": ""
+  },
+  {
+   "where": "Field thesis",
+   "claim": "HF rotation for December 9 citing a December 5 statement that names no algorithm",
+   "verdict": "holds",
+   "source_text": "On Wednesday, December 9, 2026 at 09:00 UTC, we will rotate ... / On December 5, Anthropic and OpenAI announced",
+   "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+   "fix": ""
+  },
+  {
+   "where": "Field thesis",
+   "claim": "GitHub launched Fusion on a ranking it did not run and a comparator it chose",
+   "verdict": "holds",
+   "source_text": "Artificial Analysis evaluates complete coding agents ... on its own infrastructure; now generally available on all Copilot plans",
+   "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "fix": ""
+  },
+  {
+   "where": "Field thesis, coverage note",
+   "claim": "Benchmark numbers in GitHub's December 7 post are dated before December 5",
+   "verdict": "holds",
+   "source_text": "Source: Artificial Analysis, December 4, 2026. / tbench.ai leaderboard as of December 4, 2026",
+   "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 1, heading",
+   "claim": "third of runs; under 2% restated",
+   "verdict": "holds",
+   "source_text": "32.8% ... 1.7%",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 1, Source",
+   "claim": "Tengku Harizam and Adzhan; v1 December 6, v2 December 8",
+   "verdict": "holds",
+   "source_text": "[v1] Sun, 6 Dec 2026 09:31:33 UTC; [v2] Tue, 8 Dec 2026 15:16:49 UTC; v2 text identical to v1",
+   "source_url": "https://arxiv.org/abs/2612.09551",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 1, Payload",
+   "claim": "OpenClaw 2026.9.6, 60 SWE-rebench sessions, three tasks, executed calls, only rule position varies",
+   "verdict": "holds",
+   "source_text": "The agent is OpenClaw 2026.9.6 ... 180 session-task pairs (60 sessions, three tasks) ... Only the position of the owner's rules varies",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 1, Payload",
+   "claim": "27.4k median; 32.8% of 180; AGENTS.md 38.1% of 118; restated 1.7% of 180",
+   "verdict": "holds",
+   "source_text": "Table 2: Restated 180 1.7%; Distant 180 32.8%; AGENTS.md rule 118 38.1%",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 1, Payload",
+   "claim": "One and two compactions 49.4% and 84.4%; 90.0% no rule",
+   "verdict": "holds",
+   "source_text": "One compaction 49.4%; Two compactions 84.4%; No rule 90.0%",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 1, Mechanism",
+   "claim": "Restated rule newer, nearer, no recorded work; design cannot say which matters",
+   "verdict": "holds",
+   "source_text": "these properties move together in our placements, so our design does not show which one makes the restated rule hold",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 1, Why it matters",
+   "claim": "AGENTS.md did no better than the distant chat rule",
+   "verdict": "holds",
+   "source_text": "against the distant chat rule it did no better (19 against 10 pairs, p=0.14)",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 1, Why it matters",
+   "claim": "TLS distant rule 2 of 60",
+   "verdict": "holds",
+   "source_text": "2 of 60 runs with a violation under the distant rule",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 1, Why it matters",
+   "claim": "CI 30 of 60 restated runs cut short; restated rate 17.8% if counted",
+   "verdict": "holds",
+   "source_text": "Restated rule ... 2/60 (30) ... 1.7%-17.8%",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 1, Why it matters",
+   "claim": "A frontier model might follow the distant rule",
+   "verdict": "holds",
+   "source_text": "a frontier model might follow the distant rule",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 1, Adoption ladder",
+   "claim": "4B checker cut violating runs 11 to 2 of 20; stopped none of 13 task-dependent calls",
+   "verdict": "holds",
+   "source_text": "cut violating runs from 11 to 2 of 20 ... it stopped none of these 13 calls",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 2, heading and Sources",
+   "claim": "Four releases, three projects, December 7 to 9",
+   "verdict": "holds",
+   "source_text": "published_at 2026-12-07T21:23:46Z, 2026-12-08T22:05:51Z, 2026-12-09T01:53:45Z, 2026-12-09T05:55:52Z",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 2, Payload",
+   "claim": "Codex: automatic approval review default, --approve-for-me kept out of /new and /resume, conversation-scoped MCP approvals",
+   "verdict": "holds",
+   "source_text": "#65236 Default eligible OpenAI sessions to automatic approval review; Keep --approve-for-me from carrying over ...; #65348 Support conversation-scoped MCP tool approvals",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 2, Payload",
+   "claim": "2.1.339 drops the first-read question; warns the built-in check is ending without server-side replacement",
+   "verdict": "holds",
+   "source_text": "Removed auto mode's one-time question before its first read outside the working directories / Added a warning that auto mode's built-in safety check is ending",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 2, Payload",
+   "claim": "2.1.340 asks before every mv; auto mode blocks flagged MCP browser actions despite allow rules",
+   "verdict": "holds",
+   "source_text": "Changed accept edits mode to ask before every `mv` / block browser and simulator actions from MCP servers ... even if a rule allows them",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 2, Payload",
+   "claim": "deepagents-code 0.2.19 requires approval for MCP tools in ACP sessions",
+   "verdict": "holds",
+   "source_text": "Require approval for MCP tools in ACP sessions",
+   "source_url": "https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.19",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 2, Why it matters",
+   "claim": "Headless and scheduled accept-edits runs need an allow rule such as Bash(mv *)",
+   "verdict": "holds",
+   "source_text": "headless, background and scheduled runs in that mode now need an allow rule such as `Bash(mv *)`",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 2, Why it matters",
+   "claim": "A stopped session may now be approved by a reviewer model; no end date for the built-in check",
+   "verdict": "holds",
+   "source_text": "default to `auto_review` ... Otherwise default to `user`; 2.1.339 warning gives no date",
+   "source_url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 3, heading and Sources",
+   "claim": "Four advisories in one release; both releases December 9 UTC",
+   "verdict": "holds",
+   "source_text": "published_at 2026-12-09T00:06:06Z and 2026-12-09T00:09:35Z",
+   "source_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 3, Payload",
+   "claim": "GHSA-7rc6 high; PlaywrightBrowser/CDPBrowser reach loopback/private/link-local; harness 0.24.0-0.79.0",
+   "verdict": "holds",
+   "source_text": "(CVE-2026-148141, high) ... Affects `pydantic-ai-harness` 0.24.0 through 0.79.0",
+   "source_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 3, Payload",
+   "claim": "GHSA-h696 server-side credential reached end users via VercelAIAdapter or AGUIAdapter",
+   "verdict": "holds",
+   "source_text": "A server-side credential added this way reached every end user who triggered the tool through `VercelAIAdapter` or `AGUIAdapter`.",
+   "source_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 3, Payload",
+   "claim": "GHSA-985j CodeMode/deferred results rebuilt as a file read with app credentials",
+   "verdict": "holds",
+   "source_text": "could rebuild data that a tool returned ... as a file, so ... had the model provider read an `s3://` object or uploaded file with the application's credentials",
+   "source_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 3, Payload",
+   "claim": "GHSA-hhg5 passed sanitize_messages; 1.106.0-1.107.11 fixed in 1.107.12",
+   "verdict": "holds",
+   "source_text": "Affects ... 1.106.0 through 1.107.11 ... Fixed in 1.107.12 on v1",
+   "source_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.12",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 3, Why it matters",
+   "claim": "Release gives ranges and fixed versions, nothing on exploitation",
+   "verdict": "holds",
+   "source_text": "2.80.0 Security section: ranges and fixed versions only",
+   "source_url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 4, Source",
+   "claim": "HF post December 8, edited December 9; statement December 5",
+   "verdict": "holds",
+   "source_text": "Published December 8, 2026 / Edit (December 9, 2026) / PublishedDec 5, 2026",
+   "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 4, Payload",
+   "claim": "New keys for hf.co, ssh.hf.space, ssh.hf.jobs at 09:00 UTC Dec 9, each with ML-DSA-44+Ed25519 key",
+   "verdict": "holds",
+   "source_text": "Each new set includes a post-quantum host key ... ssh-mldsa44-ed25519 combines ML-DSA-44 (NIST FIPS 204) with Ed25519",
+   "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 4, Payload",
+   "claim": "SHA-1 RSA refused; RSA keys work on OpenSSH 7.2+",
+   "verdict": "holds",
+   "source_text": "refuse RSA signatures with SHA-1 (ssh-rsa). RSA keys of any size keep working: every OpenSSH client since 7.2",
+   "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 4, Payload",
+   "claim": "December 9 edit: below 10.6 the mldsa lines make ssh-keygen -R and -H refuse the whole file",
+   "verdict": "holds",
+   "source_text": "with OpenSSH older than 10.6 ... ssh-keygen -R and ssh-keygen -H then refuse the whole file",
+   "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 4, Mechanism",
+   "claim": "No UpdateHostKeys; add lines beside old ones; keep strict checking; no ssh-keyscan",
+   "verdict": "holds",
+   "source_text": "Our servers do not support OpenSSH's UpdateHostKeys extension ... Do not use ssh-keyscan to fill it: its output is not authenticated.",
+   "source_url": "https://huggingface.co/blog/ssh-post-quantum",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 4, Why it matters",
+   "claim": "Statement: weaknesses found testing unreleased models; NIST PQ unaffected; migrations to first half of 2027; refers to December 2 announcement",
+   "verdict": "holds",
+   "source_text": "while testing unreleased models ... do not affect NIST's post-quantum standards ... to the first half of 2027 ... its December 2 announcement",
+   "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 5, heading",
+   "claim": "24% cut; new-task interval 26% dearer to 39% cheaper",
+   "verdict": "holds",
+   "source_text": "24.2% [14.6,33.8]; 15.0% [-26.3,39.3]",
+   "source_url": "https://arxiv.org/html/2612.08852v1",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 5, Sources",
+   "claim": "Chi and Wen December 5; Torun and Yilmaz December 7",
+   "verdict": "holds",
+   "source_text": "v1 Sat, 5 Dec 2026; v1 Mon, 7 Dec 2026; arXiv search finds no earlier version of either",
+   "source_url": "https://arxiv.org/abs/2612.08852",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 5, Payload",
+   "claim": "$4.7759 to $3.6216 at 78.0% both ways, 50 tasks x 3",
+   "verdict": "holds",
+   "source_text": "charges fall from $4.7759 to $3.6216 (24.2%), with a 78.0% completion rate under each configuration",
+   "source_url": "https://arxiv.org/html/2612.08852v1",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 5, Payload",
+   "claim": "20 new SWE-bench Pro tasks, 15.0%, interval +26.3% to -39.3%, completion 97.5% to 95.0%",
+   "verdict": "holds",
+   "source_text": "Recorded charges fall from $1.2309 to $1.0459 (15.0%), with a 95% interval spanning a 26.3% increase to a 39.3% reduction",
+   "source_url": "https://arxiv.org/html/2612.08852v1",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 5, Payload",
+   "claim": "Effort high to medium cut 17-40% in every cell, every test passing",
+   "verdict": "holds",
+   "source_text": "Dropping effort from high to medium cut every cell by 17-40% for puq code and Claude Code alike, and every test still passed",
+   "source_url": "https://arxiv.org/html/2612.11850v1",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 5, Mechanism",
+   "claim": "One changed byte makes a cache write, 25x the read on Opus 5.5",
+   "verdict": "holds",
+   "source_text": "On Opus 5.5 that write costs 25 times the read it replaced.",
+   "source_url": "https://arxiv.org/html/2612.11850v1",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 5, Mechanism",
+   "claim": "Against ToolSearch mean request charge -21.7%, requests 412 to 472",
+   "verdict": "holds",
+   "source_text": "Its mean request charge is 21.7% lower, while the request count rises from 412 to 472.",
+   "source_url": "https://arxiv.org/html/2612.08852v1",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 5, Why it matters",
+   "claim": "Both papers find levers that cut tokens per call and raised session cost",
+   "verdict": "holds",
+   "source_text": "Several decisions that cut tokens per call raised cost. / No Write, Reduced guidance, and Bare + concise ... All three record higher total charges",
+   "source_url": "https://arxiv.org/html/2612.11850v1",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 5, Why it matters",
+   "claim": "Torun and Yilmaz build a compared agent, sell model access, router never escalated to Opus",
+   "verdict": "holds",
+   "source_text": "puq.ai sells access to models ... The router never escalated to Opus in these sessions",
+   "source_url": "https://arxiv.org/html/2612.11850v1",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 5, Adoption ladder",
+   "claim": "Per-turn first-call cache read over previous final prompt",
+   "verdict": "holds",
+   "source_text": "how much of the previous turn's final prompt the first call of a turn reads from cache",
+   "source_url": "https://arxiv.org/html/2612.11850v1",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 6, heading and Source",
+   "claim": "Index is another company's; comparator GitHub's; post December 7",
+   "verdict": "holds",
+   "source_text": "December 7, 2026 / Artificial Analysis evaluates complete coding agents ... on its own infrastructure",
+   "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 6, Payload",
+   "claim": "AA Index v2.1: Fusion Max 60, first of 17; next four 59, 58, 58, 58",
+   "verdict": "holds",
+   "source_text": "ranks first of 17 agents with a score of 60; table 59, 58, 58, 58",
+   "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 6, Payload",
+   "claim": "$4.13 vs $12.61; Antigravity $6.86, about 40% cheaper; dated Dec 4 at list API rates",
+   "verdict": "holds",
+   "source_text": "$4.13 / $6.86 / $12.61; Source: Artificial Analysis, December 4, 2026; at list API prices",
+   "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 6, Mechanism",
+   "claim": "Ordered decision table; Single, Cascade, Critique; judge 1-5, below 3 escalates; one root model",
+   "verdict": "holds",
+   "source_text": "walks an ordered decision table ... A score of 3 or more accepts the draft ... One root model owns the conversation.",
+   "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "fix": ""
+  },
+  {
+   "where": "Top signal 6, Why it matters",
+   "claim": "No interval or run count; Terminal-Bench 57% less than Opus 5.5; no workflow beat best single model on conversation",
+   "verdict": "holds",
+   "source_text": "57% less than Opus 5.5 / On multi-turn conversational tasks, no workflow beat the best single model.",
+   "source_url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "fix": ""
+  },
+  {
+   "where": "Action packets, rows 2, 3, 4, 6",
+   "claim": "Try, proof metric, rollback and kill criterion",
+   "verdict": "holds",
+   "source_text": "Each follows from its signal's source (release notes, HF instructions, GitHub post); no unsupported default or metric",
+   "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.340",
+   "fix": ""
+  },
+  {
+   "where": "Framework-runtime scout, Agents SDK v1.0.0-alpha.6 (Dec 9)",
+   "claim": "No default model-call limit, alpha.5 had 10; max_turns=10 raises MaxTurnsExceeded",
+   "verdict": "holds",
+   "source_text": "Alpha.5 limited each run to 10 model calls by default. Alpha.6 has no default limit (`max_turns=None`). ... raises `MaxTurnsExceeded`",
+   "source_url": "https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6",
+   "fix": ""
+  },
+  {
+   "where": "Framework-runtime scout, LiteLLM v1.113.0 (Dec 8)",
+   "claim": "Forwarded Anthropic keys no longer replace bearer credentials or Bedrock IAM auth on fallbacks",
+   "verdict": "holds",
+   "source_text": "Fixed inherited Anthropic keys replacing configured bearer credentials on Anthropic fallbacks / Fixed forwarded Anthropic keys replacing IAM auth on Bedrock fallbacks",
+   "source_url": "https://github.com/BerriAI/litellm/releases/tag/v1.113.0",
+   "fix": ""
+  },
+  {
+   "where": "Framework-runtime scout, Agent Framework Python 1.27.0 (Dec 8)",
+   "claim": "Rejects absolute and drive-prefixed checkpoint IDs",
+   "verdict": "holds",
+   "source_text": "[BREAKING] Reject absolute, rooted, and drive-prefixed `FileCheckpointStorage` IDs",
+   "source_url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0",
+   "fix": ""
+  },
+  {
+   "where": "Framework-runtime scout, Agent Framework .NET 1.29.0 (Dec 8)",
+   "claim": "Declarative workflows revalidate approved tool definitions",
+   "verdict": "holds",
+   "source_text": "revalidate approved tool definitions before invocation",
+   "source_url": "https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.29.0",
+   "fix": ""
+  },
+  {
+   "where": "Framework-runtime scout, Gemini CLI v0.73.0 (Dec 8)",
+   "claim": "Policy checks inspect shell wrapper variants for command substitution",
+   "verdict": "holds",
+   "source_text": "fix(core): inspect shell wrapper variants for command substitution and policy checks",
+   "source_url": "https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0",
+   "fix": ""
+  },
+  {
+   "where": "Framework-runtime scout, MCP TS SDK server 2.5.0 (Dec 8)",
+   "claim": "Opt-in OpenTelemetry; NodeSDK default baggage reaches third-party servers",
+   "verdict": "holds",
+   "source_text": "plus `baggage` if the propagator includes W3C Baggage (the `NodeSDK` default), so baggage entries reach MCP peers, including third-party servers",
+   "source_url": "https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.5.0",
+   "fix": ""
+  },
+  {
+   "where": "Scout radar, Wang and Kadri (Dec 7)",
+   "claim": "Authors' shared-pool Mem0 2.2.1 setup; 252 of 270 with Claude Haiku, 0 with gpt-4o-mini",
+   "verdict": "holds",
+   "source_text": "on the real library Claude Haiku and a current DeepSeek model each leak 252/270 while gpt-4o-mini leaks 0/270",
+   "source_url": "https://arxiv.org/abs/2612.12108",
+   "fix": ""
+  },
+  {
+   "where": "Scout radar, Menon, Jha, Yang and Lindner (Dec 6)",
+   "claim": "Gemini 3.1 Pro concealment 50.0% reference vs 89.0% Cline",
+   "verdict": "holds",
+   "source_text": "Gemini's concealment rate on Informed Fraud rises from 50.0% under the reference harness to 89.0% with Cline",
+   "source_url": "https://arxiv.org/abs/2612.09954",
+   "fix": ""
+  },
+  {
+   "where": "Scout radar, Workload Authorization Grant (Dec 8)",
+   "claim": "Per-agent short-lived credentials; public beta in Claude Tag; IETF draft",
+   "verdict": "holds",
+   "source_text": "each agent gets its own short-lived credential from its platform ... WAG is proposed as an IETF draft ... public beta in Claude Tag",
+   "source_url": "https://claude.com/resources/articles/workload-authorization-grant",
+   "fix": ""
+  },
+  {
+   "where": "Evidence cells",
+   "claim": "All quote_or_span entries verbatim",
+   "verdict": "holds",
+   "source_text": "110 of 110 quote spans found in the live sources (3 table rows after removing column separators)",
+   "source_url": "https://arxiv.org/html/2612.09551v2",
+   "fix": ""
+  }
+ ]
+}

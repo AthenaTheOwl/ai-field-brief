@@ -1,0 +1,161 @@
+{
+ "window": "2026-12-05..2026-12-11 (covered through 2026-12-09)",
+ "method": "Every candidate dated from its own primary (arXiv submission line, page datePublished/article:published_time/<time>, URL date path, GitHub API published_at/created_at, Hugging Face createdAt). Digest dates never used.",
+ "counts": {
+  "digest_candidates": {
+   "files": "six daily digests 2026-12-05..09 (private, discovery only)",
+   "attempted": 37,
+   "in_window": 11,
+   "out_of_window": 18,
+   "undated_fetch_failed": 2,
+   "undated_no_date_on_page": 6,
+   "out_of_window_by_month": {
+    "2026-12": 12,
+    "2026-11": 5,
+    "2026-07": 1
+   }
+  },
+  "github_scout": {
+   "repos_checked": 32,
+   "repos_with_in_window_release": 17,
+   "in_window_releases": 107
+  },
+  "feed_sweep": {
+   "surfaces_attempted": 38,
+   "surfaces_ok": 38,
+   "surfaces_failed": [],
+   "surfaces_with_in_window_leads": 14,
+   "in_window_leads": 31
+  },
+  "arxiv": {
+   "in_window_listed": 1074,
+   "keyword_matches": 307,
+   "titles_screened": 85,
+   "read_in_full": 10
+  },
+  "primaries_fetched_in_full": {
+   "pages": 17,
+   "pages_failed": 0,
+   "release_bodies": 31
+  },
+  "quotes_verified_live": 110
+ },
+ "top_signals": [
+  {
+   "key": "RULES",
+   "surface": "context",
+   "url": "https://arxiv.org/abs/2612.09551v2",
+   "date": "2026-12-06/2026-12-08",
+   "how": "arXiv v1 and v2 submission lines",
+   "lead": "arXiv listing"
+  },
+  {
+   "key": "APPROVAL",
+   "surface": "tool-policy",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+   "date": "2026-12-07/2026-12-09",
+   "how": "GitHub published_at (four releases)",
+   "lead": "GitHub scout"
+  },
+  {
+   "key": "PAI",
+   "surface": "security",
+   "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0",
+   "date": "2026-12-09",
+   "how": "GitHub published_at",
+   "lead": "GitHub scout"
+  },
+  {
+   "key": "PQSSH",
+   "surface": "config",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "date": "2026-12-08",
+   "how": "datePublished; in-page edit dated December 9",
+   "lead": "registry feed"
+  },
+  {
+   "key": "COST",
+   "surface": "cost",
+   "url": "https://arxiv.org/abs/2612.08852",
+   "date": "2026-12-05/2026-12-07",
+   "how": "arXiv v1 submission lines",
+   "lead": "arXiv listing"
+  },
+  {
+   "key": "FUSION",
+   "surface": "eval",
+   "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+   "date": "2026-12-07",
+   "how": "datePublished",
+   "lead": "digest"
+  }
+ ],
+ "in_window_not_picked": [
+  {
+   "title": "Post-quantum certificate changes coming to Microsoft Edge",
+   "url": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
+   "date": "2026-12-04",
+   "disposition": "archive",
+   "why": "Byline and URL say December 4; only UTC metadata reads December 5."
+  },
+  {
+   "title": "OpenAI copy of the joint cryptography statement",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+   "date": "2026-12-05",
+   "disposition": "archive",
+   "why": "Same text as the Anthropic copy, which is cited."
+  },
+  {
+   "title": "Hosted agents on your own AKS cluster (Microsoft Foundry)",
+   "url": "https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/",
+   "date": "2026-12-07",
+   "disposition": "archive",
+   "why": "Preview announcement with no measurement."
+  },
+  {
+   "title": "Throughput optimal batching of tokens for LLM inference",
+   "url": "https://arxiv.org/abs/2612.08824",
+   "date": "2026-12-05",
+   "disposition": "archive",
+   "why": "Dated from its abstract page; not read in full."
+  },
+  {
+   "title": "Five market and policy news items on Nvidia and export controls (fool.com twice, toledoblade.com, journalarta.com, wearethefrontier.org)",
+   "url": "https://wearethefrontier.org/world/us/2026/12/09/congress-export-controls-nvidia-asml-china",
+   "date": "2026-12-07/2026-12-09",
+   "disposition": "archive",
+   "why": "Market and policy news with no builder action."
+  },
+  {
+   "title": "Write-path leak in shared agent memory",
+   "url": "https://arxiv.org/abs/2612.12108",
+   "date": "2026-12-07",
+   "disposition": "scout_radar",
+   "why": "Authors' own configuration with synthetic data; maintainers' response pending."
+  },
+  {
+   "title": "Agent harnesses in safety evaluations",
+   "url": "https://arxiv.org/abs/2612.09954",
+   "date": "2026-12-06",
+   "disposition": "scout_radar",
+   "why": "Harness effect shown; no vendor rerun yet."
+  },
+  {
+   "title": "Workload Authorization Grant",
+   "url": "https://claude.com/resources/articles/workload-authorization-grant",
+   "date": "2026-12-08",
+   "disposition": "scout_radar",
+   "why": "Beta on one vendor's platforms; second issuer pending."
+  }
+ ],
+ "fetch_blocked": [
+  {
+   "url": "https://404kresearch.substack.com/p/semianalysis-slashes-ai-accelerator",
+   "error": "HTTP 404"
+  },
+  {
+   "url": "https://fourweekmba.com/ai-semianalysis-puts-banned-nvidia-chips-in-china-at-3-2x-epoch/",
+   "error": "HTTP 403"
+  }
+ ]
+}
