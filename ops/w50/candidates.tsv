@@ -1,0 +1,38 @@
+date	section	label	url
+2026-12-05	Source appendix	GitHub release	https://github.com/openai/codex/releases/tag/rust-v0.174.0
+2026-12-06	Source appendix	Commit history	https://github.com/openai/codex/commits
+2026-12-06	Source appendix	release list	https://github.com/openai/codex/releases
+2026-12-06	Source appendix	Changelog	https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/
+2026-12-06	Source appendix	repository documentation	https://docs.github.com/en/repositories/creating-and-managing-repositories/about-repositories
+2026-12-07	1. AI / agents / LLMs — coding work becomes a team-owned conversation	Cursor	https://prod.cursor.com/en-US/changelog
+2026-12-07	3. Tech products and startups — FreeHand tests whether scaffolding has become dr	Project	https://microsoft.github.io/FreeHand/
+2026-12-07	3. Tech products and startups — FreeHand tests whether scaffolding has become dr	code	https://github.com/microsoft/FreeHand
+2026-12-08	1. AI / agents / LLMs — the coding runtime starts routing models turn by turn	GitHub	https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+2026-12-08	3. Tech products and startups — managed agents move onto customer-operated clust	Microsoft Foundry	https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/
+2026-12-08	Core map	Chrome set a March 15, 2027 distrust date	https://blog.google/security/keeping-https-connections-safe-in-chrome/
+2026-12-08	Core map	1.49% on Monday	https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nasdaq-tumbles-as-nvidia-s-ceo-controversy-and-anthropic-s-ai-slowdown-warning-rattle-wall-street/
+2026-12-08	1. AI / agents / LLMs: frontier models have become a cryptanalytic instrument, a	CryptanalysisBench	https://arxiv.org/html/2607.18538
+2026-12-08	1. AI / agents / LLMs: frontier models have become a cryptanalytic instrument, a	Post-AI Cryptography	https://arxiv.org/abs/2612.00760
+2026-12-08	1. AI / agents / LLMs: frontier models have become a cryptanalytic instrument, a	CompAct-Bench	https://arxiv.org/abs/2611.25673
+2026-12-08	2. Markets / moonshot stocks: the AI trade is being repriced on governance and d	The National	https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/
+2026-12-08	2. Markets / moonshot stocks: the AI trade is being repriced on governance and d	StockAnalysis	https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses
+2026-12-08	2. Markets / moonshot stocks: the AI trade is being repriced on governance and d	the 456X summary	https://404kresearch.substack.com/p/semianalysis-slashes-ai-accelerator
+2026-12-08	7. Geopolitics / policy: export control moves from chips to compute access, and 	ABC	https://www.abc.net.au/news/2026-12-04/china-ai-nvidia-compute-power-us-chip-export-controls/107457862
+2026-12-08	Research & repo radar	HF dataset	https://huggingface.co/datasets/IntelligenceLab/Long-Horizon-Terminal-Bench
+2026-12-08	Research & repo radar	EvoLink-Bench	https://arxiv.org/abs/2611.34400
+2026-12-08	Sources	Toledo Blade / AP: Nvidia and AI stocks drag Wall Street lower as Tesla tumbles 	https://www.toledoblade.com/business/stock-market/2026/12/07/nvidia-other-ai-stocks-drag-wall-street-lower-tesla-tumbles-10-percent/stories/20261207090
+2026-12-08	Sources	Microsoft Edge: Post-quantum certificate changes	https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/
+2026-12-09	Core map	found weaknesses in some internet cryptography	https://www.anthropic.com/news/joint-statement-cryptography
+2026-12-09	Core map	1.1T-parameter Ergo	https://huggingface.co/Amazon-FMR/Ergo
+2026-12-09	Core map	45% below its peak	https://journalarta.com/en/2026/12/09/nvidia-hovers-near-its-yearly-low-as-filing-delay-and-china-smuggling-charges-weigh/
+2026-12-09	1. AI / agents / LLMs — AI-discovered cryptographic weaknesses turn post-quantum	OpenAI copy	https://openai.com/index/joint-statement-recent-advances-cryptography/
+2026-12-09	1. AI / agents / LLMs — AI-discovered cryptographic weaknesses turn post-quantum	Paleka, Lermen, Galun & Tramèr (arXiv:2612.02638)	https://arxiv.org/abs/2612.02638
+2026-12-09	2. Markets / moonshot stocks — Nvidia's governance discount meets a 5% risk-free	Motley Fool explainer	https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/
+2026-12-09	3. Tech products / startups — Value is moving to the agent harness as open weigh	Qwen4-35B-A3B	https://huggingface.co/Qwen/Qwen4-35B-A3B
+2026-12-09	3. Tech products / startups — Value is moving to the agent harness as open weigh	Syllo-Eval (arXiv:2612.05459)	https://arxiv.org/abs/2612.05459
+2026-12-09	4. Energy / climate / compute — Data centers now pay their own grid costs, and t	GE Vernova's backlog plus slot reservations reached 122 GW	https://qntum.substack.com/p/122-gw-of-gas-demand-20-gw-of-output
+2026-12-09	4. Energy / climate / compute — Data centers now pay their own grid costs, and t	Throughput-optimal batching (arXiv:2612.08824)	https://arxiv.org/abs/2612.08824
+2026-12-09	7. Geopolitics / policy — Export controls are moving from chips to the people an	summary	https://wearethefrontier.org/world/us/2026/12/09/congress-export-controls-nvidia-asml-china
+2026-12-09	7. Geopolitics / policy — Export controls are moving from chips to the people an	1.5 GW of restricted Nvidia chips	https://fourweekmba.com/ai-semianalysis-puts-banned-nvidia-chips-in-china-at-3-2x-epoch/
+2026-12-09	Research & repo radar	Dual-Band Attention (2612.01823)	https://arxiv.org/abs/2612.01823
+2026-12-09	Research & repo radar	SealKV (2612.02036)	https://arxiv.org/abs/2612.02036

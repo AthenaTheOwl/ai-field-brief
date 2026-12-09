@@ -1,0 +1,177 @@
+iso_week: 2026-W50
+through_date: '2026-12-09'
+generated_at: '2026-12-09T22:30:00Z'
+generated_by: claude-agent (Claude Opus 5.5 via Claude Code)
+title: An agent restated the owner's rule, then deleted the owner's draft.
+volume: 33
+profile_id: personal
+registry_version: 14
+matrix_run_id: MTRX-W50-restated-rule
+sweep:
+  attempted: 108
+  succeeded: 106
+  failed: 2
+  skipped: 0
+source_mix:
+  primary_pages_cited: 9
+  framework_releases_cited: 12
+  pull_requests_cited: 0
+  framework_release_indexes: 32
+  registry_feed_surfaces: 38
+  failed_feed_surfaces: 0
+  internal_digest_inputs: 6
+top_signal_count: 6
+action_packet_count: 6
+scout_count: 3
+cell_count: 24
+notes:
+- 'Coverage: Saturday December 5 through Wednesday December 9, written December 9. December 10 and 11 fall in the same ISO
+  week and are not covered.'
+- Every lead was dated from its own page (arXiv submission line, page datePublished or article:published_time, URL date
+  path, GitHub published_at or created_at, Hugging Face createdAt). Digest dates were never used.
+- 'Digest leads by their own dates: 37 total; 11 in window, 18 out of window (12 earlier in December, 5 in November, 1 in
+  July), 8 undated. Of the 8, two failed to fetch (HTTP 404 and 403) and six pages carried no readable date.'
+- The Microsoft Edge post-quantum post carries article:published_time 2026-12-05T00:00:16Z but a December 4 byline and URL
+  date; it was held out of the window.
+- The GitHub API listed 107 releases published inside the window across 17 of 32 framework repositories. Release dates are
+  GitHub published_at.
+- All 38 registry feed and index surfaces returned; 14 produced 31 in-window leads, each re-dated from its own page.
+- arXiv listed 1,074 papers in window; 307 matched agent and evaluation keywords, 85 titles were screened, 10 papers were
+  read in full with their abstract pages.
+- 'Sweep counts: attempted 108 = 37 digest leads + 32 release indexes + 38 feed surfaces + 1 arXiv listing; failed 2 = the
+  two lead fetch failures. Seventeen full-page and 31 release-body fetches are counted inside those surfaces, not added.'
+- Six private daily digests (December 5 through 9) supplied discovery leads only. Their text, document ids and links are
+  not reproduced or cited; every claim cites a public primary.
+- 'Six Top signals on six action surfaces: context, tool-policy, security, config, cost, eval. Primary dates: arXiv 2612.09551
+  v1 December 6 and v2 December 8; Codex 0.175.0 December 9 01:53 UTC; Claude Code 2.1.339 December 7 and 2.1.340 December
+  8; deepagents-code 0.2.19 December 9 05:55 UTC; Pydantic AI 2.80.0 and 1.107.12 December 9 00:06 and 00:09 UTC; Hugging
+  Face December 8, edited December 9; joint statement December 5; arXiv 2612.08852 December 5 and 2612.11850 December 7;
+  GitHub December 7.'
+- 'Out-of-window figures kept out of headings and the Field thesis: the Artificial Analysis index and Terminal-Bench figures
+  in GitHub''s post (dated December 4), Hugging Face''s key exchange (live since December 3) and the December 2 government
+  announcement cited by the joint statement.'
+- 'Six source-item groups each received four lenses (source_gist, mechanism_extraction, risk_and_caveats, adoption_action):
+  24 cells. All 110 quote-typed spans matched verbatim against live sources (GitHub release bodies through the API, other
+  pages as tag-stripped HTML). The rules paper is cited at v2; its v1 HTML carries the same text apart from the version
+  and date line.'
+- All cells received a same-author seven-question faithfulness reread; four were patched (see matrix/faithfulness.yaml).
+  An independent skeptic then re-opened 30 primaries live and checked 77 claims, of which 63 held, 14 were corrected and none
+  was dropped (ops/w50/skeptic-review.json). The largest correction is that the 24.2% Terminal-Bench saving used a four-tool
+  set picked by hand, not the automatic five-tool set; Codex pull request 65236 also defines the sessions eligible for
+  automatic review.
+- 'Number caveats carried into prose and cell warnings: the rules paper''s rates are conditional on tasks built to tempt,
+  rest on two of three tasks, and widen to 1.7%-17.8% for the restated rule under the strictest abort reading; the held-out
+  cost interval runs from a 26.3% increase to a 39.3% reduction; the second cost paper is in-sample and by authors who sell
+  one compared agent; GitHub''s ''one-third'' holds against one comparator at list prices and its ''first'' is by one point.'
+- 'Earlier issues checked for overlap by URL and arXiv id: no pick appears before. Freehand ran in W49 and is in Archive
+  notes here.'
+- Action scores use config/scoring_model.yaml and the personal profile; scores live on matrix/action-candidates.yaml. No
+  proposed test was executed. No paid model calls, registration, email, push or deployment occurred.
+sources_reviewed:
+- label: Rules in the agent's input (arXiv 2612.09551)
+  url: https://arxiv.org/abs/2612.09551v2
+  disposition: top_signal
+- label: Codex rust-v0.175.0
+  url: https://github.com/openai/codex/releases/tag/rust-v0.175.0
+  disposition: top_signal
+- label: Claude Code 2.1.339
+  url: https://github.com/anthropics/claude-code/releases/tag/v2.1.339
+  disposition: top_signal
+- label: Claude Code 2.1.340
+  url: https://github.com/anthropics/claude-code/releases/tag/v2.1.340
+  disposition: top_signal
+- label: deepagents-code 0.2.19
+  url: https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.19
+  disposition: top_signal
+- label: Pydantic AI 2.80.0
+  url: https://github.com/pydantic/pydantic-ai/releases/tag/v2.80.0
+  disposition: top_signal
+- label: Pydantic AI 1.107.12
+  url: https://github.com/pydantic/pydantic-ai/releases/tag/v1.107.12
+  disposition: top_signal
+- label: Hugging Face post-quantum SSH
+  url: https://huggingface.co/blog/ssh-post-quantum
+  disposition: top_signal
+- label: Anthropic and OpenAI joint cryptography statement
+  url: https://www.anthropic.com/news/joint-statement-cryptography
+  disposition: top_signal
+- label: Specialize by Subtraction (arXiv 2612.08852)
+  url: https://arxiv.org/abs/2612.08852
+  disposition: top_signal
+- label: Where the Tokens Go (arXiv 2612.11850)
+  url: https://arxiv.org/abs/2612.11850
+  disposition: top_signal
+- label: GitHub Copilot Fusion launch
+  url: https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/
+  disposition: top_signal
+- label: OpenAI Agents SDK v1.0.0-alpha.6
+  url: https://github.com/openai/openai-agents-python/releases/tag/v1.0.0-alpha.6
+  disposition: scout
+- label: LiteLLM v1.113.0
+  url: https://github.com/BerriAI/litellm/releases/tag/v1.113.0
+  disposition: scout
+- label: Agent Framework Python 1.27.0
+  url: https://github.com/microsoft/agent-framework/releases/tag/python-1.27.0
+  disposition: scout
+- label: Agent Framework .NET 1.29.0
+  url: https://github.com/microsoft/agent-framework/releases/tag/dotnet-1.29.0
+  disposition: scout
+- label: Gemini CLI v0.73.0
+  url: https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0
+  disposition: scout
+- label: MCP TypeScript SDK server 2.5.0
+  url: https://github.com/modelcontextprotocol/typescript-sdk/releases/tag/%40modelcontextprotocol/server%402.5.0
+  disposition: scout
+- label: Write-path leak in shared agent memory (arXiv 2612.12108)
+  url: https://arxiv.org/abs/2612.12108
+  disposition: scout_radar
+- label: Agent harnesses in safety evaluations (arXiv 2612.09954)
+  url: https://arxiv.org/abs/2612.09954
+  disposition: scout_radar
+- label: Anthropic Workload Authorization Grant
+  url: https://claude.com/resources/articles/workload-authorization-grant
+  disposition: scout_radar
+- label: Microsoft Edge post-quantum certificate changes
+  url: https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/
+  disposition: archive
+- label: Freehand project page
+  url: https://microsoft.github.io/FreeHand/
+  disposition: archive
+- label: OpenAI copy of the joint cryptography statement
+  url: https://openai.com/index/joint-statement-recent-advances-cryptography/
+  disposition: archive
+- label: Microsoft Foundry hosted agents on AKS
+  url: https://devblogs.microsoft.com/foundry/hosted-agents-on-your-own-aks-public-preview/
+  disposition: archive
+- label: Anthropic Python SDK 2.18.0
+  url: https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.18.0
+  disposition: archive
+- label: Judge gating (arXiv 2612.08485)
+  url: https://arxiv.org/abs/2612.08485
+  disposition: archive
+- label: Livelock in the agent harness (arXiv 2612.09306)
+  url: https://arxiv.org/abs/2612.09306
+  disposition: archive
+- label: What makes an agent skill effective (arXiv 2612.12725)
+  url: https://arxiv.org/abs/2612.12725
+  disposition: archive
+- label: Process-rule adherence (arXiv 2612.12229)
+  url: https://arxiv.org/abs/2612.12229
+  disposition: archive
+- label: Small local agents after tool failure (arXiv 2612.08648)
+  url: https://arxiv.org/abs/2612.08648
+  disposition: archive
+- label: Throughput-optimal token batching (arXiv 2612.08824)
+  url: https://arxiv.org/abs/2612.08824
+  disposition: archive
+failures:
+- 'Lead fetch failures: 404kresearch.substack.com HTTP 404; fourweekmba.com HTTP 403. Neither carries a claim in this issue.'
+- Six digest leads had no readable date on their pages (Codex 0.174.0 release page, Codex commits and releases indexes,
+  a GitHub Docs page, the Cursor changelog index, the Freehand project page); none is dated or cited from those pages.
+- The Pydantic AI advisory pages were not fetched; the brief cites only the release notes.
+next_run:
+- Cover December 10 and 11 in W51's lookback.
+- Check whether the Hugging Face rotation ran as scheduled and whether the known_hosts note changed.
+- Look for a dated end to Claude Code auto mode's built-in safety check.
+- Watch for a Mem0 advisory on the shared-memory write-path leak.
+- Run the rule-placement count and the approval replay before claiming either result locally.
