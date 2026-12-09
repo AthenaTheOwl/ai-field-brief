@@ -12,7 +12,7 @@ matrix_run_id: MTRX-W47-context-on-demand
 
 ## Field thesis
 
-Give gpt-oss-120b all 199 of its own guidelines and it finished 51.2% of the tasks in IBM’s AppWorld test. Give it about 29 and it finished 55.4%, averaged over two runs. DeepSeek did better with the whole drawer. That makes “keep prompts short” a fairly expensive guess.
+Give gpt-oss-120b all 199 of its own guidelines and it finished 51.2% of the AppWorld tasks in IBM’s study. Give it about 29 and it finished 55.4%, averaged over two runs. DeepSeek did better with the whole drawer. That makes “keep prompts short” a fairly expensive guess.
 
 This week offers three places to put a meter. Google lets an agent fetch a tool’s parameter list the first time it needs it. IBM counts what an agent can finish with a smaller set of reminders. LangGraph supplies the cheapest check of the three. Ask a running conversation to forget, reload it, and see who’s still there.
 

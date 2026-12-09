@@ -26,7 +26,7 @@ Anthropic reported on November 25 how it tested its Messages API rewrite. The te
 
 One version might accept a field the other rejected, or build a different prompt while returning an apparently valid response. Comparing intermediate stages located the first divergence. Recording its position and length let engineers group failures without reading customer text.
 
-Porting the Python tests meant replacing their in-process mocks for billing and rate limits too. A green test could mean the assertion had become easier to satisfy. The early parity figure counts matching inputs in the sample. Replies had a separate comparison, and the sample changed during the migration.
+The Python tests mocked billing and rate limits in process, so they had to change along with the code. A green test could mean the assertion had become easier to satisfy. The early parity figure counts matching inputs in the sample. Replies had a separate comparison, and the sample changed during the migration.
 
 **Reusable pattern:** For a replay, record the output of the nondeterministic step once. Compare the deterministic work on both sides of it.
 
