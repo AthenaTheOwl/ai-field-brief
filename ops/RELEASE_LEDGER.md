@@ -357,3 +357,19 @@ Fifteen Python publication checks and the lint, typecheck, test and production b
   - the replay record under `ops/replay-records/run-w50-20261209/` reports equivalent at that commit; no live
     LLM re-execution is claimed
 - publication: pull request for branch CI; this record does not claim a deployment or email delivery.
+
+## 2026-12-20 — d809bf4 W51, The single agent got a second draft
+
+- scope: Friday issue for December 12–18. The dated notebook picks up December 10–11
+  and 19–20. The published W50 directory is unchanged.
+- proof:
+  - The Table 2 replay found 4/7 hand-designed teams above the starting agent and
+    0/7 above the tuned agent. All 16 source rows are in the CSV, including one missing score.
+  - The generated pages resolve 26 evidence notes for W51 and 24 for W50.
+  - All 18 gates passed. Disclosure validation used a fresh export of the entire index
+    so ignored research downloads were outside the publication tree.
+  - The Python CI selection reported 347 passed and 38 skipped. The workspace lint,
+    typecheck, tests and production build passed.
+  - `ops/run-records/run-w51-20261220.json` binds to d809bf4490f8c3dd1cbc4efce0fffc8f2d0d86da.
+    The local replay under `ops/replay-records/run-w51-20261220/` found equivalent artifacts.
+    It compares the recorded files without rerunning a model.
