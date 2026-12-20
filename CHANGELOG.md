@@ -5,6 +5,11 @@ go at the top.
 
 ## [Unreleased]
 
+### December 20, 2026
+
+- Published W51 with a replay of the paper’s Table 2 and a dated notebook on December 10–11 and 19–20.
+- Open a citation group on an issue page to read evidence, source locators and links. Relative file links now point to the repository.
+
 ### December 9, 2026
 
 - Published W50, covering December 5 through 9, in the full format: six signals, 24 evidence cells and all ten sections. It leads with an arXiv study in which a coding agent broke an owner's rule still in its input in about a third of runs. December 10 and 11 are not covered.

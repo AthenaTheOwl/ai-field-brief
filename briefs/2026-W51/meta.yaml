@@ -1,0 +1,117 @@
+iso_week: 2026-W51
+through_date: '2026-12-18'
+generated_at: '2026-12-20T18:05:11Z'
+generated_by: Codex
+title: The single agent got a second draft
+volume: 34
+profile_id: personal
+registry_version: 14
+matrix_run_id: MTRX-W51-second-column
+sweep:
+  attempted: 254
+  succeeded: 244
+  failed: 10
+  skipped: 0
+source_mix:
+  registry_surfaces: 222
+  registry_surfaces_with_candidate_links: 56
+  framework_release_indexes: 32
+  framework_release_records_in_window: 935
+  framework_root_changelog_commits_in_window: 14
+  internal_digest_inputs: 14
+top_signal_count: 2
+action_packet_count: 2
+scout_count: 3
+cell_count: 26
+summary: Four of seven hand-designed teams beat the starting agent. Against a tuned single agent, all four wins disappear. Replay the paper’s table and try a second case on your judge.
+notes:
+- Four of the 26 cells are in matrix/notebook.yaml. December 10–11 and 19–20 are dated separately from the Friday issue. Sunday revisits the December 18 study. The extra source checks are outside the core sweep counts.
+- Core window Saturday December 12 through Friday December 18, written December 20. Dates on scientific studies
+  are their original arXiv v1 submission dates. SDK test date refers to its published release tag. Prior implementation
+  dates are supporting provenance only.
+- Read thirteen private daily digest files spanning all seven dates and the December 18 weekly GenAI digest as
+  discovery inputs. Source identities and private links are excluded from public evidence.
+- Attempted 222 active registry entries and 32 framework indexes. 212 registry surfaces returned. All 32 release/changelog
+  indexes returned. 935 unique release URLs across 24 repositories and 14 root changelog commits met the date
+  filter, including prereleases and package-specific tags. The per-surface count and failures are in evidence/sweep.yaml.
+  Three framework releases made the scout, accompanied by their individual implementing changes.
+- Recounted all 16 Table 2 rows from the v1 source HTML, preserving the one missing team result and every published
+  interval, including an endpoint equal to zero. Replay runs locally offline. It is a recount of displayed values,
+  not a fresh benchmark or a pooled statistical estimate.
+- Searched older brief texts and matrix records for both arXiv IDs and the selected release or study URLs; no
+  previous primary pick matched.
+- 'Two actions scored under the personal profile: experiment 18/20, eval 17.5/20. Each is a trial for the reader.
+  Local source-table reanalysis is reported separately.'
+- Installed claude-agent-sdk 0.2.194 in a fresh Python environment. Its tagged test_receive_response_background.py
+  passed all 73 tests with pytest and trio. These are SDK protocol/transport tests using scripted responses.
+sources_reviewed:
+- label: What Do Additional Agents Buy? Table 2
+  url: https://arxiv.org/html/2612.28759v1
+  published_at: '2026-12-17'
+  disposition: top_signal
+- label: C-Bench, Tables 5 and 7
+  url: https://arxiv.org/html/2612.25888v1
+  published_at: '2026-12-16'
+  disposition: top_signal
+- label: Claude Agent SDK Python 0.2.194
+  url: https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194
+  published_at: '2026-12-15'
+  disposition: scout
+- label: 'Claude Agent SDK implementation #1620'
+  url: https://github.com/anthropics/claude-agent-sdk-python/pull/1620
+  published_at: '2026-12-11'
+  disposition: supporting_prior_change
+- label: Tag-pinned SDK background-response tests
+  url: https://github.com/anthropics/claude-agent-sdk-python/blob/v0.2.194/tests/test_receive_response_background.py
+  published_at: '2026-12-15'
+  disposition: scout_proof
+- label: Deep Agents Code 0.2.27
+  url: https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.27
+  published_at: '2026-12-17'
+  disposition: scout
+- label: 'Deep Agents checkpoint ownership lookup #8569'
+  url: https://github.com/langchain-ai/deepagents/pull/8569
+  published_at: '2026-12-17'
+  disposition: scout_proof
+- label: Microsoft Agent Framework Python 1.29.0
+  url: https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0
+  published_at: '2026-12-18'
+  disposition: scout
+- label: 'Microsoft Agent Framework loop budget #10823'
+  url: https://github.com/microsoft/agent-framework/pull/10823
+  published_at: '2026-12-17'
+  disposition: scout_proof
+- label: Evidence from scaling agents at Anthropic
+  url: https://www.anthropic.com/institute/scaling-agents
+  published_at: '2026-12-15'
+  disposition: watchlist
+- label: Workflow resume entry in 2.1.345
+  url: https://github.com/anthropics/claude-code/releases/tag/v2.1.345
+  published_at: '2026-12-10'
+  disposition: notebook
+- label: deepagents-code 0.2.21, change 7900
+  url: https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.21
+  published_at: '2026-12-11'
+  disposition: notebook
+- label: LiteLLM v1.114.2, change 59822
+  url: https://github.com/BerriAI/litellm/releases/tag/v1.114.2
+  published_at: '2026-12-19'
+  disposition: notebook
+- label: Comprehension questions and ratings on the seven-point importance scale
+  url: https://openai.com/index/human-oversight-of-ai-research/
+  published_at: '2026-12-18'
+  disposition: notebook
+failures:
+- 'no-priors: Connection refused'
+- 'hard-fork: HTTP Error 403: Forbidden'
+- 'mlops-community: HTTP Error 402: Payment Required'
+- 'reddit-claudeai: HTTP Error 404: Not Found'
+- 'reddit-openai: HTTP Error 429: Too Many Requests'
+- 'reddit-singularity: HTTP Error 429: Too Many Requests'
+- 'hn-show-hn-ai: HTTP Error 502: Bad Gateway'
+- 'reddit-prompt-engineering: HTTP Error 404: Not Found'
+- 'reddit-stable-diffusion: HTTP Error 429: Too Many Requests'
+- 'reddit-ai-agents: HTTP Error 429: Too Many Requests'
+next_run:
+- Look for a matched long-running delegation study with accepted work, total spend and review minutes.
+- Check whether an order queue can reconstruct the decisive state at the time of each judge call.

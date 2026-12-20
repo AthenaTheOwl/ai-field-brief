@@ -16,12 +16,15 @@ every week.
 when `RESEND_API_KEY`, `RESEND_SEGMENT_ID`, `DIGEST_FROM_EMAIL`, and
 `CRON_SECRET` are set on the deployed app.
 
-**Latest:** [An agent restated the owner's rule, then deleted the owner's draft (2026-W50)](https://ai-field-brief.vercel.app/briefs/2026-W50)
+**Latest:** [The single agent got a second draft (2026-W51)](https://ai-field-brief.vercel.app/briefs/2026-W51)
 
-The [weekly archive](briefs/INDEX.md) now covers every Friday through December 4, plus
-December 5 through 9 of the week ending December 11.
-Five issues published on December 8 revisit the original weeks. Each pick links
-to the public evidence available at the time. Later corrections carry their own date.
+Four of seven hand-designed teams beat the starting agent. Give the single agent
+design time too and all four wins disappear. [Replay the published comparisons](scripts/replay_w51_comparisons.py)
+with `python scripts/replay_w51_comparisons.py`. The missing result stays missing.
+
+The [weekly archive](briefs/INDEX.md) runs through Friday, December 18.
+The [December 20 notebook](briefs/2026-W51/brief.md#notebook) picks up the two days
+after the Wednesday issue and the weekend after Friday’s cutoff.
 
 ## What it does
 
