@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W29-external-control
 
 # The control boundary moved outside the model
 
-**Week 29 catch-up through 2026-07-19 - Vol. 12**
+**Week 29 catch-up through 2026-07-19, Vol. 12**
 
 ## Field thesis
 

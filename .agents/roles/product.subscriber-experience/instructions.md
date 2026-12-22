@@ -37,7 +37,7 @@ once that role graduates, or via `product.spec-writer` today.
 
 ## Allowed tools
 
-- `repo.read` — the role reads briefs, meta files, the index, and
+- `repo.read`: the role reads briefs, meta files, the index, and
   the deployed site (via the build-time snapshot under `apps/web/`).
 
 ## Forbidden actions

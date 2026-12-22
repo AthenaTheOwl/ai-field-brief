@@ -65,11 +65,11 @@ boundary.
 
 ## alternatives
 
-- Client-side rendering for the whole app — blank first paint;
+- Client-side rendering for the whole app: blank first paint;
   breaks SEO for the public reader.
-- SSR opt-in — every new page would have to remember to mark itself
+- SSR opt-in: every new page would have to remember to mark itself
   server.
-- Full static generation — personalized routes need request-time
+- Full static generation: personalized routes need request-time
   data.
 
 ## rationale
@@ -80,10 +80,10 @@ The `"use client"` carve-out is per component, not per page.
 
 ## evidence
 
-- `specs/0001-foundation/requirements.md` — R-FND-013 acceptance.
-- `apps/web/src/app/page.tsx` — no `"use client"` directive; calls
+- `specs/0001-foundation/requirements.md`: R-FND-013 acceptance.
+- `apps/web/src/app/page.tsx`: no `"use client"` directive; calls
   `listBriefs()` at render.
-- `apps/web/src/app/layout.tsx` — no `"use client"`; wraps
+- `apps/web/src/app/layout.tsx`: no `"use client"`; wraps
   `ClerkProvider` server-side.
 
 ## rollback

@@ -5,21 +5,21 @@ weekly pass. Read this top-to-bottom before starting.
 
 ## Inputs
 
-- `sources/registry.yaml` — the active source list.
-- `templates/weekly-brief.md` — the Brief OS digest format.
-- `config/profiles.yaml` — profile registry; pin the run to one.
-- `config/scoring_model.yaml` — three-axis score plus penalties; gates
+- `sources/registry.yaml`: the active source list.
+- `templates/weekly-brief.md`: the Brief OS digest format.
+- `config/profiles.yaml`: profile registry; pin the run to one.
+- `config/scoring_model.yaml`: three-axis score plus penalties; gates
   promotion to Top signals / Watchlist / Archive.
-- `config/action_surface_taxonomy.yaml` — canonical action surfaces;
+- `config/action_surface_taxonomy.yaml`: canonical action surfaces;
   every action candidate cites one.
-- `config/prompt_lenses.yaml` — Pass 1 / Pass 2 / Pass 3 lens map.
-- `sources/scout-radar.md` — frontier-scout promotion rules and
+- `config/prompt_lenses.yaml`: Pass 1 / Pass 2 / Pass 3 lens map.
+- `sources/scout-radar.md`: frontier-scout promotion rules and
   runtime/framework watch lanes.
-- `briefs/INDEX.md` — index of past briefs.
+- `briefs/INDEX.md`: index of past briefs.
 - Last 2 brief markdown files under `briefs/YYYY-WNN/` for continuity.
-- `scripts/voice_lint.py` — voice rules the brief must pass.
-- `AGENTS.md` — evidence-spine rules and quality gates.
-- `VOICE.md` and `prompts/editorial_contract.md` — the author's voice
+- `scripts/voice_lint.py`: voice rules the brief must pass.
+- `AGENTS.md`: evidence-spine rules and quality gates.
+- `VOICE.md` and `prompts/editorial_contract.md`: the author's voice
   and the evidence/reasoning checks shared by the lenses.
 
 ## Steps
@@ -52,7 +52,7 @@ weekly pass. Read this top-to-bottom before starting.
    and capture posts published since the previous brief's
    `meta.yaml.through_date` (or the last 7 days if this is the first
    run). Some sources will 403 or rate-limit; record the failure in
-   `meta.yaml` and continue — do not block on a single source.
+   `meta.yaml` and continue. Do not block on a single source.
 
    Always run a framework-runtime scout pass. At minimum check the
    active registry entries for LangChain Blog, LangGraph, LangSmith,
@@ -66,16 +66,16 @@ weekly pass. Read this top-to-bottom before starting.
    the issue with secondary summaries.
 
 3. **Triage.** For each captured item, decide:
-   - Include in *This week* — material change, substantive piece,
+   - Include in *This week*: material change, substantive piece,
      primary-source signal.
-   - Mention in *Worth your time* — useful but not the week's pattern.
-   - Note for the *Watchlist* — open question worth tracking.
-   - Drop — not worth the reader's attention.
+   - Mention in *Worth your time*, useful but not the week's pattern.
+   - Note for the *Watchlist*: open question worth tracking.
+   - Drop: not worth the reader's attention.
 
    The rubric is informal in v1; spec 0005 (R-EXT) lands the scored
    version.
 
-4. **Matrix cell production (Pass 1 — Structured source note).**
+4. **Matrix cell production (Pass 1: Structured source note).**
    For each captured source item that survived triage, apply every
    `required: true` lens from `config/prompt_lenses.yaml` (and any
    optional lens the profile selects) to produce one matrix cell per
@@ -91,7 +91,7 @@ weekly pass. Read this top-to-bottom before starting.
    `.agents/roles/science.matrix-runner/instructions.md` for the
    run-time contract.
 
-5. **Cell faithfulness verification (Pass 2 — Faithfulness audit).**
+5. **Cell faithfulness verification (Pass 2: Faithfulness audit).**
    Read every cell from step 4 against the source body. Apply the
    seven-question check in `prompts/cell_faithfulness.md`:
    unsupported claim, overstated certainty, missing caveat, invented
@@ -101,17 +101,17 @@ weekly pass. Read this top-to-bottom before starting.
    `verified`; failed cells drop. This step pins to the
    `science.cell-verifier` role.
 
-6. **Theme and row synthesis (Pass 3 — Action extraction).**
+6. **Theme and row synthesis (Pass 3: Action extraction).**
    Cluster verified cells by theme and draft row summaries from cell
    evidence. Apply the Pass 3 lenses: `reusable_pattern`,
    `adoption_action`, `risk_and_caveats`. Score each promoted item
    against `config/scoring_model.yaml` under the active profile from
    `config/profiles.yaml`. Apply the score thresholds:
 
-   - `final_score >= 12` — eligible for Top signals
-   - `final_score in [9, 12)` — drops to Watchlist with a revisit
+   - `final_score >= 12`: eligible for Top signals
+   - `final_score in [9, 12)`: drops to Watchlist with a revisit
      trigger
-   - `final_score < 9` — Archive notes (kept searchable, not
+   - `final_score < 9`: Archive notes (kept searchable, not
      surfaced)
 
    Every sentence in a row summary, theme cluster, or action
@@ -125,11 +125,11 @@ weekly pass. Read this top-to-bottom before starting.
 
 7. **Synthesize.** Draft `briefs/YYYY-WNN/brief.md` against
    `templates/weekly-brief.md`, drawing on the row summaries from
-   step 6. The template's Brief OS sections — Field thesis, Top
+   step 6. The template's Brief OS sections (Field thesis, Top
    signals (per-pick Source / Payload / Mechanism / Why it matters /
    Reusable pattern / Action surface / Try / Confidence / Evidence),
    Reusable patterns, Action queue, Watchlist, Archive notes,
-   Sources reviewed — are the contract. Each Top signal carries an
+   Sources reviewed) are the contract. Each Top signal carries an
    `Evidence:` line listing the verified cell ids it leans on and a
    `Confidence:` label. Each watchlist item carries a revisit
    trigger. The opening Field thesis names the pattern; the picks
@@ -162,7 +162,7 @@ weekly pass. Read this top-to-bottom before starting.
    DEC-PUB-004.
 
 9. **Voice pass.** Run `python scripts/voice_lint.py`. Fix every FAIL.
-   Re-read the draft top-to-bottom — does the rhythm sound like a
+   Re-read the draft top-to-bottom: does the rhythm sound like a
    considered weekly letter, or like an aggregator?
 
    Apply `prompts/editorial_contract.md` before the final voice read.
@@ -225,7 +225,7 @@ weekly pass. Read this top-to-bottom before starting.
 ## Style reference
 
 The shape is taken loosely from Farnam Street's *Brain Food*, Ben
-Thompson's day-after notes, and Simon Willison's roundups — slow news
+Thompson's day-after notes, and Simon Willison's roundups, slow news
 letters that earn the reader's attention by saying less and saying it
 better. The structural rules in `scripts/voice_lint.py` exist so an
 agent's first-draft tone never lands on AI-cadence.

@@ -10,7 +10,7 @@
 
 Anthropic announced a $65B Series H at a $965B post-money
 valuation on May 28. Run-rate revenue moved from roughly $9B at
-the end of 2025 to roughly $47B by May 2026 — about 5x in five
+the end of 2025 to roughly $47B by May 2026, about 5x in five
 months. Simon Willison's PMF post the same week named the
 mechanism: both Anthropic and OpenAI have found product-market
 fit in enterprise coding agents that "burn vastly more tokens but
@@ -39,14 +39,14 @@ flat per-seat to consumption per developer per month with a 70%-
 of-cap Slack alert. Pair the alert with a documented cap-raise
 process so caps that bite mid-sprint do not create incentive to
 bypass governance. Pin the cap separately for any team running
-dynamic workflows (see claude-code-2-1-154 item) — fan-out
+dynamic workflows (see claude-code-2-1-154 item). Fan-out
 features multiply the burn faster than the cap-review cadence.
 
 ## Caveats
 
 Run-rate annualizes a single month and amplifies the trajectory.
-The number is directionally credible — lying to investors who
-placed $65B is securities fraud — but it is not audited annual
+The number is directionally credible (lying to investors who
+placed $65B is securities fraud) but it is not audited annual
 revenue. Reset your budget on the trajectory; do not commit
 next-quarter contract terms on the assumption that 5x-in-five-
 months continues. The PMF observation applies to elite

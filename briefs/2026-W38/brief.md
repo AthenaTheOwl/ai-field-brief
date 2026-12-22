@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W38-the-ruler-outside-the-loop
 
 # Thirteen workers spent twelve days closing sixty-two percent of the gap to a model that already existed.
 
-**Week 38 through 2026-09-18 - Vol. 21**
+**Week 38 through 2026-09-18, Vol. 21**
 
 ## Field thesis
 

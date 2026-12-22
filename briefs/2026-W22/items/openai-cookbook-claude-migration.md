@@ -15,7 +15,7 @@ migrate to OpenAI agents.
 
 ## Why it matters
 
-Publishing the migration recipe is an explicit competitive bet —
+Publishing the migration recipe is an explicit competitive bet:
 OpenAI expects net flow from Anthropic Agent SDK to OpenAI agents
 and is reducing the friction. The signal is the cookbook add, not
 a marketing post. Anthropic does not currently publish the reverse.

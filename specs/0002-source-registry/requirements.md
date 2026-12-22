@@ -63,7 +63,7 @@ Acceptance:
 - `packages/sources/src/registry.ts` exports `getConnector(type)` and
   `registerConnector(connector)`.
 - A vitest case asserts every value in the `SourceType` union has a
-  registered connector — full implementation or stub.
+  registered connector, full implementation or stub.
 - Unknown source-type lookups throw `UnknownSourceTypeError`.
 
 ### R-SRC-005: stub connectors fail loudly

@@ -12,7 +12,7 @@ Anthropic released Claude Opus 4.8 on May 28 with vendor-stated
 gains in coding, agentic, and professional-work consistency, and
 materially lower hallucination on uncertain questions. Simon
 Willison summarized the release as "a modest but tangible
-improvement" with ~4x lower hallucination rate vs Opus 4.7 — the
+improvement" with ~4x lower hallucination rate vs Opus 4.7, the
 mechanism being abstention on questions the model judges uncertain.
 
 ## Why it matters

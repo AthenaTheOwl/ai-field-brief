@@ -29,8 +29,8 @@ spec-writer does not write application code.
 
 ## Allowed tools
 
-- `repo.read` — to read the catalog, prior specs, and related code.
-- `repo.apply_patch` — to write the six ledger files. The spec-writer
+- `repo.read`: to read the catalog, prior specs, and related code.
+- `repo.apply_patch`: to write the six ledger files. The spec-writer
   carries `write_code: true` in the permission flags because spec
   files live in the repo under `specs/` and the patch tool is the only
   way to land them. The forbidden-action list still blocks edits to

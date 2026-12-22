@@ -122,9 +122,9 @@ adoption_ladder:
 ## decision
 
 Expand the active source registry from 134 to 159 entries by appending
-25 long-tail sources across four subcategories — forums + community
+25 long-tail sources across four subcategories: forums + community
 (6), courses + lectures (7), textbooks + long-form (5), aggregators +
-newsletters (7) — completing the Workflow I Phase 1 leg that failed
+newsletters (7), completing the Workflow I Phase 1 leg that failed
 StructuredOutput mid-flight. Each new entry carries a verified
 canonical URL, a per-entry quality triple on the 1-5 scale, an honest
 intake mode (full RSS where verified, show-notes-only for Reddit
@@ -159,9 +159,9 @@ four parallel categories; the fourth category (forums + community +
 courses + textbooks + aggregators) failed StructuredOutput before the
 registry write landed. The W22 vol. 4 + vol. 5 briefs swept the 109
 sources the three successful categories carried, but the long-tail
-surfaces that anchor the systems-thinking framing — textbooks for
+surfaces that anchor the systems-thinking framing (textbooks for
 principle citation, courses for canonical vocabulary, forums for
-early signal, aggregators for breadth coverage — never reached the
+early signal, aggregators for breadth coverage) never reached the
 runner. The recovery sweep lands the missing 25 entries so the W23
 brief sweeps over the full 159-entry registry the W22 brief was meant
 to draw from. Each new entry carries a verifiable primary-source tie

@@ -10,7 +10,7 @@
 
 **Mechanism:** Two-level schema (community-governed metadata + instance-level for fine-grained outputs); auto-converters ingest popular harnesses/leaderboards into a single JSON shape.
 
-**Why matters:** If this catches on, it's the eval lane's typed-artifact moment — exactly the artifact-discipline angle the user's control-plane stance favors. Worth watching whether harnesses adopt the converters.
+**Why matters:** If this catches on, it's the eval lane's typed-artifact moment, exactly the artifact-discipline angle the user's control-plane stance favors. Worth watching whether harnesses adopt the converters.
 
 **Try:** Export one of your existing eval runs into the EveryEvalEver JSON schema and push it to the HF community repo to test the round-trip.
 

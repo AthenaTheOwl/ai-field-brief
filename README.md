@@ -1,8 +1,8 @@
 # ai-field-brief
 
 A weekly AI brief that runs a voice gate on itself before it ships. The banlist
-holds 90-plus phrases plus structural rules — empty adverbial openers, the
-antithetical reversal, the "not X but Y" cadence — and a single hit blocks the
+holds 90-plus phrases plus structural rules (empty adverbial openers, the
+antithetical reversal, the "not X but Y" cadence), and a single hit blocks the
 merge. The brief refuses to sound like a model wrote it, and it has to prove it
 every week.
 
@@ -30,7 +30,7 @@ after the Wednesday issue and the weekend after Friday’s cutoff.
 
 Most AI digests hand you a pile of links and call it a week. This one hands you
 a move. Every pick names one thing to do before next Friday and shows the
-artifact behind it — a contract test, an incident runbook, a procurement
+artifact behind it: a contract test, an incident runbook, a procurement
 question, a judge prompt, a unit-economics table. A pick you can't act on isn't
 a pick.
 
@@ -39,7 +39,7 @@ The reading underneath it is wide. A weekly sweep crosses 222 active sources
 podcasts, videos, papers, GitHub releases, startup changelogs, HN and Reddit
 feeds, and a `frontier-scout` lane that watches the tools and protocols most
 people will notice late. The W37 update swept 24 source lanes, re-verified every finding with an adversarial
-refutation pass, and shipped nine Top signals from the 116 that survived — each with
+refutation pass, and shipped nine Top signals from the 116 that survived, each with
 a concrete action, a confidence label, evidence cells, a systems map, a transferable
 principle, a falsification test, and an adoption ladder, the last four enforced by a
 gate instead of by the author's memory.
@@ -62,14 +62,14 @@ voice-lint: clean. 278 file(s) scanned.
 
 Every brief and every public markdown file passes this before merge. It runs in
 CI alongside eight sibling gates, and a failed gate blocks the PR. The banlist is
-the point — the cadence it catches is the cadence the briefs would otherwise
+the point: the cadence it catches is the cadence the briefs would otherwise
 drift into.
 
 ## How it works
 
 Spec-driven, multi-tenant by design. Phase 1 ships the public archive and the
 weekly briefs. The roadmap covers automated source ingestion (R-SRC, spec 0002),
-transcription, retrieval, billing, integrations, and the publishing surface —
+transcription, retrieval, billing, integrations, and the publishing surface,
 each gated behind a fixture, an eval, a rollback path, and a traceable
 requirement before it ships.
 
@@ -83,7 +83,7 @@ main: `spec_check`, `voice_lint`, `validate_sensitive_disclosures`,
 its systems map, transferable principle, falsification test, adoption ladder,
 confidence label, or resolvable evidence cells. The repo carries 71 validated
 DEC records
-under `decisions/` — each with alternatives, evidence, and a rollback — thirteen
+under `decisions/` (each with alternatives, evidence, and a rollback), thirteen
 worked role contracts under `.agents/roles/`, a release ledger at
 `ops/RELEASE_LEDGER.md`, and a reset ledger at `ops/RESET_LEDGER.md` that logs
 every force-push and history rewrite. The discipline is the product as much as
@@ -97,7 +97,7 @@ the operating model documented in
 [athena-site](https://github.com/AthenaTheOwl/athena-site). `specs/`,
 `decisions/`, and `dreams/` are first-class directories you can fork directly;
 the schemas live under `ops/schemas-cache/` and point back to athena-site.
-`promotions/` is the bridge out — PROM-* candidates name a target repo and an
+`promotions/` is the bridge out. PROM-* candidates name a target repo and an
 artifact type for picks mature enough to land elsewhere in the portfolio. Eight
 sibling repositories now share the active control-plane scope; the throughline
 is in the

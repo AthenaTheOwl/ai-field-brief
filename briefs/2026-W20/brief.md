@@ -2,7 +2,7 @@
 
 **week of 2026-05-11 · audience: builder-tpms thinking about AI · vol. 003**
 
-*Vol. 2 to 3: added systems-thinking treatment per DEC-MTRX-007 —
+*Vol. 2 to 3: added systems-thinking treatment per DEC-MTRX-007:
 each Top Signal now carries Systems map, Transferable principle,
 Falsification test, and Adoption ladder. No new evidence; the four
 fields sharpen what vol. 2 already supported.*
@@ -13,7 +13,7 @@ Write down the buyer persona your AI feature ships for today. Write down the beh
 
 ---
 
-## Claude for Small Business — pick the buyer persona your AI feature sells to today
+## Claude for Small Business: pick the buyer persona your AI feature sells to today
 
 **What changed.** Anthropic launched Claude for Small Business on
 May 13. The package wraps Claude with connectors into QuickBooks,
@@ -63,10 +63,10 @@ owner: <name>
 
 The hard part is the "not for" lines. Most teams cannot bring
 themselves to write them. The exercise is worth doing the day after
-your competitor ships a feature that looks like yours — that's
+your competitor ships a feature that looks like yours. That's
 when the positioning stretch is most expensive.
 
-**Systems map:** One model surface, three distinct buyer behaviors —
+**Systems map:** One model surface, three distinct buyer behaviors:
 the small-shop owner toggling a workflow, the CIO running a
 procurement review, the foundation running a grant process. A single
 product page tries to compress three buyer state machines into one
@@ -98,7 +98,7 @@ controlled A/B over a quarter. That observation would mean the
     sheet under version control; sales, marketing, and product
     review the sheets quarterly; new features cannot ship without
     one.
-  - Monitoring: page conversion by shape, expansion path utilization
+  - Monitoring: page conversion by shape, expansion path use
     per shape, inbound support load per seat by shape, share of
     sales calls that get redirected vs progressed.
 
@@ -107,7 +107,7 @@ controlled A/B over a quarter. That observation would mean the
 ---
 
 **Confidence:** medium
-## PwC + Gates in one day — three questions to prepare for your security partner
+## PwC + Gates in one day: three questions to prepare for your security partner
 
 **What changed.** Two Anthropic announcements landed within hours
 of each other on May 14. PwC is deploying Claude across consulting
@@ -118,7 +118,7 @@ and economic mobility, with the largest portion targeted at health
 work in low- and middle-income countries.
 [pwc-expanded-partnership](https://www.anthropic.com/news/pwc-expanded-partnership) · [gates-foundation-partnership](https://www.anthropic.com/news/gates-foundation-partnership)
 
-**Insight.** Three questions to put to your security partner. PwC: does our vendor stack include a sub-processor PwC also uses? Gates: our partner ships to LMIC clinics — what data leaves the country? Both: can we pull every API call our workspace made last quarter? Pre-write the answers before they ask.
+**Insight.** Three questions to put to your security partner. PwC: does our vendor stack include a sub-processor PwC also uses? Gates: our partner ships to LMIC clinics. What data leaves the country? Both: can we pull every API call our workspace made last quarter? Pre-write the answers before they ask.
 
 **Action surface:** tool-policy
 
@@ -153,7 +153,7 @@ and a one-week scramble. The doc also doubles as the first page of
 your next SOC2 narrative section.
 
 **Systems map:** Multiple procurement conversations converging on
-one security partner — the supply-chain question from one inbox,
+one security partner: the supply-chain question from one inbox,
 the data-residency question from another, the audit-log question
 from a third, all routing to a single response that has to land in
 hours, not weeks. Pre-writing the answers turns a three-inbox fan-in
@@ -163,7 +163,7 @@ into a one-document fan-out.
 responder with shared sub-questions, pre-compute the shared answers
 and host them at a stable URL. Example beyond AI vendors: incident
 response, where pager rotations from N services hit one on-call
-engineer — the answer is a runbook per service plus a shared
+engineer: the answer is a runbook per service plus a shared
 "during-incident" FAQ for stakeholder questions (status, ETA,
 scope) hosted at a stable status URL.
 
@@ -196,7 +196,7 @@ a doc.
 ---
 
 **Confidence:** medium
-## Simon Willison, *Not so locked in* — write down the one technology decision you are still afraid to revisit
+## Simon Willison, *Not so locked in*: write down the one technology decision you are still afraid to revisit
 
 **What changed.** Simon picked up Mitchell Hashimoto's observation
 that programming languages used to be lock-in technologies and
@@ -214,7 +214,7 @@ on one endpoint before pricing the whole database swap as a two-week job.
 **Concrete move this week.** Write down the one technology
 decision your team has been afraid to revisit. Score it on the
 table below. If blast radius is green, neither other score is red, and at least two are green, run the spike
-this quarter — two weeks, one engineer plus a coding agent, one
+this quarter: two weeks, one engineer plus a coding agent, one
 specific deliverable. If the answer is no, the table tells you
 exactly why, and that's the artifact your CTO needs anyway.
 
@@ -272,7 +272,7 @@ sum forward and reverse cost.
 ---
 
 **Confidence:** medium
-## SpaceX compute deal — re-rank your inference vendors before the quarter closes
+## SpaceX compute deal: re-rank your inference vendors before the quarter closes
 
 **What changed.** Last week (May 6) Anthropic announced an
 agreement to take all the compute at xAI's Colossus 1 facility:
@@ -321,13 +321,13 @@ landscape at the time the decision was made. When upstream capacity
 expands (Colossus 1, Amazon 5GW, Google + Broadcom 5GW,
 Microsoft/NVIDIA $30B), the rate-limit, latency, and cost
 assumptions baked into a six-month-old routing decision become stale
-data — and the older the routing decision, the larger the gap.
+data, and the older the routing decision, the larger the gap.
 
 **Transferable principle:** When upstream supply curves shift fast,
 downstream selection criteria must be re-evaluated on a cadence
 shorter than the shift interval, or the cached decision drifts
 arbitrarily far from optimal. Example beyond LLM inference: cloud
-region selection during a major provider's regional buildout — teams
+region selection during a major provider's regional buildout. Teams
 that locked in us-east-1 in 2018 paid latency and capacity tax for
 years vs teams that ran a quarterly region-selection review.
 
@@ -360,7 +360,7 @@ get cheaper; an unchanged vendor name alone proves nothing.
 ---
 
 **Confidence:** medium
-## Hamel Husain, *Revenge of the Data Scientist* — pick one LLM judge and validate it as a classifier this week
+## Hamel Husain, *Revenge of the Data Scientist*: pick one LLM judge and validate it as a classifier this week
 
 **What changed.** Hamel's late-March post argues that the eval
 discipline most teams ship is unscientific in the literal sense:
@@ -432,7 +432,7 @@ become awkward.
 authority that gets delegated to an automated component must be
 validated against ground truth on a labeled set, or its error rate
 becomes structurally important and unknown. Example beyond LLM judges: rule
-engines for fraud detection — a hand-coded rule that flags 2% of
+engines for fraud detection. A hand-coded rule that flags 2% of
 transactions still needs a labeled holdout to report precision and
 recall, or downstream chargeback rates surprise the team months
 later.
@@ -470,8 +470,8 @@ buyer questions separately; winning a sale does not validate a classifier.
 **Simon Willison, *LLM in a shebang line*** (May 11). A short TIL
 on running prompts as executable scripts via
 `#!/usr/bin/env -S llm -f`. The artifact is small; the move
-underneath — treating prompts as version-controlled, runnable
-files instead of console paste — is the move. Pick one prompt
+underneath (treating prompts as version-controlled, runnable
+files instead of console paste) is the move. Pick one prompt
 your team currently runs by hand each week and turn it into a
 shebang script in your dotfiles repo. The next person who needs
 to run it gets a `git pull` and a path, not a Slack thread.
@@ -479,7 +479,7 @@ to run it gets a `git pull` and a path, not a Slack thread.
 
 **Tobi Lütke on Shopify's River agent** (May 11, via Simon). River
 runs publicly on Slack inside Shopify so the rest of the company
-learns by watching it work — Tobi calls it "osmosis learning."
+learns by watching it work. Tobi calls it "osmosis learning."
 The concrete artifact you can copy is the channel itself. Pick one
 internal AI workflow your team runs, dedicate a Slack channel to
 its outputs, and let anyone watch. Reading other people's prompts
@@ -501,7 +501,7 @@ for two months, this is the week to ship the rough draft.
 - **Of your product partner:** "Which of the three buyer shapes
   (small business, line-of-business enterprise, individual
   developer) does our AI feature primarily sell to?" If the answer
-  is "all of them," the page is muddled — see the first pick.
+  is "all of them," the page is muddled. See the first pick.
 - **Of your security partner:** "How fast can we answer the three
   questions in the pre-written FAQ for a customer asking on a
   Friday afternoon?" Anything over four hours is the gap to close

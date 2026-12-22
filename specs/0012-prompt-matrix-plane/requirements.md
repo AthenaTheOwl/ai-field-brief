@@ -331,7 +331,7 @@ Acceptance:
 - `scripts/validate_matrix_cells.py` walks `briefs/*/matrix/*.yaml`,
   validates each cell against the schema, and exits non-zero on any
   violation.
-- The gate additionally checks cell-id uniqueness within a file and
+- The gate also checks cell-id uniqueness within a file and
   that each cell's `matrix_run_id` matches the file's declared run id.
 - The gate degrades to a direct enum and required-key check when
   `jsonschema` is not installed, so it runs on a bare Python install.

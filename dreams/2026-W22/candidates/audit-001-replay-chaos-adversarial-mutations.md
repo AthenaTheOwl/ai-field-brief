@@ -32,7 +32,7 @@ Add a chaos-test suite at `tests/scripts/test_replay_run_chaos.py` that programm
 4. Truncate the `event-ledger` JSONL by one line (expect `false` with a "ledger length mismatch" reason).
 5. Inject a duplicate `event_id` into the ledger (expect `false` with a duplicate-id reason).
 6. Swap the recorded `sandbox_image_ref` SHA for an unreachable SHA (expect `false` with a reachability reason).
-7. Add a trailing newline to a recorded output file path (expect `true` if canonicalization handles trailing whitespace; expect `false` with a clear reason if not - either answer is allowed, but the test pins the current behavior).
+7. Add a trailing newline to a recorded output file path (expect `true` if canonicalization handles trailing whitespace; expect `false` with a clear reason if not. Either answer is allowed, but the test pins the current behavior).
 
 Each mutation runs against a temporary copy of the canonical sample; the canonical files on disk stay untouched. The test is added to `ci.yml` as a non-matrix step (the chaos surface is independent of the canonical sample identity).
 

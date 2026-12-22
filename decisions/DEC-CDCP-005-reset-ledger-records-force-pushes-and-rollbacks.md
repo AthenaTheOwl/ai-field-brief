@@ -61,10 +61,10 @@ performs the rewrite.
 
 ## alternatives
 
-- Rely on git reflog and the GitHub force-push log — local-only or
+- Rely on git reflog and the GitHub force-push log: local-only or
   access-restricted; neither survives a host change.
-- Forbid force-pushes — removes a load-bearing rollback tool.
-- Record rewrites in commit messages — messages get rewritten too.
+- Forbid force-pushes: removes a load-bearing rollback tool.
+- Record rewrites in commit messages. Messages get rewritten too.
 
 ## rationale
 
@@ -75,11 +75,11 @@ file present and diff-able from day one.
 
 ## evidence
 
-- `specs/0010-cognitive-delivery-control-plane/requirements.md` —
+- `specs/0010-cognitive-delivery-control-plane/requirements.md`:
   R-CDCP-005 acceptance.
-- `ops/RESET_LEDGER.md` — the ledger itself with the documented
+- `ops/RESET_LEDGER.md`: the ledger itself with the documented
   format header and the sentinel.
-- `../athena-site/ops/control-plane.md` — the cross-repo charter.
+- `../athena-site/ops/control-plane.md`: the cross-repo charter.
 
 ## rollback
 

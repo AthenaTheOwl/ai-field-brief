@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W27-framework-runtime
 
 # Frameworks are becoming the control plane for agent work
 
-**Week of 2026-06-29 - Vol. 9**
+**Week of 2026-06-29, Vol. 9**
 
 ## Field thesis
 

@@ -68,11 +68,11 @@ zone.
 
 ## alternatives
 
-- Store in workspace timezone — cross-tenant queries would normalize
+- Store in workspace timezone: cross-tenant queries would normalize
   on read; timezone change forces a migration.
-- `timestamp without time zone` — column carries no zone metadata;
+- `timestamp without time zone`: column carries no zone metadata;
   multi-region writes land as different absolute instants.
-- Render in user-browser timezone — browser zone may not match the
+- Render in user-browser timezone: browser zone may not match the
   workspace's editorial calendar.
 
 ## rationale
@@ -85,14 +85,14 @@ the org tier.
 
 ## evidence
 
-- `specs/0001-foundation/requirements.md` — R-FND-014 acceptance.
-- `packages/db/src/schema/identity.ts` — `users.lastSeenAt`,
+- `specs/0001-foundation/requirements.md`: R-FND-014 acceptance.
+- `packages/db/src/schema/identity.ts`: `users.lastSeenAt`,
   `users.createdAt`, `orgs.createdAt`, `orgMembers.joinedAt` all
   `timestamp({ withTimezone: true })`.
-- `packages/db/src/schema/workspaces.ts` — `workspaces.timezone`
+- `packages/db/src/schema/workspaces.ts`: `workspaces.timezone`
   text column with `'UTC'` default and the docstring naming the
   rule; every `*_at` column with-timezone.
-- `packages/db/src/schema/audit.ts` — `auditEvents.createdAt`
+- `packages/db/src/schema/audit.ts`: `auditEvents.createdAt`
   with-timezone.
 
 ## rollback

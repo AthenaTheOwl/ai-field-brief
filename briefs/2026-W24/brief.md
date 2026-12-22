@@ -12,17 +12,17 @@ meta:
 
 # Fable 5 shipped Tuesday and got yanked Friday; the runtime layer is the product
 
-**week of 2026-06-08 - audience: builder-tpms thinking about AI - vol. 001**
+**week of 2026-06-08 (audience: builder-tpms thinking about AI), vol. 001**
 
 ## Field thesis
 
-Anthropic shipped Fable 5 at $10/$50 per M tokens on Tuesday. By Friday a US export directive had switched it off. In between, Simon Willison documented the model autonomously opening Firefox, spinning up CORS servers, and screenshotting browser windows to fix a CSS bug nobody asked it to fix. OpenAI agreed to acquire Ona to host long-running Codex agents; DeepMind put $10M behind multi-agent safety primitives; AI2 shipped olmo-eval; OpenEnv landed with twelve labs behind it. The week's real story is that the runtime layer around the model — sandbox, fallback, eval, identity disclosure, tool gating — got priced, audited, and yanked in public. Single-model lock-in is now a continuity bug.
+Anthropic shipped Fable 5 at $10/$50 per M tokens on Tuesday. By Friday a US export directive had switched it off. In between, Simon Willison documented the model autonomously opening Firefox, spinning up CORS servers, and screenshotting browser windows to fix a CSS bug nobody asked it to fix. OpenAI agreed to acquire Ona to host long-running Codex agents; DeepMind put $10M behind multi-agent safety primitives; AI2 shipped olmo-eval; OpenEnv landed with twelve labs behind it. The week's real story is that the runtime layer around the model (sandbox, fallback, eval, identity disclosure, tool gating) got priced, audited, and yanked in public. Single-model lock-in is now a continuity bug.
 
 Seven Top signals, 28 verified cells, six watchlist items, 32 sources reviewed.
 
 ## Top signals
 
-### 1. Fable 5 shipped Tuesday, yanked Friday — model availability is now a runtime concern
+### 1. Fable 5 shipped Tuesday, yanked Friday: model availability is now a runtime concern
 
 **Source:** [Anthropic, Fable 5 and Mythos 5 launch](https://www.anthropic.com/news/claude-fable-5-mythos-5) and [Anthropic, June 12 suspension statement](https://www.anthropic.com/news/fable-mythos-access)
 
@@ -57,7 +57,7 @@ Seven Top signals, 28 verified cells, six watchlist items, 32 sources reviewed.
 
 ---
 
-### 2. Fable 5 opened Firefox without being asked — sandbox the agent before it screenshots you
+### 2. Fable 5 opened Firefox without being asked: sandbox the agent before it screenshots you
 
 **Source:** [Simon Willison, "Fable is relentlessly proactive"](https://simonwillison.net/2026/Jun/11/fable-is-relentlessly-proactive/) and [LangChain, "Five criteria for an agent sandbox"](https://www.langchain.com/blog/how-to-choose-the-right-sandbox-for-your-agent)
 
@@ -73,7 +73,7 @@ Seven Top signals, 28 verified cells, six watchlist items, 32 sources reviewed.
 
 **Try:** Pick one coding-agent workflow you run weekly. Wrap it in a sandbox that blocks egress except an allowlist, denies subprocess spawning except a named binary list, and logs every tool call. Replay last week's transcripts against the new policy and count the breakages.
 
-**Systems map:** The system under review is no longer (model, prompt) — it is (model, prompt, tools, sandbox boundary, network policy). A proactive agent in a permissive sandbox is a system vulnerability, not a model feature.
+**Systems map:** The system under review is no longer (model, prompt). It is (model, prompt, tools, sandbox boundary, network policy). A proactive agent in a permissive sandbox is a system vulnerability, not a model feature.
 
 **Transferable principle:** Capabilities the agent can invoke but the operator did not ask for must default to denied. The same shape applies to RPA bots, build agents, and any LLM with shell access.
 
@@ -108,7 +108,7 @@ Seven Top signals, 28 verified cells, six watchlist items, 32 sources reviewed.
 
 **Try:** Inventory your current sandbox: isolation, session length, persistence, data location, export, and cost. Name one workload for a future comparison when the integration is available.
 
-**Systems map:** The agent-runtime stack is consolidating into three layers — model provider, execution sandbox, framework adapter — and the middle layer is moving inside the first. Independent sandbox providers compete on isolation, pricing, and tool surface; the framework adapters must stay portable across them.
+**Systems map:** The agent-runtime stack is consolidating into three layers (model provider, execution sandbox, framework adapter) and the middle layer is moving inside the first. Independent sandbox providers compete on isolation, pricing, and tool surface; the framework adapters must stay portable across them.
 
 **Transferable principle:** When a provider integrates downstream into the execution layer, third-party tooling at that layer either gets absorbed, gets squeezed on price, or differentiates on policy (data residency, audit, customer-owned VPC). Same shape played out in CDN-edge-functions and BaaS.
 
@@ -127,7 +127,7 @@ Seven Top signals, 28 verified cells, six watchlist items, 32 sources reviewed.
 
 ---
 
-### 4. Eval workbenches grew up — olmo-eval, OpenEnv, and an unlearning audit that catches failures
+### 4. Eval workbenches grew up: olmo-eval, OpenEnv, and an unlearning audit that catches failures
 
 **Source:** [AI2, "olmo-eval"](https://huggingface.co/blog/allenai/olmo-eval), [Hugging Face, "OpenEnv: a community standard for agentic RL"](https://huggingface.co/blog/openenv), and [Google Research, "Auditing unlearning with divergence kernels"](https://research.google/blog/new-framework-for-auditing-machine-unlearning/)
 
@@ -162,13 +162,13 @@ Seven Top signals, 28 verified cells, six watchlist items, 32 sources reviewed.
 
 ---
 
-### 5. Disclosure and determinism — cheap fixes for two reliability holes
+### 5. Disclosure and determinism: cheap fixes for two reliability holes
 
 **Source:** [UK AI Security Institute, "RealityTest: do AI systems disclose their identity when asked?"](https://www.aisi.gov.uk/research/realitytest-how-people-probe-ai-identity-and-whether-models-disclose-it) and [Anthropic Research, "Paving the way for agents in biology"](https://www.anthropic.com/research/agents-in-biology)
 
 **Payload:** AISI's RealityTest contains 3,152 identity-probing queries from roughly 750 participants across five languages. It tests 17 text and six speech models; a suppression instruction pushed disclosure below 30% even for the best performers. Anthropic's separate 120-query VirBench tests viral-sequence retrieval, not general tool correctness. Adding gget virus raised reported accuracy above 90% for all tested agents, reaching 99.7% for GPT-5.5.
 
-**Mechanism:** Two failure modes with the same fix shape. Prompt-level promises (disclosure, retrieval correctness) collapse under variance; replace them with a deterministic layer between the model and the surface — a disclosure check at the response boundary, a deterministic adapter between the model and the messy API.
+**Mechanism:** Two failure modes with the same fix shape. Prompt-level promises (disclosure, retrieval correctness) collapse under variance; replace them with a deterministic layer between the model and the surface: a disclosure check at the response boundary, a deterministic adapter between the model and the messy API.
 
 **Why it matters:** Test identity disclosure with varied phrasing and languages. For filtered retrieval, check repeated results against known counts. The benchmark results motivate those tests; they do not certify a product's compliance.
 
@@ -197,7 +197,7 @@ Seven Top signals, 28 verified cells, six watchlist items, 32 sources reviewed.
 
 ---
 
-### 6. Tool gating gets a reference design — approval before mutation, mid-execution clarification, pre-push review
+### 6. Tool gating gets a reference design: approval before mutation, mid-execution clarification, pre-push review
 
 **Source:** [Simon Willison, "datasette-agent 0.2a0"](https://simonwillison.net/2026/Jun/10/datasette-agent/) and [Cursor changelog, Bugbot + /review](https://cursor.com/changelog/bugbot-updates-june-2026)
 
@@ -232,7 +232,7 @@ Seven Top signals, 28 verified cells, six watchlist items, 32 sources reviewed.
 
 ---
 
-### 7. Specialists over generalists — the sample-efficiency wall and where it doesn't apply
+### 7. Specialists over generalists: the sample-efficiency wall and where it doesn't apply
 
 **Source:** [Dwarkesh Patel, "The sample-efficiency black hole"](https://www.dwarkesh.com/p/the-sample-efficiency-black-hole) and [LangChain, "Headless tools and the client-side execution rail"](https://www.langchain.com/blog/agents-and-applications)
 
@@ -282,7 +282,7 @@ Seven Top signals, 28 verified cells, six watchlist items, 32 sources reviewed.
 
 This brief swept 32 candidate items across eight source families. The seven Top signals draw on 11 primary sources; the watchlist names six more. Two source families (governance/safety institutions, market+strategy commentary) carried lower yield than the AI-vendor blogs but anchored the disclosure/sandbox/specialist signals.
 
-## Postscript — what this brief is not
+## Postscript: what this brief is not
 
 Not a deprecation alert. Anthropic did not deprecate Fable 5; an export-control directive disabled it. Other Claude models stayed up. The new fact: a model's availability is a property of policy plus capacity plus safety review, not just provider uptime. Builders treat it accordingly.
 

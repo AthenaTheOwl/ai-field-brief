@@ -96,27 +96,27 @@ The operating-model layer (spec 0011) ships six worked-example roles
 plus the deferred-role TODO list. Read the role contract for whichever
 role the route plan pins the run to.
 
-- `.agents/roles/` — six worked examples (control.coordinator,
+- `.agents/roles/`: six worked examples (control.coordinator,
   product.spec-writer, engineering.implementation,
   engineering.code-reviewer, science.proof-gate-runner,
   learning.dream-orchestrator). Each role carries `role.yaml`,
   `instructions.md`, `tools.yaml`, `output.schema.json`, and
   `gates.yaml`.
-- `.agents/tools.yaml` — tool registry. 16 seed entries. Every
+- `.agents/tools.yaml`: tool registry. 16 seed entries. Every
   tool call cross-checks the calling role's `allowed_tools` list
   against the tool's `allowed_roles` list.
-- `.agents/policies/` — declarative permission rules. Default-deny
+- `.agents/policies/`: declarative permission rules. Default-deny
   baseline at priority 0; explicit allows at priority 100; the
   reviewer-cannot-edit-code deny at priority 200.
-- `.agents/state-machines/` — artifact lifecycles for spec, run, and
+- `.agents/state-machines/`: artifact lifecycles for spec, run, and
   release.
-- `.agents/workflows/` — step graphs for single-change, weekly-dream,
+- `.agents/workflows/`: step graphs for single-change, weekly-dream,
   and incident-response. Each step pins to one role and one gate.
-- `.agents/CATALOG.md` — the 44 deferred roles tracked by guild.
+- `.agents/CATALOG.md`: the 44 deferred roles tracked by guild.
   Promotion off the catalog and into `.agents/roles/` requires a PR
   with the file set, a DEC, and the catalog entry removal in the
   same commit.
-- `ops/event-log/` — append-only JSONL events. One file per UTC day.
+- `ops/event-log/`: append-only JSONL events. One file per UTC day.
 
 ### How to add a new role
 

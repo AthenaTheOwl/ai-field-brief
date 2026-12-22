@@ -68,11 +68,11 @@ exits 1 if any R-* lacks both.
 
 ## alternatives
 
-- Trust-the-author DEC discipline — phase 1 shipped 14 R-FND IDs
+- Trust-the-author DEC discipline: phase 1 shipped 14 R-FND IDs
   without a single DEC; the trust model already failed once.
-- DEC per spec instead of per requirement — rolls per-requirement
+- DEC per spec instead of per requirement, which rolls per-requirement
   trade-offs into one record and loses the audit trail.
-- Defer DEC coverage until spec 0001 ships — the longer the gap,
+- Defer DEC coverage until spec 0001 ships: the longer the gap,
   the harder the backfill.
 
 ## rationale
@@ -86,11 +86,11 @@ count.
 
 ## evidence
 
-- `specs/0010-cognitive-delivery-control-plane/requirements.md` —
+- `specs/0010-cognitive-delivery-control-plane/requirements.md`:
   R-CDCP-001 acceptance.
-- `scripts/spec_check.py` — the gate implementation; rule 7.
-- `decisions/.spec-check-allowlist.yaml` — the deferred-ID list.
-- `../athena-site/ops/schemas/decision.schema.json` — the
+- `scripts/spec_check.py`: the gate implementation; rule 7.
+- `decisions/.spec-check-allowlist.yaml`: the deferred-ID list.
+- `../athena-site/ops/schemas/decision.schema.json`: the
   cross-repo contract every DEC parses against.
 
 ## rollback

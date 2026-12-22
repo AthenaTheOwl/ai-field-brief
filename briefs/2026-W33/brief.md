@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W33-routing-contracts
 
 # Seven percent of the calls ate sixty-eight percent of the bill.
 
-**Week 33 through 2026-08-16 - Vol. 16**
+**Week 33 through 2026-08-16, Vol. 16**
 
 ## Field thesis
 
@@ -262,27 +262,27 @@ Model routing acquired a price tag this week. In one 145-task experiment, fronti
 
 ## Action packets
 
-### Packet A - routing economics cohort
+### Packet A: routing economics cohort
 
 Run the same 20 ratified tasks under all-A, cheapest-eligible-model, and role-based S/A/B policies. Freeze task text, context profile, tools, gates, and retry budget. Report accepted cost, first-pass acceptance, rework, judge spend, and frontier-call share. Hold promotion if any critical task class regresses or the confidence interval crosses the declared quality margin.
 
-### Packet B - providerless lifecycle suite
+### Packet B: providerless lifecycle suite
 
 Create deterministic fixtures for tool ordering, handoff, guardrail failure, interrupt, resume, cancellation, and terminal evidence. Keep one real CLI smoke for Claude and one for Codex. A unit test should never need a provider to prove that a state transition is ordered correctly.
 
-### Packet C - durable human input
+### Packet C: durable human input
 
 Give each approval an immutable input id. Persist it before continuation, bind the next worker lease to it, and atomically claim consumption. Carry the same id to an idempotent effect sink so a dispatch retry cannot commit the effect twice. Test process death before persistence, after persistence, and after dispatch.
 
-### Packet D - capability-first router
+### Packet D: capability-first router
 
 Define provider capability records and task requirements. Compute an eligible set before tier selection. Emit the requirement snapshot, eligible set, selection, and reason into run evidence so a replay can audit the route.
 
-### Packet E - egress credential broker
+### Packet E: egress credential broker
 
 Use generated test credentials only. Keep values outside the sandbox, authorize a named capability for one host and method, inject at the proxy, and inspect every output sink for leakage. Record the capability name and decision, never the value.
 
-### Packet F - runtime-contract conversion
+### Packet F: runtime-contract conversion
 
 Select a recurring defect class from the factory ledger. State its invariant, enforcement point, denial event, and held-out fixture. Remove the equivalent prompt warning only after the executable contract has passed a cohort.
 

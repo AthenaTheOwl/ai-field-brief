@@ -24,24 +24,24 @@
 ## Brief OS refinement pass (2026-05-29, DEC-MTRX-006)
 
 - [x] Land `config/scoring_model.yaml` (axes, penalties,
-      thresholds) — R-MTRX-007.
+      thresholds), R-MTRX-007.
 - [x] Land `config/profiles.yaml` with `personal` and
-      `broad_builder` profiles — R-MTRX-008.
+      `broad_builder` profiles, R-MTRX-008.
 - [x] Land `config/action_surface_taxonomy.yaml` with 14 canonical
-      surfaces — R-MTRX-009.
+      surfaces, R-MTRX-009.
 - [x] Name the three-pass note system in `AGENTS.md` with the
-      pass-to-lens-to-role map — R-MTRX-010.
+      pass-to-lens-to-role map, R-MTRX-010.
 - [x] Land the evidence-spine rules in `AGENTS.md` as a
-      non-negotiable section — R-MTRX-011.
+      non-negotiable section, R-MTRX-011.
 - [x] Update `templates/weekly-brief.md` with the Brief OS section
       shape (Field thesis, Top signals, Reusable patterns, Action
-      queue, Watchlist, Archive notes, Sources reviewed) —
+      queue, Watchlist, Archive notes, Sources reviewed),
       R-MTRX-012.
 - [x] Update `playbook/run-weekly-brief.md` Inputs and step 6 to
-      cite the three configuration files and the score thresholds —
+      cite the three configuration files and the score thresholds,
       R-MTRX-013.
 - [x] Record `profile_id` on every MatrixRun and Run record so the
-      replay CLI re-resolves the configuration at the recorded SHA —
+      replay CLI re-resolves the configuration at the recorded SHA,
       R-MTRX-014.
 - [x] File the DEC: DEC-MTRX-006.
 
@@ -49,18 +49,18 @@
 
 - [x] Land `prompts/lenses/systems_thinking.md`,
       `prompts/lenses/transferable_principle.md`, and
-      `prompts/lenses/falsification_test.md` — R-MTRX-015.
+      `prompts/lenses/falsification_test.md`: R-MTRX-015.
 - [x] Extend `config/prompt_lenses.yaml` with the three Pass 4
-      lens entries — R-MTRX-015.
+      lens entries, R-MTRX-015.
 - [x] Add the `## Pass 4: systems synthesis` section to
-      `prompts/matrix_synthesis.md` with the four-field contract —
+      `prompts/matrix_synthesis.md` with the four-field contract,
       R-MTRX-016.
 - [x] Add the four Top Signal fields (Systems map, Transferable
       principle, Falsification test, Adoption ladder) to
-      `templates/weekly-brief.md` — R-MTRX-017.
+      `templates/weekly-brief.md`: R-MTRX-017.
 - [x] Extend `AGENTS.md` evidence-spine with the four-field
       non-negotiable and the Pass 4 bullet in the three-pass
-      section — R-MTRX-018.
+      section, R-MTRX-018.
 - [x] File the DEC: DEC-MTRX-007.
 
 ## Follow-up pass
