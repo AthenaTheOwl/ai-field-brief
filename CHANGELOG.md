@@ -5,6 +5,10 @@ go at the top.
 
 ## [Unreleased]
 
+### December 22, 2026
+
+- Replaced dashes used as all-purpose punctuation across the published issues and supporting documents. No claim, figure, quotation or link target changed; the review note is `ops/editorial-reviews/2026-12-22.md`.
+
 ### December 20, 2026
 
 - Published W51 with a replay of the paper’s Table 2 and a dated notebook on December 10–11 and 19–20.

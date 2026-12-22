@@ -73,11 +73,11 @@ an `enterprise` value. `apps/web/src/middleware.ts` wires
 
 ## alternatives
 
-- Build 2FA + SSO in the app layer — re-implements Clerk's tested
+- Build 2FA + SSO in the app layer, which re-implements Clerk's tested
   surface without shipping product value.
-- Defer schema fields until SSO ships — adding `two_factor_enabled`
+- Defer schema fields until SSO ships: adding `two_factor_enabled`
   and the `enterprise` plan later means a per-row migration.
-- Skip middleware carve-outs — health checks and the public brief
+- Skip middleware carve-outs: health checks and the public brief
   reader would land under auth.
 
 ## rationale
@@ -90,10 +90,10 @@ public.
 
 ## evidence
 
-- `specs/0001-foundation/requirements.md` — R-FND-004 acceptance.
-- `apps/web/src/middleware.ts` — `clerkMiddleware` + `createRouteMatcher`
+- `specs/0001-foundation/requirements.md`: R-FND-004 acceptance.
+- `apps/web/src/middleware.ts`: `clerkMiddleware` + `createRouteMatcher`
   public routes; falls back to `NextResponse.next()` until keys land.
-- `packages/db/src/schema/identity.ts` — `users.twoFactorEnabled`
+- `packages/db/src/schema/identity.ts`: `users.twoFactorEnabled`
   default false; `orgPlan` enum includes `enterprise`.
 - `.env.example` lists `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY`,
   `CLERK_SECRET_KEY`, `CLERK_WEBHOOK_SECRET`.

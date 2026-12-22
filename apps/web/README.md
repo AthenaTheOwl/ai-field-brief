@@ -19,10 +19,10 @@ proof that the platform shape boots.
 
 ## What is not wired here
 
-- Real Clerk sign-in screen — Clerk keys are not yet provisioned.
-- Marketing copy, dashboards, settings UI — later specs.
-- Stripe billing UI — spec 0011.
-- Inngest endpoint — spec 0003.
+- Real Clerk sign-in screen: Clerk keys are not yet provisioned.
+- Marketing copy, dashboards, settings UI (later specs).
+- Stripe billing UI: spec 0011.
+- Inngest endpoint: spec 0003.
 
 ## Local commands
 

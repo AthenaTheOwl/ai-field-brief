@@ -40,4 +40,4 @@ SKILL, files the precision/recall numbers, and gates release on the
 ## Source
 
 Brief pick:
-[briefs/2026-W20/brief.md - Revenge of the Data Scientist](../../briefs/2026-W20/brief.md#hamel-husain-revenge-of-the-data-scientist--pick-one-llm-judge-and-validate-it-as-a-classifier-this-week).
+[briefs/2026-W20/brief.md - Revenge of the Data Scientist](../../briefs/2026-W20/brief.md#hamel-husain-revenge-of-the-data-scientist-pick-one-llm-judge-and-validate-it-as-a-classifier-this-week).

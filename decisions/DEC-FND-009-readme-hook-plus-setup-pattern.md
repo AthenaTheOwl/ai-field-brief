@@ -59,11 +59,11 @@ under a phase-named heading; no rewrite of the existing copy.
 
 ## alternatives
 
-- Rewrite the README at each phase — loses framing context.
-- Split into a marketing page + CONTRIBUTING file — root README is
+- Rewrite the README at each phase: loses framing context.
+- Split into a marketing page + CONTRIBUTING file: root README is
   the first GitHub touch; setup commands need to live next to the
   pitch.
-- Defer setup steps to a docs site — setup commands belong with the
+- Defer setup steps to a docs site: setup commands belong with the
   source they install.
 
 ## rationale
@@ -74,10 +74,10 @@ shipped without invalidating prior framing.
 
 ## evidence
 
-- `README.md` — opens with the door hook, names the spec-first rule,
+- `README.md`: opens with the door hook, names the spec-first rule,
   and ships the Phase 1 setup steps appended without rewriting the
   Phase 0 copy.
-- `specs/0001-foundation/requirements.md` — R-FND-009 acceptance.
+- `specs/0001-foundation/requirements.md`: R-FND-009 acceptance.
 
 ## rollback
 

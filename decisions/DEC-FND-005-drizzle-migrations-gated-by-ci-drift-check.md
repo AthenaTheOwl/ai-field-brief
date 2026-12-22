@@ -67,10 +67,10 @@ typecheck`.
 
 ## alternatives
 
-- Hand-written SQL migrations — schema and migration drift
+- Hand-written SQL migrations: schema and migration drift
   separately; typecheck cannot catch the gap.
-- Schema sync on boot — no audit trail; no rollback path.
-- Defer migration discipline until first data lands — harder to
+- Schema sync on boot: no audit trail; no rollback path.
+- Defer migration discipline until first data lands. Harder to
   bootstrap after data exists; convention is cheaper at Phase 1.
 
 ## rationale
@@ -82,11 +82,11 @@ the schema and the migration tree drift. pgvector defers to spec
 
 ## evidence
 
-- `specs/0001-foundation/requirements.md` — R-FND-005 acceptance.
-- `packages/db/drizzle.config.ts` — `schema: ./src/schema/index.ts`,
+- `specs/0001-foundation/requirements.md`: R-FND-005 acceptance.
+- `packages/db/drizzle.config.ts`: `schema: ./src/schema/index.ts`,
   `out: ./drizzle/migrations`, `strict: true`, `verbose: true`.
-- `packages/db/drizzle/migrations/` — directory present in repo.
-- `packages/db/package.json` — `db:generate` and `db:migrate`
+- `packages/db/drizzle/migrations/`: directory present in repo.
+- `packages/db/package.json`: `db:generate` and `db:migrate`
   scripts wired.
 
 ## rollback

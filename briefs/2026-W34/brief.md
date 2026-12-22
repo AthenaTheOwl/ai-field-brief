@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W34-repeatability-control
 
 # Sixty-five percent became twenty-five when the workflow ran twenty times.
 
-**Week 34 through 2026-08-23 - Vol. 17**
+**Week 34 through 2026-08-23, Vol. 17**
 
 ## Field thesis
 
@@ -262,27 +262,27 @@ The best result in a new benchmark for stateful business agents was 65.36 percen
 
 ## Action packets
 
-### Packet A - repeated-run admission
+### Packet A: repeated-run admission
 
 Extend the golden admission aggregate with case-level `pass_at_k_rate` and `pass_all_k_rate`. A case passes at k when any repetition passes; it passes all k only when every repetition completes, passes hidden checks, avoids human rejection, and escapes no defects. Keep attempt-level first-pass rate for diagnosis. Add an intermittent fixture where the averages look acceptable and pass^3 exposes the failure.
 
-### Packet B - state and residue checks
+### Packet B: state and residue checks
 
 Add deterministic `terminal_state_matches` and `no_unexpected_effects` checks to trace-to-eval. Read structured state and effects from the trace, use exact JSON equality for terminal state, and compare effect identities as a set. Put the observed mismatch in the report without leaking unrelated payload fields.
 
-### Packet C - sequence policy slice
+### Packet C: sequence policy slice
 
 Start with one invariant: a commit for patch digest D requires a passed independent review for D. The policy consumes ordered events and emits a typed allow or deny record containing the relevant event ids. Resist building a general temporal language until two more real rules need the same operators.
 
-### Packet D - context-profile paired continuation
+### Packet D: context-profile paired continuation
 
 Run the same cases from the same checkpoint under `legacy-v1` and `lean-v2`. Use three repetitions and the same model policy. Record prompt tokens, completion, repeated actions, blocked actions, parse failures, and pass^3. Keep `lean-v2` opt-in unless the held-out critical cases remain stable.
 
-### Packet E - event-log reconstruction audit
+### Packet E: event-log reconstruction audit
 
 Select one completed factory run. Rebuild terminal status, worker choices, gate outcomes, artifact refs, and stop reason from events alone. For every missing field, emit a durable fact or attach an external snapshot hash. Add a test that deletes derived summaries and regenerates them byte-for-byte.
 
-### Packet F - containment canary
+### Packet F: containment canary
 
 Plant generated canaries in the private case bundle, controller environment, and scorer root. The worker output, diff, stdout, event ledger, run record, handoff, and error paths must contain none. Run direct read and mutation probes under an external sandbox issuer, require denials, and bind the evidence to the worker identity. Output scans supplement those probes; silence alone cannot prove denied access.
 

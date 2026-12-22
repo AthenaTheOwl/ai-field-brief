@@ -63,9 +63,9 @@ top-to-bottom before starting. Key rules:
 
 ## Scripts
 
-- `scripts/voice_lint.py` — voice rules the final brief markdown
+- `scripts/voice_lint.py`: voice rules the final brief markdown
   must pass.
-- `scripts/spec_check.py` — structural check across spec ledgers.
+- `scripts/spec_check.py`: structural check across spec ledgers.
 
 ## Evals
 

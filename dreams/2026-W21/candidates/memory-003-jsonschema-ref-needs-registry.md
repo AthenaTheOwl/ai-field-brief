@@ -54,7 +54,7 @@ Spec 0011 (`b4b9cf2`) shipped three new validator scripts in one commit (`valida
 ## evidence
 
 - `scripts/validate_schemas.py` line 89: `"CI runs offline; local dev shouldn't depend on DNS."` The comment is the institutional memory; the AGENTS.md block promotes it from comment to contract.
-- `scripts/validate_decisions.py` lines 32–46: the remote-then-cache pattern with explicit exception list. The exception list matters — a bare `except` would swallow signal.
+- `scripts/validate_decisions.py` lines 32–46: the remote-then-cache pattern with explicit exception list. The exception list matters. A bare `except` would swallow signal.
 - `scripts/validate_schemas.py` `build_registry()` returns `None` if `referencing` is not installed, so a downstream call falls back gracefully. The pattern is worth naming because the graceful-fallback shape is non-obvious.
 - `ops/schemas-cache/` holds seven JSON files mirroring `athena-site/ops/schemas/`. The cache is the proof the pattern is repo-wide, not script-local.
 
@@ -62,7 +62,7 @@ Spec 0011 (`b4b9cf2`) shipped three new validator scripts in one commit (`valida
 
 If approved, the change touches one file:
 
-- `.agents/AGENTS.md` — add the new block under `## Cross-repo links`.
+- `.agents/AGENTS.md`: add the new block under `## Cross-repo links`.
 
 Reviewer checks:
 

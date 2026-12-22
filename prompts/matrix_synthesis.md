@@ -32,18 +32,18 @@ scoring gate; Pass 4 runs only on the Top picks the digest will publish.
 
 For each Top Signal, include all four fields:
 
-- **systems_map** — from the `systems_thinking` lens cell. Names the
+- **systems_map**: from the `systems_thinking` lens cell. Names the
   underlying system or mechanism the pick exposes, not the local concern.
-- **transferable_principle** — from the `transferable_principle` lens
+- **transferable_principle**: from the `transferable_principle` lens
   cell. Names the principle that generalizes beyond the source, with at
   least one concrete example of where else it applies.
-- **falsification_test** — from the `falsification_test` lens cell.
+- **falsification_test**: from the `falsification_test` lens cell.
   Names an observation that distinguishes the pick's main claim from a
   serious competing account. State the comparison and what each outcome
   would support. If the claim is non-falsifiable, the field
   records the prose `non-falsifiable; this is a definitional or
   normative claim`.
-- **adoption_ladder** — constructed by the synthesis editor at Pass 4.
+- **adoption_ladder**: constructed by the synthesis editor at Pass 4.
   Carries four sub-fields: `minimum_viable`, `mid_adoption`,
   `full_adoption`, `monitoring_signals`. The ladder describes how the
   reader steps into the signal, not what the source says; that is why

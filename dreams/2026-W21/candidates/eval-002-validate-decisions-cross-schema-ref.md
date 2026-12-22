@@ -66,11 +66,11 @@ if __name__ == "__main__":
     print("ok")
 ```
 
-(Note: the proposed test depends on `validate_decisions.py` honoring a `DECISIONS_SCHEMA_URL` env var override. Today the URL is a module constant; the promotion adds the env-var override as part of the same change. The reviewer may prefer a different injection point — argparse flag, monkey-patch — and should pick whichever fits the script's style.)
+(Note: the proposed test depends on `validate_decisions.py` honoring a `DECISIONS_SCHEMA_URL` env var override. Today the URL is a module constant; the promotion adds the env-var override as part of the same change. The reviewer may prefer a different injection point (argparse flag, monkey-patch) and should pick whichever fits the script's style.)
 
 ## why it earns its keep
 
-The validator's offline-fallback path is the kind of code that does not run in CI under normal conditions: CI has internet, so the remote fetch succeeds and the cache path stays dark. The cache path only runs when the network is down — which is exactly when the engineer who would notice the breakage is not watching.
+The validator's offline-fallback path is the kind of code that does not run in CI under normal conditions: CI has internet, so the remote fetch succeeds and the cache path stays dark. The cache path only runs when the network is down, which is exactly when the engineer who would notice the breakage is not watching.
 
 `validate_schemas.py` carries the same shape (`build_registry()` is the offline-fallback for schema `$ref` resolution). Both paths are load-bearing and both are silent until they fail. One regression test per script keeps the fallback honest.
 
@@ -78,19 +78,19 @@ A second value: the test doubles as documentation. Reading the test tells the ne
 
 ## evidence
 
-- `scripts/validate_decisions.py` lines 32–46 — `load_remote_schema()` catches `URLError, TimeoutError, JSONDecodeError, OSError` and returns `None`. The fallback path runs only when one of those four exceptions fires.
-- `scripts/validate_decisions.py` lines 49–56 — `load_cached_schema()` raises `SystemExit` if the cache is missing, which is the right behavior in production but is exactly the path the regression test pins.
-- `ops/schemas-cache/decision.schema.json` — the cache file. The test asserts the file is enough to validate a real DEC end-to-end.
-- `decisions/DEC-CDCP-001-install-cdcp-governance.md` — a real DEC that uses every documented front-matter field including the `alternatives` array and the multi-line `decision`, `rationale`, and `consequences` fields. Using a real DEC as the fixture catches schema drift the moment a new field gets added.
-- `scripts/validate_schemas.py` `build_registry()` lines 84–107 — sibling pattern. A future eval candidate may extend the same shape to that script.
+- `scripts/validate_decisions.py` lines 32–46: `load_remote_schema()` catches `URLError, TimeoutError, JSONDecodeError, OSError` and returns `None`. The fallback path runs only when one of those four exceptions fires.
+- `scripts/validate_decisions.py` lines 49–56: `load_cached_schema()` raises `SystemExit` if the cache is missing, which is the right behavior in production but is exactly the path the regression test pins.
+- `ops/schemas-cache/decision.schema.json`: the cache file. The test asserts the file is enough to validate a real DEC end-to-end.
+- `decisions/DEC-CDCP-001-install-cdcp-governance.md`: a real DEC that uses every documented front-matter field including the `alternatives` array and the multi-line `decision`, `rationale`, and `consequences` fields. Using a real DEC as the fixture catches schema drift the moment a new field gets added.
+- `scripts/validate_schemas.py` `build_registry()` lines 84–107, a sibling pattern. A future eval candidate may extend the same shape to that script.
 
 ## promotion path
 
 If approved, the promotion lands one new test plus one tiny script change:
 
-- `scripts/test_validate_decisions_cross_ref.py` — the new test file.
-- `scripts/validate_decisions.py` — add a `DECISIONS_SCHEMA_URL` env-var override on the module constant `REMOTE_URL`.
-- `.github/workflows/ci.yml` — add a step that runs the new test (or roll it into an existing `pytest` step if one exists).
+- `scripts/test_validate_decisions_cross_ref.py`: the new test file.
+- `scripts/validate_decisions.py`: add a `DECISIONS_SCHEMA_URL` env-var override on the module constant `REMOTE_URL`.
+- `.github/workflows/ci.yml`: add a step that runs the new test (or roll it into an existing `pytest` step if one exists).
 
 Reviewer checks:
 

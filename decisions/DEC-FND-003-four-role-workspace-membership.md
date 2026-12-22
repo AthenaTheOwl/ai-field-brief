@@ -66,12 +66,12 @@ acceptance is the only write path for non-owner members.
 
 ## alternatives
 
-- Three roles (`owner / member / viewer`) — editorial and admin
+- Three roles (`owner / member / viewer`): editorial and admin
   scopes do not fit one `member` role; the split lands cheaper at
   Phase 1.
-- Many-to-many roles via `role_grants` — one indirection more than
+- Many-to-many roles via `role_grants`: one indirection more than
   the product needs at Phase 1.
-- Token-free invites — the accept handler would match by email at
+- Token-free invites: the accept handler would match by email at
   acceptance, which breaks when the invitee uses a different address.
 
 ## rationale
@@ -84,11 +84,11 @@ for the audit log.
 
 ## evidence
 
-- `specs/0001-foundation/requirements.md` — R-FND-003 acceptance.
-- `packages/db/src/schema/workspaces.ts` — `workspaceRole` enum,
+- `specs/0001-foundation/requirements.md`: R-FND-003 acceptance.
+- `packages/db/src/schema/workspaces.ts`: `workspaceRole` enum,
   `workspace_members` composite PK, `workspace_invites` with unique
   token.
-- `packages/db/src/queries/workspaces.ts` — `createInvite` and
+- `packages/db/src/queries/workspaces.ts`: `createInvite` and
   `acceptInvite` carry the only write path into `workspace_members`
   for non-owners.
 

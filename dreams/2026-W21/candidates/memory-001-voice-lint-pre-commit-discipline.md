@@ -47,29 +47,29 @@ when the rule mis-fires and the agent leaves a one-line reason.
 
 ## why it earns its keep
 
-Three commits this week (`c29b7ac`, `d2186d2`, `b4b9cf2`) named voice_lint as a verified gate in their commit body, which means the gate ran late and forced rewrites. The cost of a late rewrite of role docs or a brief runs high — the role contract shapes the agent's behavior surface. A pre-commit reminder block costs five lines of AGENTS.md and saves one rewrite cycle per push.
+Three commits this week (`c29b7ac`, `d2186d2`, `b4b9cf2`) named voice_lint as a verified gate in their commit body, which means the gate ran late and forced rewrites. The cost of a late rewrite of role docs or a brief runs high: the role contract shapes the agent's behavior surface. A pre-commit reminder block costs five lines of AGENTS.md and saves one rewrite cycle per push.
 
 The block also gives the agent the rewrite recipe, which the current AGENTS.md skips. Today the contract names the banlist as hard-FAIL without saying what to do when a FAIL lands.
 
 ## evidence
 
-- `d2186d2` — commit body lists "voice_lint clean (47 files scanned)" as the fourth verified gate. The phrasing tells the reader voice_lint ran; it does not tell the next agent what tripped on the way there.
-- `c29b7ac` — the brief rewrite commit body explicitly mentions "rewritten from 5 short picks to 5 long picks", which means the first draft did not clear voice. The rewrite cost was real but unrecorded.
-- `b4b9cf2` — the CDCP operating model install shipped six role `instructions.md` files (80–120 lines each) plus a 44-role CATALOG. Every file ran voice_lint at the end; any FAIL would have blocked the push.
-- `scripts/voice_lint.py` lines 39–113 — the actual banlist. The rewrite recipe in the proposed text matches the three categories that produced the most fixes during pre-commit cleanup this week.
+- `d2186d2`: commit body lists "voice_lint clean (47 files scanned)" as the fourth verified gate. The phrasing tells the reader voice_lint ran; it does not tell the next agent what tripped on the way there.
+- `c29b7ac`: the brief rewrite commit body explicitly mentions "rewritten from 5 short picks to 5 long picks", which means the first draft did not clear voice. The rewrite cost was real but unrecorded.
+- `b4b9cf2`. The CDCP operating model install shipped six role `instructions.md` files (80–120 lines each) plus a 44-role CATALOG. Every file ran voice_lint at the end; any FAIL would have blocked the push.
+- `scripts/voice_lint.py` lines 39–113: the actual banlist. The rewrite recipe in the proposed text matches the three categories that produced the most fixes during pre-commit cleanup this week.
 
 ## promotion path
 
 If approved, the change touches one file:
 
-- `.agents/AGENTS.md` — add the new block under `## Workflow conventions`.
+- `.agents/AGENTS.md`: add the new block under `## Workflow conventions`.
 
 Reviewer checks:
 
 1. Block reads in under 30 seconds.
 2. Every named rewrite recipe matches a real rule in `scripts/voice_lint.py`.
 3. The block itself clears voice_lint when the change lands (the proposed text deliberately holds the banned phrases inside fenced code so they get scanned; promotion may rewrite the prose-mode examples).
-4. No duplication with the existing line under `## Domain decisions` that names the banlist — either fold that line in or keep the new block focused on the rewrite recipe.
+4. No duplication with the existing line under `## Domain decisions` that names the banlist, so either fold that line in or keep the new block focused on the rewrite recipe.
 
 Owner role: `engineering.implementation` (memory-file edits live with the role that ships the file).
 

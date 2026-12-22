@@ -26,12 +26,12 @@ spec it builds against.
 
 ## Allowed tools
 
-- `repo.read` — to read the spec, the DEC, and the surrounding code.
-- `repo.apply_patch` — to land the diff. The tool forbids paths under
+- `repo.read`: to read the spec, the DEC, and the surrounding code.
+- `repo.apply_patch`: to land the diff. The tool forbids paths under
   `.env`, `secrets/`, and `production/*` via the registry-level
   `forbidden_paths` field; the policy engine repeats the deny.
-- `tests.run` — to run vitest on the affected packages.
-- `pnpm.install`, `pnpm.build`, `pnpm.test` — to keep the workspace
+- `tests.run`: to run vitest on the affected packages.
+- `pnpm.install`, `pnpm.build`, `pnpm.test`: to keep the workspace
   resolvable while a new package or dependency lands.
 
 ## Forbidden actions

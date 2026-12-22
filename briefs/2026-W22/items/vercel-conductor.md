@@ -24,9 +24,9 @@ The default place to run a coding agent in H2 2026 is no longer
 your laptop. The platform decision is now: which sandbox provider
 (Vercel, E2B, Daytona, Modal), with which persistence semantics,
 behind which gateway allowlist, with which audit log.
-Persistence-on-by-default is the trap — PII and secrets now linger
+Persistence-on-by-default is the trap: PII and secrets now linger
 across sessions unless you write a retention policy. Model-
-agnosticism is the hedge — interfacing across multiple agent SDKs
+agnosticism is the hedge: interfacing across multiple agent SDKs
 keeps the agent vendor a config decision, not a structural lock-in.
 
 ## Action surface
@@ -49,7 +49,7 @@ cap with the same 70% alert as the consumption budget item.
 Conductor's "feels just like local" is a UX claim, not a measured
 number. The openai-agents-python v0.17.3 release notes flagged
 Vercel Sandbox terminal-state issues, suggesting the runtime is
-still maturing. Cost scales with parallel agents — 10x agents is
+still maturing. Cost scales with parallel agents. 10x agents is
 10x billed compute. Data-residency, egress, and audit constraints
 on the hosted sandbox are inherited and must be verified before
 broad adoption.

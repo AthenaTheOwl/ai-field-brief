@@ -68,11 +68,11 @@ release.
 
 ## alternatives
 
-- Single Apache-2.0 for code and content — Apache covers code-level
+- Single Apache-2.0 for code and content: Apache covers code-level
   distribution; CC BY covers editorial reuse.
-- MIT + public domain — MIT skips the patent grant; public domain
+- MIT + public domain: MIT skips the patent grant; public domain
   forfeits attribution.
-- Code and content in the same repo under dual licenses — per-file
+- Code and content in the same repo under dual licenses. Per-file
   tagging confuses readers.
 
 ## rationale
@@ -85,11 +85,11 @@ licenses cleanly scoped.
 
 ## evidence
 
-- `LICENSE` — Apache-2.0 text with 2026 copyright header.
-- `NOTICE` — names the project author plus the AthenaTheOwl
+- `LICENSE`: Apache-2.0 text with 2026 copyright header.
+- `NOTICE`: names the project author plus the AthenaTheOwl
   attribution and the CC BY 4.0 reservation for content.
-- `CHANGELOG.md` — Phase 1 entry names spec 0001 by ID.
-- `README.md` — repo intro names the spec ledger as the source of
+- `CHANGELOG.md`: Phase 1 entry names spec 0001 by ID.
+- `README.md`: repo intro names the spec ledger as the source of
   truth for what ships in each phase.
 
 ## rollback

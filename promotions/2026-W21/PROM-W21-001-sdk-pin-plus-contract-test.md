@@ -42,4 +42,4 @@ timeout adjusted" trips CI in the affected repos before users notice.
 ## Source
 
 Brief pick:
-[briefs/2026-W21/brief.md - Anthropic acquires Stainless](../../briefs/2026-W21/brief.md#anthropic-acquires-stainless--pin-your-sdk-versions-this-week).
+[briefs/2026-W21/brief.md - Anthropic acquires Stainless](../../briefs/2026-W21/brief.md#anthropic-acquires-stainless-pin-your-sdk-versions-this-week).

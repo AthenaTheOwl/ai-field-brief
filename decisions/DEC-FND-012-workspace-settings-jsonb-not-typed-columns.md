@@ -62,10 +62,10 @@ bag instead of promoting each key to a column.
 
 ## alternatives
 
-- Typed top-level columns per setting — one migration per spec per
+- Typed top-level columns per setting, one migration per spec per
   key.
-- Separate settings table — adds a join to every workspace load.
-- Settings on the org row — workspace-level settings differ per
+- Separate settings table: adds a join to every workspace load.
+- Settings on the org row, workspace-level settings differ per
   workspace within one org.
 
 ## rationale
@@ -77,8 +77,8 @@ covered by the typed accessor at the application layer.
 
 ## evidence
 
-- `specs/0001-foundation/requirements.md` — R-FND-012 acceptance.
-- `packages/db/src/schema/workspaces.ts` — `settings` jsonb column
+- `specs/0001-foundation/requirements.md`: R-FND-012 acceptance.
+- `packages/db/src/schema/workspaces.ts`: `settings` jsonb column
   with `'{}'::jsonb` default; comment names specs 0005, 0010, 0011
   as the owners that add typed accessors.
 

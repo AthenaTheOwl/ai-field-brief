@@ -52,7 +52,7 @@ Medium. The ai-field-brief side:
 - `scripts/emit_portfolio_replay_row.py` - new CLI, ~150 lines. Reuses `replay_run.py` as a library call.
 - `.github/workflows/portfolio-replay-cron.yml` - new workflow file, ~80 lines. Uses `gh pr create` against the sibling repo with a deploy key or a fine-scoped PAT.
 - One DEC (DEC-PUB-012 or similar) naming the row shape as a contract.
-- Coordination with athena-site to align the row schema and the panel route. This is the biggest cost - cross-repo schema alignment.
+- Coordination with athena-site to align the row schema and the panel route. This is the biggest cost. Cross-repo schema alignment.
 
 The athena-site side is roughly equal in size (schema + panel + auto-merge policy) but lives outside this dream's scope; the dream proposes ai-field-brief's contribution + the coordination ask.
 
