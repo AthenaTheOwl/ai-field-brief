@@ -64,11 +64,11 @@ before any handler runs.
 
 ## alternatives
 
-- `process.env` reads at use site — missing key surfaces inside a
+- `process.env` reads at use site: missing key surfaces inside a
   handler as a transient-looking error.
-- `dotenv` with no validation — loads keys without type or shape
+- `dotenv` with no validation: loads keys without type or shape
   check.
-- `t3-env` style separate package — adds a dep for a 20-line schema.
+- `t3-env` style separate package: adds a dep for a 20-line schema.
 
 ## rationale
 
@@ -79,10 +79,10 @@ and matches the broader rule that startup fails loud.
 
 ## evidence
 
-- `specs/0001-foundation/requirements.md` — R-FND-007 acceptance.
-- `packages/db/src/env.ts` — the db env schema.
-- `apps/web/src/lib/env.ts` — the web env schema.
-- `apps/web/src/test/env.test.ts` — the smoke test.
+- `specs/0001-foundation/requirements.md`: R-FND-007 acceptance.
+- `packages/db/src/env.ts`: the db env schema.
+- `apps/web/src/lib/env.ts`: the web env schema.
+- `apps/web/src/test/env.test.ts`: the smoke test.
 
 ## rollback
 

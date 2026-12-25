@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W40-same-configuration-run-twice
 
 # The same configuration, run again, explained fifty-four percent of the variance.
 
-**Week 40 through 2026-10-02 - Vol. 23**
+**Week 40 through 2026-10-02, Vol. 23**
 
 ## Field thesis
 

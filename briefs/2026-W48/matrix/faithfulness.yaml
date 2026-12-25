@@ -1,0 +1,80 @@
+matrix_run_id: MTRX-W48-what-matched
+reviewed_at: '2026-12-08T14:21:03Z'
+method: Author reviewed source dates, locators, measured comparisons, limits and proposed transfers. Scope notes record
+  the distinctions that changed the copy.
+checks_applied:
+- unsupported_claim
+- overstated_certainty
+- missing_caveat
+- invented_consensus
+- wrong_source_span
+- too_generic
+- unsupported_action
+scope_notes:
+- The audit of the ported suite found more than 100 weakened assertions. Traffic also weights common inputs more heavily
+  than a test suite does. The early parity figure counts matching inputs in the sample. Replies had a separate comparison,
+  and the sample changed during the migration.
+- One code corpus supplies the whole series. A steeper line does not identify which training change caused it or how
+  many more jobs an agent can finish. The as-of-Friday takeaway is that loss fell faster on this sample; the fitted
+  multiple is less stable.
+- The old request looked like a request to erase the values. It preserved them on the service described in the patch.
+  The release fixes what the client expresses. It reports no lost credentials.
+results:
+- cell_id: MTRX-W48-RUST-source_gist
+  verdict: PASS
+- cell_id: MTRX-W48-RUST-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W48-RUST-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W48-RUST-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W48-RUST-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W48-RUST-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W48-RUST-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W48-RUST-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W48-RUST-falsification_test
+  verdict: PASS
+- cell_id: MTRX-W48-LOSS-source_gist
+  verdict: PASS
+- cell_id: MTRX-W48-LOSS-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W48-LOSS-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W48-LOSS-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W48-LOSS-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W48-LOSS-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W48-LOSS-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W48-LOSS-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W48-LOSS-falsification_test
+  verdict: PASS
+- cell_id: MTRX-W48-PATCH-source_gist
+  verdict: PASS
+- cell_id: MTRX-W48-PATCH-claims_and_bets
+  verdict: PASS
+- cell_id: MTRX-W48-PATCH-mechanism_extraction
+  verdict: PASS
+- cell_id: MTRX-W48-PATCH-risk_and_caveats
+  verdict: PASS
+- cell_id: MTRX-W48-PATCH-reusable_pattern
+  verdict: PASS
+- cell_id: MTRX-W48-PATCH-adoption_action
+  verdict: PASS
+- cell_id: MTRX-W48-PATCH-systems_thinking
+  verdict: PASS
+- cell_id: MTRX-W48-PATCH-transferable_principle
+  verdict: PASS
+- cell_id: MTRX-W48-PATCH-falsification_test
+  verdict: PASS
+- cell_id: MTRX-W48-OLDCC-source_gist
+  verdict: PASS
+- cell_id: MTRX-W48-PAX-source_gist
+  verdict: PASS

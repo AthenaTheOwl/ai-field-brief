@@ -69,9 +69,9 @@ readable dream output; today the contract is reserved by
 
 ## alternatives
 
-- Free-form report only — cannot be audited at scale.
-- Define a local schema — drifts from the cross-repo source.
-- Hold the contract until the first output lands — the contract
+- Free-form report only: cannot be audited at scale.
+- Define a local schema: drifts from the cross-repo source.
+- Hold the contract until the first output lands: the contract
   shapes the pass; reserving it now keeps the writer honest.
 
 ## rationale
@@ -85,14 +85,14 @@ candidates-human-gated rule (R-CDCP-009) reads the flag.
 
 ## evidence
 
-- `specs/0010-cognitive-delivery-control-plane/requirements.md` —
+- `specs/0010-cognitive-delivery-control-plane/requirements.md`:
   R-CDCP-003 acceptance.
-- `dreams/README.md` — documents the eight dream modes and the
+- `dreams/README.md`: documents the eight dream modes and the
   human-gate rule.
-- `../athena-site/ops/schemas/dream-output.schema.json` — the
+- `../athena-site/ops/schemas/dream-output.schema.json`: the
   source of truth.
-- `ops/schemas-cache/dream-output.schema.json` — the offline cache.
-- `dreams/2026-W21/report.md` — first weekly dream run; six
+- `ops/schemas-cache/dream-output.schema.json`: the offline cache.
+- `dreams/2026-W21/report.md`: first weekly dream run; six
   candidates filed with the schema-defined fields.
 
 ## rollback

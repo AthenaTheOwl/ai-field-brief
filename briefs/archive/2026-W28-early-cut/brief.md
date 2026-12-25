@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W28-loop-harness-evidence
 
 # The loop is the unit of work now
 
-**Week of 2026-07-06 - Vol. 10**
+**Week of 2026-07-06, Vol. 10**
 
 ## Field thesis
 
@@ -84,7 +84,7 @@ The week had plenty of framework news. The useful pattern sat one layer below th
 
 **Source:** [Drew Breunig, "How Long Contexts Fail"](https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html), [Redis, "Quality Context"](https://redis.io/blog/quality-context-ai-agents/)
 
-**Payload:** Breunig's taxonomy - poisoning, distraction, confusion, clash - gives names to four ways long contexts fail. Redis extends the same frame into "context rot": the pile-up of wrong, excess, irrelevant, and conflicting material over an agent's life.
+**Payload:** Breunig's taxonomy (poisoning, distraction, confusion, clash) gives names to four ways long contexts fail. Redis extends the same frame into "context rot": the pile-up of wrong, excess, irrelevant, and conflicting material over an agent's life.
 
 **Mechanism:** The context window behaves like working memory with failure modes. Each failure asks for a different repair: validate, prune, isolate, or reconcile.
 
@@ -182,7 +182,7 @@ The week had plenty of framework news. The useful pattern sat one layer below th
 
 **Payload:** Anthropic's containment write-up is blunt about missed risks: project-local config before trust, user-supplied injection, egress through approved domains, and VM observability blind spots. MCP's spec also reminds implementers that tools are arbitrary code paths and that user consent, data privacy, tool safety, and sampling controls sit outside the protocol's automatic enforcement.
 
-**Mechanism:** Runtime safety shifts from approval clicks to environmental boundaries. The grant - visible paths, writable paths, denied paths, network, egress, and artifact sink - is the security artifact.
+**Mechanism:** Runtime safety shifts from approval clicks to environmental boundaries. The grant (visible paths, writable paths, denied paths, network, egress, and artifact sink) is the security artifact.
 
 **Why it matters:** A sandbox can work and still leak through an allowed API. A prompt can be typed by a real user and still be malicious. The boundary has to be explicit and testable.
 

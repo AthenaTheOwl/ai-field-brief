@@ -74,11 +74,11 @@ in athena-site first; this repo follows.
 
 ## alternatives
 
-- Copy schemas into every consuming repo — N copies drift in N
+- Copy schemas into every consuming repo: N copies drift in N
   directions.
-- Pin to a versioned release — premature; schemas are still
+- Pin to a versioned release: premature; schemas are still
   settling.
-- Define schemas here and reference from athena-site — puts the
+- Define schemas here and reference from athena-site: puts the
   source in a consumer.
 
 ## rationale
@@ -92,14 +92,14 @@ env-var override on the URL makes the cache path testable end-to-end
 
 ## evidence
 
-- `specs/0010-cognitive-delivery-control-plane/requirements.md` —
+- `specs/0010-cognitive-delivery-control-plane/requirements.md`:
   R-CDCP-010 acceptance.
-- `ops/schemas-cache/` — the offline cache directory with six
+- `ops/schemas-cache/`: the offline cache directory with six
   cached schemas.
-- `scripts/validate_decisions.py`, `scripts/validate_roles.py` —
+- `scripts/validate_decisions.py`, `scripts/validate_roles.py`:
   validators that fetch from the URL with cache fallback.
-- `../athena-site/ops/schemas/` — the source of truth.
-- `tests/scripts/test_validate_decisions_offline.py` — the offline
+- `../athena-site/ops/schemas/`: the source of truth.
+- `tests/scripts/test_validate_decisions_offline.py`: the offline
   path regression test.
 
 ## rollback

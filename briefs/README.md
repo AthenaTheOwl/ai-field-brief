@@ -18,14 +18,14 @@ briefs/
 The brief is the primary artifact. It reads top-to-bottom in 5–10
 minutes and follows a loose shape:
 
-1. **Opening reflection** — one or two short paragraphs that name the
+1. **Opening reflection**: one or two short paragraphs that name the
    pattern of the week. Not a TL;DR; a viewpoint.
-2. **This week** — three to six picks with substantive comment. Each
+2. **This week**: three to six picks with substantive comment. Each
    pick names what changed, why it matters, and the slow read.
-3. **Worth your time** — links the reader might miss without the
+3. **Worth your time**: links the reader might miss without the
    sweep. Smaller picks; one paragraph each.
-4. **Watchlist** — a few open questions to track, not answer.
-5. **Closing thought** — one sentence or paragraph that grounds the
+4. **Watchlist**: a few open questions to track, not answer.
+5. **Closing thought**: one sentence or paragraph that grounds the
    week.
 
 The shape is a suggestion, taken loosely from Farnam Street's *Brain

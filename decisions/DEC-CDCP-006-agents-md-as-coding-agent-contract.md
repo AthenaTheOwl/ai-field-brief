@@ -61,10 +61,10 @@ conventions, and cross-repo links. One path, one canonical body.
 
 ## alternatives
 
-- Per-tool config (CLAUDE.md, CODEX.md, GEMINI.md) — drifts.
-- Scattered docs (CONTRIBUTING.md + STYLE.md + docs/) — three
+- Per-tool config (CLAUDE.md, CODEX.md, GEMINI.md): drifts.
+- Scattered docs (CONTRIBUTING.md + STYLE.md + docs/): three
   places to update; the agent crawls each.
-- No contract — inference produces drift across runs.
+- No contract: inference produces drift across runs.
 
 ## rationale
 
@@ -78,10 +78,10 @@ read, one drift surface.
 
 ## evidence
 
-- `specs/0010-cognitive-delivery-control-plane/requirements.md` —
+- `specs/0010-cognitive-delivery-control-plane/requirements.md`:
   R-CDCP-006 acceptance.
-- `.agents/AGENTS.md` — the contract itself.
-- `../athena-site/ops/control-plane.md` — the cross-repo charter.
+- `.agents/AGENTS.md`: the contract itself.
+- `../athena-site/ops/control-plane.md`: the cross-repo charter.
 
 ## rollback
 

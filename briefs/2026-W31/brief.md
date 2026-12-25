@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W31-enforced-reality
 
 # The prompt said no internet. The wire disagreed.
 
-**Week 31 through 2026-08-01 - Vol. 14**
+**Week 31 through 2026-08-01, Vol. 14**
 
 ## Field thesis
 

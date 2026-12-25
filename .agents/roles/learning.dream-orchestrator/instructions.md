@@ -33,11 +33,11 @@ default.
 
 ## Allowed tools
 
-- `repo.read` — to read prior dream reports, the spec ledgers, and
+- `repo.read`: to read prior dream reports, the spec ledgers, and
   the role catalog.
-- `dream.read_recent_commits` — to pull the commit window. Tool
+- `dream.read_recent_commits`: to pull the commit window. Tool
   reads, never writes.
-- `dream.write_candidate` — to write a candidate file under
+- `dream.write_candidate`: to write a candidate file under
   `dreams/YYYY-WNN/candidates/`. The forbidden-path field on the tool
   registry blocks any path outside that directory tree.
 

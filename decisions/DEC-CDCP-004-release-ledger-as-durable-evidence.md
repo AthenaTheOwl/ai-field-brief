@@ -59,11 +59,11 @@ backfill records nine pre-CDCP commits from f126a87 through
 
 ## alternatives
 
-- Rely on git log + GitHub releases — git log has no scope; tags
+- Rely on git log + GitHub releases: git log has no scope; tags
   are version-scoped, not commit-scoped.
-- Tag every release — tags map to versions, not to shippable
+- Tag every release: tags map to versions, not to shippable
   commits.
-- Defer until the first non-foundation release — bounded backfill
+- Defer until the first non-foundation release: bounded backfill
   now, unbounded later.
 
 ## rationale
@@ -76,11 +76,11 @@ visible.
 
 ## evidence
 
-- `specs/0010-cognitive-delivery-control-plane/requirements.md` —
+- `specs/0010-cognitive-delivery-control-plane/requirements.md`:
   R-CDCP-004 acceptance.
-- `ops/RELEASE_LEDGER.md` — the ledger itself, with the nine-commit
+- `ops/RELEASE_LEDGER.md`: the ledger itself, with the nine-commit
   backfill.
-- `../athena-site/ops/control-plane.md` — the cross-repo charter
+- `../athena-site/ops/control-plane.md`: the cross-repo charter
   that names the ledger pattern.
 
 ## rollback

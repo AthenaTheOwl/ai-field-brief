@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W32-runtime-seams
 
 # The tests were green. They never touched the patch.
 
-**Week 32 through 2026-08-09 - Vol. 15**
+**Week 32 through 2026-08-09, Vol. 15**
 
 ## Field thesis
 

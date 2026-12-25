@@ -70,10 +70,10 @@ it.
 
 ## alternatives
 
-- Auto-apply low-risk candidates — a bad memory edit propagates
+- Auto-apply low-risk candidates: a bad memory edit propagates
   silently; risk is delayed, not low.
-- Per-kind exceptions — the exception list grows.
-- Trust the orchestrator's confidence score — agent grading its own
+- Per-kind exceptions: the exception list grows.
+- Trust the orchestrator's confidence score: agent grading its own
   homework.
 
 ## rationale
@@ -85,14 +85,14 @@ default in athena-site, which would propagate across every consumer.
 
 ## evidence
 
-- `specs/0010-cognitive-delivery-control-plane/requirements.md` —
+- `specs/0010-cognitive-delivery-control-plane/requirements.md`:
   R-CDCP-009 acceptance.
-- `.agents/AGENTS.md` — the agent contract repeats the rule.
-- `.agents/policies/dream-candidates-require-human-approval.yaml` —
+- `.agents/AGENTS.md`: the agent contract repeats the rule.
+- `.agents/policies/dream-candidates-require-human-approval.yaml`:
   the policy enforcement.
-- `../athena-site/ops/schemas/dream-output.schema.json` — the
+- `../athena-site/ops/schemas/dream-output.schema.json`: the
   schema default.
-- `dreams/2026-W21/report.md` — first weekly dream run; every
+- `dreams/2026-W21/report.md`: first weekly dream run; every
   candidate filed with the flag set.
 
 ## rollback

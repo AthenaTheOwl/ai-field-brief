@@ -69,11 +69,11 @@ drizzle clients do not get re-exported from `packages/db`.
 
 ## alternatives
 
-- Row-level security in Postgres — Neon's pooled connections make
+- Row-level security in Postgres: Neon's pooled connections make
   per-request session variables hard to keep correct.
-- Async-local-storage workspaceId — hides the parameter from the
+- Async-local-storage workspaceId: hides the parameter from the
   type system.
-- Trust callers without a guard — one missed call is a tenant-data
+- Trust callers without a guard: one missed call is a tenant-data
   leak.
 
 ## rationale
@@ -85,10 +85,10 @@ runtime one shot to catch coercion bugs. The pattern lands once in
 
 ## evidence
 
-- `specs/0001-foundation/requirements.md` — R-FND-001 acceptance.
-- `specs/0001-foundation/design.md` — query helper section.
-- `packages/db/src/queries/workspaces.ts` — the helpers.
-- `packages/db/src/test/tenant-scoping.test.ts` — the guard test.
+- `specs/0001-foundation/requirements.md`: R-FND-001 acceptance.
+- `specs/0001-foundation/design.md`: query helper section.
+- `packages/db/src/queries/workspaces.ts`: the helpers.
+- `packages/db/src/test/tenant-scoping.test.ts`: the guard test.
 
 ## rollback
 

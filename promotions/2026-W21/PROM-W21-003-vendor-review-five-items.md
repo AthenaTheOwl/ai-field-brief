@@ -40,4 +40,4 @@ flag.
 ## Source
 
 Brief pick:
-[briefs/2026-W21/brief.md - Project Glasswing](../../briefs/2026-W21/brief.md#project-glasswing--add-five-items-to-your-ai-vendor-review).
+[briefs/2026-W21/brief.md - Project Glasswing](../../briefs/2026-W21/brief.md#project-glasswing-add-five-items-to-your-ai-vendor-review).

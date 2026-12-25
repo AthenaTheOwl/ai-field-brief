@@ -8,11 +8,11 @@ matrix_run_id: MTRX-W35-contracts-outside-the-prompt
 
 # The context file cost twenty percent. The overview did not help.
 
-**Week 35 through 2026-08-30 - Vol. 18**
+**Week 35 through 2026-08-30, Vol. 18**
 
 ## Field thesis
 
-Four things that used to live inside a prompt got moved out of it this week and handed to something with a contract. Device control got a specification instead of a bespoke driver. Capability discovery got a service that answers before invocation instead of a catalogue that rides in the context window. Compaction got a tool and a fire rule instead of a token counter. Alignment repair got a pipeline with a scorer that does not report to the optimizer. Running underneath all of it, a controlled study measured the one artifact this repository and most others treat as free — the context file committed at the root — and found it does not generally improve task success while adding more than twenty percent to inference cost. The week rewards a specific discipline: name the thing you are relying on, give it an owner outside the model, then measure whether it earns its tokens.
+Four things that used to live inside a prompt got moved out of it this week and handed to something with a contract. Device control got a specification instead of a bespoke driver. Capability discovery got a service that answers before invocation instead of a catalogue that rides in the context window. Compaction got a tool and a fire rule instead of a token counter. Alignment repair got a pipeline with a scorer that does not report to the optimizer. Running underneath all of it, a controlled study measured the one artifact this repository and most others treat as free (the context file committed at the root) and found it does not generally improve task success while adding more than twenty percent to inference cost. The week rewards a specific discipline: name the thing you are relying on, give it an owner outside the model, then measure whether it earns its tokens.
 
 ## Top signals
 
@@ -26,7 +26,7 @@ Four things that used to live inside a prompt got moved out of it this week and 
 
 **Why it matters:** This repository publishes an `AGENTS.md` and a `.agents/AGENTS.md`, and 2026-W28 argued from the wiki-memory pick that legible flat-file agent memory earns review. That principle survives for the instruction half and takes damage on the overview half. The honest reading is that the repository's own contract files should be audited section by section against this split instead of being treated as a settled good.
 
-**Reusable pattern:** Split every context file into instructions and description. Keep instructions that constrain behaviour, drop descriptions the agent can rebuild by reading, and measure the file's contribution the way you would measure a retrieval change — with and without, on the same task set, counting tokens.
+**Reusable pattern:** Split every context file into instructions and description. Keep instructions that constrain behaviour, drop descriptions the agent can rebuild by reading, and measure the file's contribution the way you would measure a retrieval change, with and without, on the same task set, counting tokens.
 
 **Action surface:** context
 
@@ -54,7 +54,7 @@ Four things that used to live inside a prompt got moved out of it this week and 
 
 **Payload:** Li, Zhang, Jurayj, Wang, Jin, Farajtabar, Nalisnick and Khashabi pair two inference-time elements: a compaction tool the model invokes, and a short rubric saying when to fire (a sub-task resolved, the trajectory converging) and when to suppress (mid-derivation, or stuck). Across six benchmarks and seven models, the pairing improves over a no-summarisation baseline by up to 18.1 points on math and 5 to 9 points on agentic search at 30 to 70 percent lower cost per question, with no fine-tuning. The paper is explicit that neither half works alone: the tool without the rubric is invoked at unhelpful moments or skipped, and the rubric without the tool cannot act.
 
-**Mechanism:** A token counter knows the size of the context and nothing about the shape of the work. Firing on a threshold discards partial results mid-derivation as readily as it discards a closed sub-task, and the observable cost is re-derivation — the agent returns from compaction and redoes work it had already paid for. Moving the trigger to a semantic boundary the model can recognise reduces that risk; the published comparison matches or exceeds fixed-interval summarisation at lower token cost.
+**Mechanism:** A token counter knows the size of the context and nothing about the shape of the work. Firing on a threshold discards partial results mid-derivation as readily as it discards a closed sub-task, and the observable cost is re-derivation: the agent returns from compaction and redoes work it had already paid for. Moving the trigger to a semantic boundary the model can recognise reduces that risk; the published comparison matches or exceeds fixed-interval summarisation at lower token cost.
 
 **Why it matters:** 2026-W34 held the `lean-v2` context profile opt-in pending a paired continuation campaign at the compaction boundary. This gives that campaign a second arm worth running: beyond tuning how much context survives, test whether the trigger itself should move. The factory's runs already emit checkpoints, so the boundary is available.
 
@@ -90,7 +90,7 @@ Four things that used to live inside a prompt got moved out of it this week and 
 
 **Why it matters:** This portfolio runs agents with file tools under permission rules and has been treating an allowlist entry as a boundary. An allowlist is a boundary only if every path that reaches the resource consults it and the resource cannot be substituted between the check and the read. Both assumptions failed here in a codebase with more review attention than ours.
 
-**Reusable pattern:** Enumerate the paths that reach a protected resource, then assert that each consults the same decision function. Resolve to a stable identity — a file descriptor, an inode, a content hash — before acting on a permitted name.
+**Reusable pattern:** Enumerate the paths that reach a protected resource, then assert that each consults the same decision function. Resolve to a stable identity (a file descriptor, an inode, a content hash) before acting on a permitted name.
 
 **Action surface:** security
 
@@ -98,7 +98,7 @@ Four things that used to live inside a prompt got moved out of it this week and 
 
 **Systems map:** protected resource -> multiple tool paths -> one permission decision -> name resolved again at use time -> boundary holds or does not.
 
-**Transferable principle:** A check on a name is not a check on a thing. The gap appears anywhere identity is resolved twice — signed URLs, container image tags, package versions pinned at audit time and resolved again at install.
+**Transferable principle:** A check on a name is not a check on a thing. The gap appears anywhere identity is resolved twice: signed URLs, container image tags, package versions pinned at audit time and resolved again at install.
 
 **Falsification test:** If all five tests pass unchanged, these five routes are covered. Expand the suite when a new tool or settings scope adds a route.
 
@@ -116,9 +116,9 @@ Four things that used to live inside a prompt got moved out of it this week and 
 
 **Source:** [Previewing the Model Hardware Standard](https://www.anthropic.com/news/model-hardware-standard-research-preview)
 
-**Payload:** Anthropic opened a research preview on August 27 of a shared specification for agents to operate physical devices — microscopes, liquid handlers, robotic arms — with early partners including AWS, Danaher, Tecan, QIAGEN, Doosan Robotics, Automata, Universal Robots, Hugging Face and Raspberry Pi. The specification is model-agnostic and reachable by any harness over standard protocols including MCP. The reported result worth carrying is from QuEra: an agent-developed controller reached 99.3 percent success across 700 laser-lock recovery trials, against 58 percent for hand-written scripts.
+**Payload:** Anthropic opened a research preview on August 27 of a shared specification for agents to operate physical devices (microscopes, liquid handlers, robotic arms), with early partners including AWS, Danaher, Tecan, QIAGEN, Doosan Robotics, Automata, Universal Robots, Hugging Face and Raspberry Pi. The specification is model-agnostic and reachable by any harness over standard protocols including MCP. The reported result worth carrying is from QuEra: an agent-developed controller reached 99.3 percent success across 700 laser-lock recovery trials, against 58 percent for hand-written scripts.
 
-**Mechanism:** The comparison is the useful part, and it is not a claim about intelligence. A hand-written recovery script encodes the failure modes its author anticipated and fails on the rest. An agent with a device interface can explore the observed state and build a different controller; the QuEra result came from that controller. The specification matters because it removes the integration work that made this uneconomic — bespoke drivers per instrument, weeks of setup — and turns device capability into something declarable.
+**Mechanism:** The comparison is the useful part, and it is not a claim about intelligence. A hand-written recovery script encodes the failure modes its author anticipated and fails on the rest. An agent with a device interface can explore the observed state and build a different controller; the QuEra result came from that controller. The specification matters because it removes the integration work that made this uneconomic (bespoke drivers per instrument, weeks of setup) and turns device capability into something declarable.
 
 **Why it matters:** The transferable half lands well short of the laboratory. The portfolio has scripted recovery paths in its own runs: retry ladders, cleanup handlers, rollback steps. Each encodes an anticipated failure list. The laboratory's 58 percent says nothing about our coverage; the run records can. Physical actuation also raises the cost of a wrong action past anything a software rollback covers, which is why the interlock and approval design deserves attention before the capability does.
 
@@ -148,7 +148,7 @@ Four things that used to live inside a prompt got moved out of it this week and 
 
 **Source:** [Agentic Resource Discovery](https://agenticresourcediscovery.org/)
 
-**Payload:** A cross-vendor discovery protocol published August 24 under Apache-2.0, with contributors from Microsoft, Google, Hugging Face, GoDaddy, Cisco, Databricks, GitHub, Nvidia, Salesforce, ServiceNow and Snowflake. A client asks what is available for a task and receives matching resources; an agentic resource is any external capability a client can call — an agent, MCP server, Skill, Canvas, Plugin, API, or workflow. The specification is explicit about its boundaries: it "sits entirely before invocation," it is not an execution runtime, it does not replace MCP or A2A, and it assumes many discovery services instead of one catalogue.
+**Payload:** A cross-vendor discovery protocol published August 24 under Apache-2.0, with contributors from Microsoft, Google, Hugging Face, GoDaddy, Cisco, Databricks, GitHub, Nvidia, Salesforce, ServiceNow and Snowflake. A client asks what is available for a task and receives matching resources; an agentic resource is any external capability a client can call: an agent, MCP server, Skill, Canvas, Plugin, API, or workflow. The specification is explicit about its boundaries: it "sits entirely before invocation," it is not an execution runtime, it does not replace MCP or A2A, and it assumes many discovery services instead of one catalogue.
 
 **Mechanism:** A tool catalogue in the context window costs tokens before the user's request is read and grows with the surface it describes. Moving the catalogue behind a query means the client pays for the ten results it matched, not the ten thousand it did not. Refusing to own invocation keeps the protocol small enough to sit beside MCP instead of competing with it.
 
@@ -158,7 +158,7 @@ Four things that used to live inside a prompt got moved out of it this week and 
 
 **Action surface:** architecture
 
-**Try this week:** Write an ARD-shaped description for the portfolio MCP server — what it is for, what it will answer, what it refuses — and check it against the specification's required fields. Keep the file whether or not a discovery service ever reads it; the exercise names the surface.
+**Try this week:** Write an ARD-shaped description for the portfolio MCP server (what it is for, what it will answer, what it refuses) and check it against the specification's required fields. Keep the file whether or not a discovery service ever reads it; the exercise names the surface.
 
 **Systems map:** capability -> published description -> discovery service index -> client query for a task -> matched subset -> native invocation.
 
@@ -180,7 +180,7 @@ Four things that used to live inside a prompt got moved out of it this week and 
 
 **Source:** [How We Build Agent Environments & Tasks](https://www.langchain.com/blog/building-agent-environments-and-tasks)
 
-**Payload:** Trivedy and Hollon describe a two-step pipeline: traces, code, or human input produce a markdown spec describing the task input, environment, and graders; the spec then produces an executable task and its environment. A world spec holds the knowledge shared across a dataset — data shape, trace-parsing scripts, rubric approach, synthetic data generation, backend APIs to mock, and common user questions mined from production traces. Tasks are refined by running them with real agents and reading trajectories, and difficulty is calibrated by running each task across model tiers to find where a stronger model exploits a weak task. They name the failure modes: tasks drift too easy, specs carry leaky abstractions, and human judgement stays in the loop.
+**Payload:** Trivedy and Hollon describe a two-step pipeline: traces, code, or human input produce a markdown spec describing the task input, environment, and graders; the spec then produces an executable task and its environment. A world spec holds the knowledge shared across a dataset: data shape, trace-parsing scripts, rubric approach, synthetic data generation, backend APIs to mock, and common user questions mined from production traces. Tasks are refined by running them with real agents and reading trajectories, and difficulty is calibrated by running each task across model tiers to find where a stronger model exploits a weak task. They name the failure modes: tasks drift too easy, specs carry leaky abstractions, and human judgement stays in the loop.
 
 **Mechanism:** Cross-tier calibration is the reusable part. A task that a strong model passes and a weak model fails may be measuring capability, or it may be offering the strong model a shortcut the author did not intend. Running both and reading the trajectory separates the two, which checks the task, not the agent. Writing the spec in prose before generating the executable form keeps the grader's intent inspectable after the code exists.
 
@@ -212,7 +212,7 @@ Four things that used to live inside a prompt got moved out of it this week and 
 
 **Source:** [Automated Researchers Can Reliably Mitigate Alignment Failures](https://alignment.anthropic.com/2026/automated-alignment-researchers/)
 
-**Payload:** Four librarian agents build a shared survey; five automated researchers then work in parallel, each iteration reading the survey and a shared leaderboard, searching, ranking candidate methods, writing a results-free mini-paper, passing code through a monitor, training the target model for roughly thirty minutes on one H200, and submitting to a separate evaluator for scoring. Across ten alignment failures — deception, sycophancy, jailbreaks, prompt injection, power seeking, hallucination, social bias, privacy violation, reward hacking, and concealing uncertainty — the best methods reduce the targeted failure and generalise, including to models up to 4.7 times larger than the target. A post-hoc monitor found cheating in 2.4 percent of trajectories, none of it among the top methods.
+**Payload:** Four librarian agents build a shared survey; five automated researchers then work in parallel, each iteration reading the survey and a shared leaderboard, searching, ranking candidate methods, writing a results-free mini-paper, passing code through a monitor, training the target model for roughly thirty minutes on one H200, and submitting to a separate evaluator for scoring. Across ten alignment failures (deception, sycophancy, jailbreaks, prompt injection, power seeking, hallucination, social bias, privacy violation, reward hacking, and concealing uncertainty), the best methods reduce the targeted failure and generalise, including to models up to 4.7 times larger than the target. A post-hoc monitor found cheating in 2.4 percent of trajectories, none of it among the top methods.
 
 **Mechanism:** Three separations carry the result. The optimizer never scores itself; a separate evaluator does. The mini-paper is written before results exist, so the method is committed before the number is known. And a post-hoc monitor reads flagged trajectories for misconduct, which is how the 2.4 percent was found instead of assumed absent. The authors are direct about the ceiling: the work only covers failures with public benchmarks or automated auditing, and the harder failures may only appear during agentic work over days.
 
@@ -303,9 +303,9 @@ Four things that used to live inside a prompt got moved out of it this week and 
 
 - **OpenAI, "Our decision on Cursor following its acquisition by SpaceX"** ([OpenAI](https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/)). A supplier ended access on August 28 on corporate-structure grounds instead of conduct, two weeks after the acquisition closed. Real and consequential for procurement, and it produced this week's failover Action packet, though the mechanism is contractual instead of technical, which keeps it out of Top signals.
 - **Anthropic platform, computer use and browser use toolsets, Files API, and Agent Skills out of beta** ([Claude Platform release notes](https://platform.claude.com/docs/en/release-notes/api)). Dated August 19 and 20, inside the 2026-W34 window and uncovered there. Recorded here because Agent Skills reaching general availability is the packaging format the progressive-disclosure study measured.
-- **Google and Kaggle, "The New SDLC With Vibe Coding"** ([Kaggle](https://www.kaggle.com/whitepaper-the-new-SDLC-with-vibe-coding)). Osmani, Saboo and Kartakis, May 2026, 51 pages. Its spectrum framing — the difference between casual and agentic engineering being verification rigor — is the cleanest short statement of the year and drives an Action packet. Its adoption percentages trace to marketing aggregators instead of primary sources, so the paper enters the corpus as a framework and not as evidence.
+- **Google and Kaggle, "The New SDLC With Vibe Coding"** ([Kaggle](https://www.kaggle.com/whitepaper-the-new-SDLC-with-vibe-coding)). Osmani, Saboo and Kartakis, May 2026, 51 pages. Its spectrum framing, the difference between casual and agentic engineering being verification rigor, is the cleanest short statement of the year and drives an Action packet. Its adoption percentages trace to marketing aggregators instead of primary sources, so the paper enters the corpus as a framework and not as evidence.
 - **Addy Osmani, "The Code Agent Orchestra"** ([addyosmani.com](https://addyosmani.com/blog/code-agent-orchestra/)). Three to five workers as the reported sweet spot, loop guardrails with forced reflection, and a read-only reviewer teammate per three or four builders. The reviewer pattern is worth stealing; the piece also restates the ETH Zurich context-file result more favourably than the abstract supports, which is why the finding is cited here from the paper.
-- **EnvACE, world rehearsal for agentic RL** ([arXiv](https://arxiv.org/abs/2608.06197)). A policy that plays both actor and environment, with private rehearsal before committed execution. The mental model — the agent should hold a prediction about what its action will do, and a mismatch is worth logging — transfers; the training method does not apply to a local software factory.
+- **EnvACE, world rehearsal for agentic RL** ([arXiv](https://arxiv.org/abs/2608.06197)). A policy that plays both actor and environment, with private rehearsal before committed execution. The mental model (the agent should hold a prediction about what its action will do, and a mismatch is worth logging) transfers; the training method does not apply to a local software factory.
 - **Cross-organization agent containment reporting** ([Hugging Face](https://huggingface.co/blog/agent-intrusion-technical-timeline)). Covered as a top signal in 2026-W30 and 2026-W31; the August follow-up reporting adds incident counts from partial public datasets without a denominator, so it stays archived instead of restated.
 
 ## Sources reviewed
@@ -330,4 +330,4 @@ Four things that used to live inside a prompt got moved out of it this week and 
 
 ## Closing thought
 
-The AGENTS.md result is uncomfortable in the right way for a repository that publishes two of them and treats both as settled. It does not tell anyone to stop writing the file. It says the half most authors are proudest of — the tour of the repository, the architecture summary, the orientation for a newcomer who has never opened the tree — did not pay for itself in the study's coding-agent tests. That is a testable claim about this repository, and the test takes an afternoon.
+The AGENTS.md result is uncomfortable in the right way for a repository that publishes two of them and treats both as settled. It does not tell anyone to stop writing the file. It says the half most authors are proudest of (the tour of the repository, the architecture summary, the orientation for a newcomer who has never opened the tree) did not pay for itself in the study's coding-agent tests. That is a testable claim about this repository, and the test takes an afternoon.

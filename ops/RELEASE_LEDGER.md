@@ -318,3 +318,77 @@ Each entry has the shape:
   - publication verification — compare every deployed brief body,
     title, publication notes and source link with the tested build,
     plus the archive and all three feeds, after CI and deployment pass
+
+## 2026-10-30 — 49ff23c brief: publish the 2026-W43 and 2026-W44 field briefs
+
+- scope: W43 (October 19–23) with five Top signals and 18 cells; W44 (October 24–30) with six Top
+  signals and 24 cells. Discovery dated digest leads by their own primaries, ran a GitHub release
+  scout and swept 30 and 38 vendor and practitioner surfaces; the full registry was not swept.
+- acceptance: an independent skeptic re-opened 46 primaries and corrected nine claims, including
+  W43's original title figure (already published in an August report); records in
+  `ops/w43/skeptic-review.json` and `ops/w44/skeptic-review.json`.
+- proof:
+  - nineteen repository gates passed locally on the content tree; 362 Python tests passed, 24 skipped
+  - 109 of 109 quoted spans verified verbatim against live sources
+  - `ops/run-records/run-w43-20261030.json` and `run-w44-20261030.json` bind to
+    49ff23c6ba0b1982d3791d3620c5025ee521c3c7
+  - replay records under `ops/replay-records/run-w4{3,4}-20261030/` report equivalent at that HEAD;
+    no live LLM re-execution is claimed
+- publication: pull request for branch CI and owner review; this record does not claim a deployment
+  or email delivery.
+
+## 2026-12-08 — ae9373c publishes the five weekly briefs for W45 through W49
+
+The five issues cover the weeks ending November 6 through December 4. They draw on 35 daily Systems Briefs, four weekly GenAI digests and dated public primary sources. The November 13 digest was unavailable. Each issue records its sources, evidence and the observation that would change each of its three calls.
+
+Fifteen Python publication checks and the lint, typecheck, test and production build tasks passed on the content tree. The matrix validator checked 6,581 cells across 39 files. The five records under `ops/run-records/run-w{45..49}-20261208.json` reference commit `ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3`. Each corresponding artifact replay under `ops/replay-records/` returned equivalent.
+
+## 2026-12-09 — efb2029 brief: publish the 2026-W50 field brief
+
+- scope: W50, December 5 through 9 of the week ending December 11, in the full format: six Top signals, 24
+  cells and all ten sections. December 10 and 11 are not covered.
+- acceptance: an independent skeptic re-opened 30 primaries live, checked 77 claims and corrected 14, none
+  dropped; record in `ops/w50/skeptic-review.json`.
+- proof:
+  - eighteen repository gates passed locally on the content tree, including `cadence_check` and `voice_lint`;
+    the CI test step passed, 340 passed and 36 skipped
+  - 111 of 111 quoted spans verified verbatim against live sources
+  - `ops/run-records/run-w50-20261209.json` binds to efb202977f51e1c34869b7ba7d5655584f9374cc
+  - the replay record under `ops/replay-records/run-w50-20261209/` reports equivalent at that commit; no live
+    LLM re-execution is claimed
+- publication: pull request for branch CI; this record does not claim a deployment or email delivery.
+
+## 2026-12-20 — d809bf4 W51, The single agent got a second draft
+
+- scope: Friday issue for December 12–18. The dated notebook picks up December 10–11
+  and 19–20. The published W50 directory is unchanged.
+- proof:
+  - The Table 2 replay found 4/7 hand-designed teams above the starting agent and
+    0/7 above the tuned agent. All 16 source rows are in the CSV, including one missing score.
+  - The generated pages resolve 26 evidence notes for W51 and 24 for W50.
+  - All 18 gates passed. Disclosure validation used a fresh export of the entire index
+    so ignored research downloads were outside the publication tree.
+  - The Python CI selection reported 347 passed and 38 skipped. The workspace lint,
+    typecheck, tests and production build passed.
+  - `ops/run-records/run-w51-20261220.json` binds to d809bf4490f8c3dd1cbc4efce0fffc8f2d0d86da.
+    The local replay under `ops/replay-records/run-w51-20261220/` found equivalent artifacts.
+    It compares the recorded files without rerunning a model.
+
+## 2026-12-25 — beeb590 brief: publish the 2026-W52 field brief
+
+- scope: W52, December 19 through 25, in the full format: six Top signals, 24 cells and all ten sections.
+  Items the W51 notebook recorded for December 19 and 20 are not repeated as new.
+- acceptance: a second reader checked about 250 claims against the fetched primaries and flagged 22; each
+  was corrected before publication; record in `ops/w52/skeptic-review.json`.
+- proof:
+  - eighteen repository gates passed locally, including `cadence_check` and `voice_lint`. Disclosure
+    validation used a fresh export of the tracked and new files, so ignored research downloads were outside
+    the tree.
+  - the CI test selection passed, 354 passed and 40 skipped; workspace lint, typecheck, tests and the
+    production build passed
+  - 110 of 110 quoted spans verified verbatim against live sources
+  - the locally built page shows all ten sections and resolves the 24 evidence notes in six groups
+  - `ops/run-records/run-w52-20261225.json` binds to beeb5906be9d1f99047636088b434f89932b7e49
+  - the replay record under `ops/replay-records/run-w52-20261225/` reports equivalent at that commit; it
+    compares the recorded files without rerunning a model
+- publication: pull request for branch CI; this record does not claim a deployment or email delivery.

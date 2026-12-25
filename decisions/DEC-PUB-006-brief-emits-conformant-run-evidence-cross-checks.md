@@ -152,7 +152,7 @@ ledger is the verifiable source of the gate rollup.
 ## alternatives
 
 - Validate only against the per-record schemas. Rejected because the
-  schemas enforce shape but not bridge — a Run could claim hashes the
+  schemas enforce shape but not bridge, a Run could claim hashes the
   ledger does not corroborate and both records would still pass.
 - Push cross-check enforcement down to trace-to-eval-harness. Rejected
   because every emitter in the portfolio would then re-implement the

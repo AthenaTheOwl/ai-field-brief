@@ -1,0 +1,198 @@
+iso_week: 2026-W52
+through_date: '2026-12-25'
+generated_at: '2026-12-25T18:00:00Z'
+generated_by: claude-agent (Claude Fable 5.2 via Claude Code)
+title: Of 861 planted attacks, 2% reached a reviewer and none was flagged.
+volume: 35
+profile_id: personal
+registry_version: 14
+matrix_run_id: MTRX-W52-planted-attacks
+sweep:
+  attempted: 181
+  succeeded: 178
+  failed: 3
+  skipped: 0
+source_mix:
+  primary_pages_cited: 10
+  framework_releases_cited: 8
+  pull_requests_cited: 4
+  framework_release_indexes: 32
+  registry_feed_surfaces: 38
+  failed_feed_surfaces: 0
+  internal_digest_inputs: 14
+top_signal_count: 6
+action_packet_count: 6
+scout_count: 3
+cell_count: 24
+summary: METR injected attack trajectories 861 times into Anthropic's production monitoring; 2% were surfaced to human reviewers
+  and none was flagged. Five more picks measure a control at the point where it acts, each with a test to run.
+notes:
+- 'Coverage: Saturday December 19 through Friday December 25, written December 25. The W51 notebook already recorded December
+  19 and 20; its items are not repeated as new.'
+- Every lead was dated from its own page (arXiv submission line, page datePublished or article:published_time, byline, URL
+  date path, GitHub published_at). Digest dates were never used.
+- 'Digest leads by their own dates: 110 total; 34 in window, 66 out of window (36 earlier in December, 12 in November, 18
+  between February and October), 10 undated. Of the 10, three failed to fetch (HTTP 403 twice, HTTP 404 once) and seven pages
+  carried no readable date.'
+- The GitHub API listed 120 releases published inside the window across 20 of 32 framework repositories. Release dates are
+  GitHub published_at.
+- All 38 registry feed and index surfaces returned; 12 produced 56 in-window leads.
+- arXiv listed 1,796 papers in window; 577 matched agent and evaluation keywords, 130 titles were screened, seven abstracts
+  were read and one paper (2612.39844) was read at length in its HTML text.
+- 'Sweep counts: attempted 181 = 110 digest leads + 32 release indexes + 38 feed surfaces + 1 arXiv listing; failed 3 = the
+  three lead fetch failures. Thirty-seven page fetches and 41 release-body fetches are counted inside those surfaces, not
+  added.'
+- Fourteen private daily digests (December 19 through 25) supplied discovery leads only. Their text, document ids and links
+  are not reproduced or cited; every claim cites a public primary.
+- 'Six Top signals on six action surfaces: eval, tool-policy, observability, security, config, cost. Primary dates: METR December
+  22; OpenAI incident report first posted December 20 and updated December 23, full account December 23; OpenAI safety case
+  update December 22; arXiv 2612.39844 v1 December 23; Claude Code 2.1.354 December 21 19:35 UTC; OpenAI release-note entry
+  December 23; Codex 0.180.0 December 23 01:47 UTC; Anthropic research post December 21.'
+- 'Out-of-window facts appear only as the content of in-window publications: METR''s injections ran November 10 to 19, OpenAI''s
+  pause tally covers September through November, Anthropic''s measures run January to October, and Codex pull request 68884
+  merged December 17 and shipped in the December 23 release.'
+- 'Six source-item groups each received four lenses (source_gist, mechanism_extraction, risk_and_caveats, adoption_action):
+  24 cells. All 110 quote-typed spans matched verbatim against live sources (GitHub release and pull request bodies through
+  the API, other pages as tag-stripped HTML).'
+- All cells received a same-author faithfulness reread, and a second reader then checked about 250 claims in the brief and
+  cells against the fetched primaries. It flagged 22; 21 were corrected as flagged, and for one the suggested fix misread
+  the source, so the line was rewritten from the source instead (ops/w52/skeptic-review.json). Eight cells were patched (see
+  matrix/faithfulness.yaml).
+- Four figures carried by digest leads were not found in their primaries and are not used.
+- 'Earlier issues were checked for overlap by URL and arXiv id: no pick appears before. Two W50 Watchlist items and its cryptography
+  item are carried forward with their status.'
+- Action scores use config/scoring_model.yaml and the personal profile; scores live on matrix/action-candidates.yaml. No proposed
+  test was executed.
+sources_reviewed:
+- label: METR, Independent Assessment of Anthropic's Agent Control and Monitoring Systems
+  url: https://metr.org/blog/2026-12-22-anthropic-control-assessment/
+  published_at: '2026-12-22'
+  disposition: top_signal
+- label: OpenAI incident report on EIM-1
+  url: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/
+  published_at: '2026-12-20'
+  disposition: top_signal
+- label: OpenAI, A Sonnet for Another Machine
+  url: https://openai.com/index/surprising-agent-behavior-in-eim1/
+  published_at: '2026-12-23'
+  disposition: top_signal
+- label: OpenAI, An update on OpenAI's approach to safety cases
+  url: https://openai.com/index/openai-safety-cases-update/
+  published_at: '2026-12-22'
+  disposition: top_signal
+- label: DiffScope (arXiv 2612.39844)
+  url: https://arxiv.org/abs/2612.39844
+  published_at: '2026-12-23'
+  disposition: top_signal
+- label: Claude Code 2.1.354
+  url: https://github.com/anthropics/claude-code/releases/tag/v2.1.354
+  published_at: '2026-12-21'
+  disposition: top_signal
+- label: OpenAI Model Release Notes, entry of December 23
+  url: https://help.openai.com/en/articles/9624314-model-release-notes
+  published_at: '2026-12-23'
+  disposition: top_signal
+- label: Codex rust-v0.180.0
+  url: https://github.com/openai/codex/releases/tag/rust-v0.180.0
+  published_at: '2026-12-23'
+  disposition: top_signal
+- label: Codex pull request 68884
+  url: https://github.com/openai/codex/pull/68884
+  published_at: '2026-12-17'
+  disposition: top_signal
+- label: Anthropic, How AI is changing AI research
+  url: https://www.anthropic.com/research/ai-changing-ai-research
+  published_at: '2026-12-21'
+  disposition: top_signal
+- label: Pydantic AI v2.83.0
+  url: https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0
+  published_at: '2026-12-19'
+  disposition: scout
+- label: Pydantic AI v2.84.0
+  url: https://github.com/pydantic/pydantic-ai/releases/tag/v2.84.0
+  published_at: '2026-12-22'
+  disposition: scout
+- label: deepagents-code 0.2.29
+  url: https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.29
+  published_at: '2026-12-22'
+  disposition: scout
+- label: deepagents 0.7.56
+  url: https://github.com/langchain-ai/deepagents/releases/tag/deepagents%3D%3D0.7.56
+  published_at: '2026-12-23'
+  disposition: scout
+- label: OpenAI Agents SDK v0.30.0
+  url: https://github.com/openai/openai-agents-python/releases/tag/v0.30.0
+  published_at: '2026-12-24'
+  disposition: scout
+- label: LiteLLM v1.115.0
+  url: https://github.com/BerriAI/litellm/releases/tag/v1.115.0
+  published_at: '2026-12-22'
+  disposition: scout
+- label: Google DeepMind, Bringing real-time security oversight to AI agents
+  url: https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+  published_at: '2026-12-21'
+  disposition: scout_radar
+- label: Who Is Watching Now, LLM or Human? (arXiv 2612.36092)
+  url: https://arxiv.org/abs/2612.36092
+  published_at: '2026-12-22'
+  disposition: scout_radar
+- label: Audit Starvation (arXiv 2612.41276)
+  url: https://arxiv.org/abs/2612.41276
+  published_at: '2026-12-24'
+  disposition: scout_radar
+- label: Meta Engineering, Accelerating Meta's Migration to Post-Quantum Cryptography
+  url: https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/
+  published_at: '2026-12-21'
+  disposition: watchlist
+- label: METR, alignment assessment of Anthropic
+  url: https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/
+  published_at: '2026-12-22'
+  disposition: archive
+- label: Anthropic, Claude Opus 5.6 and Sonnet 5.6
+  url: https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6
+  published_at: '2026-12-21'
+  disposition: archive
+- label: Anthropic, Piloting a speed limit
+  url: https://www.anthropic.com/news/piloting-a-speed-limit
+  published_at: '2026-12-21'
+  disposition: archive
+- label: Trust, but Verify (arXiv 2612.34106)
+  url: https://arxiv.org/abs/2612.34106
+  published_at: '2026-12-21'
+  disposition: archive
+- label: Who Guards the Gatekeepers? (arXiv 2612.34508)
+  url: https://arxiv.org/abs/2612.34508
+  published_at: '2026-12-21'
+  disposition: archive
+- label: Monitoring Reward Hacking (arXiv 2612.35224)
+  url: https://arxiv.org/abs/2612.35224
+  published_at: '2026-12-21'
+  disposition: archive
+- label: Memory Is Not Permission (arXiv 2612.40629)
+  url: https://arxiv.org/abs/2612.40629
+  published_at: '2026-12-24'
+  disposition: archive
+- label: MCP Python SDK v2.4.1
+  url: https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1
+  published_at: '2026-12-21'
+  disposition: archive
+- label: OpenAI Agents SDK v0.29.0
+  url: https://github.com/openai/openai-agents-python/releases/tag/v0.29.0
+  published_at: '2026-12-21'
+  disposition: archive
+- label: Tesseract, coding agents report
+  url: https://tesseract.dev/reports/coding-agents/
+  published_at: '2026-12-24'
+  disposition: archive
+failures:
+- 'Lead fetch failures: fourweekmba.com HTTP 403; moneywise.com HTTP 403; levronlabs.substack.com HTTP 404. None carries a
+  claim in this issue.'
+- Seven digest leads had no readable date on their pages; none is dated or cited from those pages.
+- 'Not read: Google DeepMind''s technical paper behind its December 21 post, OpenAI''s redacted safety case PDF, the assessment
+  Meta attributes to CIRG, and most of METR''s alignment assessment. No claim in this issue rests on them.'
+next_run:
+- Read METR's alignment assessment of Anthropic in full.
+- Look for a rerun of METR's injection test after Anthropic's mitigations.
+- Check OpenAI's incident report for a change to how monitors treat safeguard changes a user requests.
+- Look for a dated end to Claude Code auto mode's built-in safety check, and for a Codex note naming newly eligible sessions.
+- Find the assessment Meta attributes to CIRG and read it at its source.

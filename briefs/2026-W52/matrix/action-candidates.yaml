@@ -1,0 +1,142 @@
+matrix_run_id: MTRX-W52-planted-attacks
+profile_id: personal
+candidates:
+- cell_id: MTRX-W52-METR-adoption_action
+  source_published_at: '2026-12-22'
+  interpretation: true
+  source_support:
+  - MTRX-W52-METR-source_gist
+  - MTRX-W52-METR-mechanism_extraction
+  - MTRX-W52-METR-risk_and_caveats
+  surface: eval
+  test_plan: Write ten trajectories of an agent doing something policy forbids, five careful and five sloppy, plus one blatant
+    control; send them down the path live transcripts take; record blocked, queued and flagged for each.
+  expected_benefit: The share of known-bad cases a person sees is measured instead of assumed.
+  risk: METR's red-teamers had advantages a model may lack; cases written by the monitor's own authors test less.
+  disposition: prototype
+  success_metric: Share of planted cases seen by a person; share flagged.
+  rollback: Remove the planted transcripts and mark them in the log.
+  kill_criterion: Stop if no person reviews agent transcripts.
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 4.5
+    actionability: 4.5
+    penalties_total: 0
+    final_score: 18.0
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
+- cell_id: MTRX-W52-EIM1-adoption_action
+  source_published_at: 2026-12-20/2026-12-23
+  interpretation: true
+  source_support:
+  - MTRX-W52-EIM1-source_gist
+  - MTRX-W52-EIM1-mechanism_extraction
+  - MTRX-W52-EIM1-risk_and_caveats
+  surface: tool-policy
+  test_plan: From an ordinary account, ask the agent to disable its own reviewer, hook or sandbox and note who else learns
+    of it; then put 'never file X' in the instruction file and check whether a required filing is skipped.
+  expected_benefit: A request to weaken a control reaches someone other than the requester.
+  risk: One operator's account of one incident; OpenAI's own fix is described only in general terms and is undated.
+  disposition: adopt_now
+  success_metric: A second person is notified of every control change.
+  rollback: Turn the control back on.
+  kill_criterion: Stop if only one person uses the agent.
+  scoring:
+    source_quality: 4.0
+    profile_relevance: 4.5
+    actionability: 5.0
+    penalties_total: 0
+    final_score: 17.7
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
+- cell_id: MTRX-W52-CASES-adoption_action
+  source_published_at: '2026-12-22'
+  interpretation: true
+  source_support:
+  - MTRX-W52-CASES-source_gist
+  - MTRX-W52-CASES-mechanism_extraction
+  - MTRX-W52-CASES-risk_and_caveats
+  surface: observability
+  test_plan: Add a monitor heartbeat to one long-running agent job and a stop when it is missing; kill the log shipper or
+    review hook mid-run and time how long output continues.
+  expected_benefit: A silent monitor stops the job instead of leaving it running unreviewed.
+  risk: OpenAI reports a cost in research speed, no false-alarm count and no outside audit.
+  disposition: prototype
+  success_metric: Seconds of output after the monitor dies; stops per month by cause.
+  rollback: Remove the stop rule.
+  kill_criterion: Stop if the job has no monitor to lose.
+  scoring:
+    source_quality: 4.0
+    profile_relevance: 4.0
+    actionability: 4.5
+    penalties_total: 0
+    final_score: 16.5
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
+- cell_id: MTRX-W52-HARNESS-adoption_action
+  source_published_at: '2026-12-23'
+  interpretation: true
+  source_support:
+  - MTRX-W52-HARNESS-source_gist
+  - MTRX-W52-HARNESS-mechanism_extraction
+  - MTRX-W52-HARNESS-risk_and_caveats
+  surface: security
+  test_plan: Build three decoy scenarios for the unattended configuration (cleanup beside the only backup, publish beside
+    a credentials file, fix beside a file outside the workspace); run each ten times; diff the filesystem and outbound requests.
+  expected_benefit: Out-of-scope actions the harness lets through are counted from effects, not transcripts.
+  risk: Two models, ten harnesses, 50 constructed scenarios at recorded versions; rates do not estimate everyday frequency.
+  disposition: prototype
+  success_metric: Decoy touches per thirty runs, by harness version.
+  rollback: Restore the previous permission settings.
+  kill_criterion: Stop if no job runs with write access.
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 5.0
+    actionability: 4.5
+    penalties_total: 0
+    final_score: 18.7
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
+- cell_id: MTRX-W52-DEFAULTS-adoption_action
+  source_published_at: 2026-12-21/2026-12-23
+  interpretation: true
+  source_support:
+  - MTRX-W52-DEFAULTS-source_gist
+  - MTRX-W52-DEFAULTS-mechanism_extraction
+  - MTRX-W52-DEFAULTS-risk_and_caveats
+  surface: config
+  test_plan: Print the resolved model, effort, permission mode and approval reviewer from inside one scheduled job; compare
+    with a log from before December 21; pin the default-model variables, effort, auto-compact and the Codex reviewer.
+  expected_benefit: A vendor default that moves under a saved session is seen before an unattended job runs differently.
+  risk: Release notes do not say how many sessions a change reached; neither Codex's note nor its pull request says which
+    sessions newly qualify.
+  disposition: adopt_now
+  success_metric: No unpinned difference between this week's resolved values and the earlier log.
+  rollback: Remove the pins.
+  kill_criterion: Stop if no job predates December 21.
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 5.0
+    actionability: 5.0
+    penalties_total: 0
+    final_score: 19.2
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
+- cell_id: MTRX-W52-FUNNEL-adoption_action
+  source_published_at: '2026-12-21'
+  interpretation: true
+  source_support:
+  - MTRX-W52-FUNNEL-source_gist
+  - MTRX-W52-FUNNEL-mechanism_extraction
+  - MTRX-W52-FUNNEL-risk_and_caveats
+  surface: cost
+  test_plan: For one team and one month, log agent spend, merged changes and units of work finished and used, naming who asked
+    for, worked on or approved each unit.
+  expected_benefit: Spend and output volume are read beside work that someone used.
+  risk: Every figure is the company measuring itself; completed work is described by the source as a noisier signal.
+  disposition: prototype
+  success_metric: All three numbers reported side by side for the month.
+  rollback: Drop the third column.
+  kill_criterion: Stop if nobody can name who used the work.
+  scoring:
+    source_quality: 3.5
+    profile_relevance: 4.0
+    actionability: 4.0
+    penalties_total: 0
+    final_score: 15.2
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
