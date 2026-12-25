@@ -1,0 +1,111 @@
+n	digest_date	date	window	how	status	title	url
+1	2026-12-19	2026-12-18	out	datePublished	ok	Expanding our safeguards on AI research \ Anthropic	https://www.anthropic.com/news/expanding-safeguards-ai-research
+2	2026-12-19	2026-12-18	out	first long-form date in text	ok	Staying in the loop: Measuring human oversight of agent-mediated AI research | OpenAI	https://openai.com/index/human-oversight-of-ai-research/
+3	2026-12-19	2026-10-20	out	arxiv v1	ok	Looks Fine to Me: Understanding Oversight in Agentic Interactions	https://arxiv.org/abs/2610.27801
+4	2026-12-19	2026-12-18	out	datePublished	ok	Friday, December 18, 2026 - by Frank Cappelleri	https://closinglook.substack.com/p/friday-december-18-2026
+5	2026-12-19	2026-12-18	out	first long-form date in text	ok	From better models to faster inference with Etched | OpenAI	https://openai.com/index/faster-inference-with-etched/
+6	2026-12-19	2026-12-16	out	arxiv v1	ok	Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation	https://arxiv.org/html/2612.27331
+7	2026-12-19	2026-12-04	out	arxiv v1	ok	Delay-aware data center investments under flexible interconnections	https://arxiv.org/html/2612.07601
+8	2026-12-19	2026-11-14	out	arxiv v1	ok	Job-Level Workload Allocation for Data Centers Under Flexible Interconnections	https://arxiv.org/html/2611.19073v1
+9	2026-12-19	2026-12-01	out	arxiv v1	ok	Freehand: The Bitter Lesson Comes to Agent Harnesses	https://arxiv.org/abs/2612.02442
+10	2026-12-19	2026-11-17	out	github repo created_at	ok	The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hol	https://github.com/microsoft/FreeHand
+11	2026-12-19	2026-12-01	out	arxiv v1	ok	Software Engineering After Human Comprehension? Review the Checks Instead of Code	https://arxiv.org/abs/2612.01434
+12	2026-12-20	2026-12-19	in	datePublished	ok	Cut AI coding agent token costs with code graphs on Spanner | Google Cloud Blog	https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner
+13	2026-12-20	2026-11-03	out	arxiv v1	ok	Verified but Vacuous: Three Failure Surfaces of LLM-Driven Verified Code Generation	https://arxiv.org/html/2611.05590
+14	2026-12-20	2026-12-16	out	arxiv v1	ok	Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail E	https://arxiv.org/abs/2612.26529
+15	2026-12-20	2026-12-18	out	datePublished	ok	Micron Locks In 80% of FY27 Shipments, Stock Still Drops 5.3% | 456X Evening Narrative Bri	https://456xresearch.substack.com/p/micron-locks-in-80-of-fy27-shipments
+16	2026-12-20	2026-12-19	in	datePublished	ok	Micron and the memory chip boom | The Spread Weekend Deep Dive	https://thatfinancebro.substack.com/p/weekend-deep-dive-micron-and-the
+17	2026-12-20	2026-12-10	out	arxiv v1	ok	PhAIL: Real-Robot Policy Benchmarking from First Principles	https://arxiv.org/html/2612.16633
+18	2026-12-20		undated	no date found	ok	Introducing Claude Conjectures \ Anthropic	https://www.anthropic.com/conjectures
+19	2026-12-20	2026-12-04	out	arxiv v1	ok	A US-China Net Assessment in AI Compute	https://arxiv.org/pdf/2612.07852
+20	2026-12-20	2026-12-02	out	first long-form date in text	ok	google-research/cogentic_research_papers at master · google-research/google-research · Git	https://github.com/google-research/google-research/tree/master/cogentic_research_papers
+21	2026-12-21	2026-12-17	out	github repo created_at	ok		https://github.com/anthropics/rattle
+22	2026-12-21		undated	no date found	ok	Commits · anthropics/rattle · GitHub	https://github.com/anthropics/rattle/commits
+23	2026-12-21	2026-12-16	out	datePublished	ok	Making Agentic Artifact Distribution More Secure with Verifiable, OCI-Packaged Skills | NV	https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/
+24	2026-12-21	2026-12-18	out	first long-form date in text	ok	Bills This Week - Home	https://docs.house.gov/floor/Default.aspx?date=2026-12-21
+25	2026-12-21	2026-12-18	out	arxiv v1	ok	AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators	https://arxiv.org/abs/2612.29913
+26	2026-12-21	2026-12-20	in	datePublished	ok	Nvidia joins the backlash over Anthropic’s research block, and Musk agrees	https://thenextweb.com/news/nvidia-anthropic-research-block-musk-no-claude-licence
+27	2026-12-21	2026-12-21	in	datePublished	ok	Nvidia Stock $141: Senate Passes Chip Bills, House Next	https://financefeeds.com/nvidia-nvda-stock-141-monday-senate-passes-chip-export-bills-house-vote-next-bull-150-bear-123/
+28	2026-12-21	2026-12-19	in	datePublished	ok	Weekly Market Wrap-Up and Look Ahead - by Open Outcry Trade	https://openoutcrytrade.substack.com/p/weekly-market-wrap-up-and-look-ahead-034
+29	2026-12-21	2026-12-19	in	github repo created_at	ok	MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthro	https://github.com/the-shop/mitnc
+30	2026-12-21		undated	no date found	ok		https://docs.house.gov/billsthisweek/20261221/20261221.xml
+31	2026-12-21	2026-12-20	in	datePublished	ok	What's in the Senate's chip export bill, S. 6088	https://aistockwire.com/blog/senate-chip-export-bill-s-6088-nvidia-nvda-china-licenses-december-2026
+32	2026-12-21	2026-09-07	out	arxiv v1	ok	Near-Term Verification Methods for AI Chip Exports	https://arxiv.org/pdf/2609.07637
+33	2026-12-21	2026-12-11	out	arxiv v1	ok	QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generatio	https://arxiv.org/abs/2612.18369
+34	2026-12-22		undated	no date found	ok	Introducing GPT-6.1 Sol | OpenAI	https://openai.com/index/introducing-gpt-6-1-sol/
+35	2026-12-22	2026-12-21	in	article:published_time	ok	Announcing the developer preview of the AWS SDK for PHP v4 | AWS Developer Tools Blog	https://aws.amazon.com/blogs/developer/announcing-the-developer-preview-of-the-aws-sdk-for-php-v4/
+36	2026-12-22		undated	no date found	ok	What is the AWS SDK for PHP Version 4? - AWS SDK for PHP V4	https://docs.aws.amazon.com/sdk-for-php/v4/developer-guide/welcome.html
+37	2026-12-22	2026-12-21	in	first long-form date in text	ok	The next generation of game development | OpenAI	https://openai.com/index/next-generation-game-development/
+38	2026-12-22	2026-12-25	in	first long-form date in text	ok	Newsroom \ Anthropic	https://www.anthropic.com/news
+39	2026-12-22	2026-12-21	in	datePublished	ok	House passes AI export control bills amid Nvidia scandal fallout	https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html
+40	2026-12-22	2026-12-10	out	datePublished	ok	Nvidia (NVDA) CEO Huang says his team's processes for obtaining and maintaining security c	https://www.newsquawk.com/headlines/nvidia-nvda-ceo-huang-says-his-teams-processes-for-obtaining-and-maintaining-security-clearances-need-to-be-strengthened-complex-supply-chain-explains-how-chip-diversion-happens-but-does-not-excuse-it-according-to-reports-citing-his-remarks
+41	2026-12-22	2026-08-26	out	first long-form date in text	ok	The Hugging Face incident and the road ahead | OpenAI	https://openai.com/index/hugging-face-incident-and-the-road-ahead/
+42	2026-12-22	2026-08-26	out	arxiv v1	ok	Delegated Misalignment: How Multi-Agent Structures Amplify LLM Safety Risks	https://arxiv.org/abs/2609.27900
+43	2026-12-22	2026-11-13	out	arxiv v1	ok	Aligning AI Teams	https://arxiv.org/pdf/2611.17820
+44	2026-12-22	2026-12-16	out	arxiv v1	ok	Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation	https://arxiv.org/abs/2612.27331
+45	2026-12-22	2026-12-22	in	datePublished	ok	Nvidia Stock (NVDA) Rises 0.2% for 4th Straight Session (Dec 21) | Gotrade	https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-22-2026/
+46	2026-12-22		undated		fail: HTTP Error 403: Forbidden		https://fourweekmba.com/ai-nvidia-stock-nvda-falls-premarket-december-22/
+47	2026-12-22	2026-12-22	in	datePublished	ok	Nvidia Stock Just Had Its Second-Best Day of 2026. Is the Worst Over? | The Motley Fool	https://www.fool.com/investing/2026/12/22/nvidia-stock-just-had-its-second-best-day-of-2026-is-the-worst-over/
+48	2026-12-22	2026-12-17	out	datePublished	ok	Lutnick Says Jensen Huang Should Be Investigated as Senate Hearing Erupts Over Nvidia Chip	https://www.roic.ai/news/lutnick-says-jensen-huang-should-be-investigated-as-senate-hearing-erupts-over-nvidia-chip-exports-12-17-2026
+49	2026-12-22		undated		fail: HTTP Error 404: Not Found		https://levronlabs.substack.com/p/googles-new-ai-agent-can-call-your-business
+50	2026-12-22	2026-12-21	in	datePublished	ok	AI Brief - December 21, 2026 - Sam on AI	https://samonai.substack.com/p/ai-brief-december-21-2026
+51	2026-12-22	2026-12-01	out	datePublished	ok	SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits rem	https://thenewstack.io/spacex-cursor-grok-build/
+52	2026-12-22	2026-12-02	out	datePublished	ok	AI Agents News | December, 2026 (STARTUP EDITION)	https://blog.mean.ceo/ai-agents-news-december-2026/
+53	2026-12-22	2026-12-01	out	datePublished	ok	Cursor Is Now Grok Build: What Changes by December 7 | LDS	https://letsdatascience.com/blog/cursor-is-now-grok-build-openai-models-on-a-countdown
+54	2026-12-22	2026-12-21	in	datePublished	ok	PharmaShots Weekly | Dec 21, 2026 Edition - PharmaShots	https://pharmashots.substack.com/p/pharmashots-weekly-dec-21-2026-edition
+55	2026-12-22	2026-12-21	in	article:published_time	ok	House unanimously passes microchip export overhaul amid Nvidia scandal | Courthouse News S	https://www.courthousenews.com/house-unanimously-passes-microchip-export-overhaul-amid-nvidia-scandal
+56	2026-12-22	2026-12-21	in	datePublished	ok	House passes AI chip export restrictions, sending bill to Trump’s desk	https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847
+57	2026-12-22	2026-11-17	out	datePublished	ok	As the Nvidia scandal threatens to reignite trade tensions at Trump-Xi talks, Beijing stil	https://www.atlanticcouncil.org/blogs/econographics/as-the-nvidia-scandal-threatens-to-reignite-trade-tensions-at-trump-xi-talks-beijing-still-holds-the-rare-earths/
+58	2026-12-22	2026-12-18	out	datePublished	ok	Lutnick Defends Jensen Huang in Fiery Senate Hearing, Says Nvidia CEO Should Not Be Indict	https://www.ibtimes.com.au/lutnick-defends-nvidia-ceo-senate-hearing-1880902
+59	2026-12-22	2026-12-16	out	datePublished	ok	Daily Column · Dec 16, 2026 — Detectable Is Not the Same as Good · Issue #17 · jjoljjol/my	https://github.com/jjoljjol/my-homepage/issues/17
+60	2026-12-22	2026-12-06	out	arxiv v1	ok	ResearchWorld: Evaluating and Improving AI Research Agents	https://arxiv.org/abs/2612.09905
+61	2026-12-22	2026-11-09	out	arxiv v1	ok	Explaining and interrupting collective misalignment in language model systems	https://arxiv.org/abs/2611.11724
+62	2026-12-22	2026-12-19	in	first long-form date in text	ok	math/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-Dece	https://github.com/openai/math/blob/main/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/README.md
+63	2026-12-22	2026-12-15	out	datePublished	ok	Anthropic Economic Index report: Undercurrents \ Anthropic	https://anthropic.com/research/economic-index-december-2026-report
+64	2026-12-22	2026-12-01	out	datePublished	ok	TIMELINE: How Howard Lutnick's Commerce Department Mishandled the Nvidia Chip-Smuggling Sc	https://www.citizen.org/article/timeline-nvidia-lutnick-chip-smuggling-scandal/
+65	2026-12-22	2026-06-04	out	article:published_time	ok	When AI builds itself \ Anthropic	https://www.anthropic.com/institute/recursive-self-improvement
+66	2026-12-23	2026-12-21	in	datePublished	ok	How AI is changing AI research \ Anthropic	https://www.anthropic.com/research/ai-changing-ai-research
+67	2026-12-23	2026-12-21	in	datePublished	ok	Real-time security oversight for autonomous AI agents — Google DeepMind	https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/
+68	2026-12-23	2026-11-06	out	datePublished	ok	Agent Distraction - Google Developers Blog	https://developers.googleblog.com/agent-distraction/
+69	2026-12-23	2026-09-17	out	article:published_time	ok	Measurements for understanding the pace of AI development inside frontier labs \ Anthropic	https://www.anthropic.com/institute/measuring-pace-of-ai-development
+70	2026-12-23	2026-03-06	out	arxiv v1	ok	LLM2SMT: Building an SMT Solver with Zero Human-Written Code	https://arxiv.org/abs/2603.06931
+71	2026-12-23	2026-09-15	out	arxiv v1	ok	Vibe-Coded and Tuned: A State-of-the-Art SMT Solver for QF-LRA	https://arxiv.org/pdf/2609.16706
+72	2026-12-23	2026-04-24	out	arxiv v1	ok	How Do AI Agents Spend Your Money? Analyzing and Predicting Token Consumption in Agentic C	https://arxiv.org/pdf/2604.22750v2
+73	2026-12-23	2026-12-22	in	datePublished	ok	Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restri	https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/
+74	2026-12-23	2026-11-25	out	datePublished	ok	S&P may cut Nvidia's AA credit rating over board oversight after Huang's return	https://stockanalysis.com/news/nvidia-sp-rating-creditwatch-negative/
+75	2026-12-23	2026-10-23	out	datePublished	ok	Reflection Releases Beam, an Open Weight Model From an Independent U.S.-Based Lab	https://deeplearning.ai/the-batch/nvidia-courts-a-new-partner
+76	2026-12-23	2026-11-24	out	first long-form date in text	ok	GPT-6 models demonstrate intrinsic protein-design capabilities | OpenAI	https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/
+77	2026-12-23	2026-02-19	out	github repo created_at	ok	smt solver written by LLMs	https://github.com/MikolasJanota/llm2smt
+78	2026-12-23	2026-11-16	out	arxiv v1	ok	Agent-Guided Configuration Tuning for SMT Solvers	https://arxiv.org/pdf/2611.20484
+79	2026-12-23	2026-10-11	out	arxiv v1	ok	Sequent-Prover: Training Agents for Formal, Checkable SMT-based Reasoning	https://arxiv.org/pdf/2610.15258
+80	2026-12-23		undated	no date found	ok	NVIDIA Corporation - Stock Quote & Chart	https://investor.nvidia.com/stock-info/stock-quote-and-chart/default.aspx
+81	2026-12-24	2026-12-23	in	first long-form date in text	ok	Model Release Notes | OpenAI Help Center	https://help.openai.com/en/articles/9624314-model-release-notes
+82	2026-12-24	2026-12-21	in	datePublished	ok	How AI is changing AI research \ Anthropic	https://anthropic.com/research/ai-changing-ai-research
+83	2026-12-24	2026-12-23	in	datePublished	ok	Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order | T	https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-nvidia-rises-on-reports-of-usd250-billion-spacex-chip-order/
+84	2026-12-24	2026-12-22	in	datePublished	ok	AI Daily Digest December 23, 2026: DeepMind guards agents in real time, OpenAI publishes a	https://dev.to/hiroki-ii-ai/ai-daily-digest-december-23-2026-deepmind-guards-agents-in-real-time-openai-publishes-a-safety-2ini
+85	2026-12-24	2026-12-02	out	arxiv v1	ok	Evidence and Trends in AI Monitorability	https://arxiv.org/pdf/2612.03862v1
+86	2026-12-24	2026-12-20	in	datePublished	ok	Senate approves AI chip export control bills amid Nvidia scandal	https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html
+87	2026-12-24	2026-08-05	out	datePublished	ok	SpaceX’s ambitious compute goals could require over two million Nvidia Rubin GPUs	https://the-decoder.com/spacexs-ambitious-compute-goals-could-require-over-two-million-nvidia-rubin-gpus/
+88	2026-12-24		undated		fail: HTTP Error 403: Forbidden		https://moneywise.com/investing/stocks/spacex-nvidia-orbital-data-center-vera-rubin-chips
+89	2026-12-24	2026-12-22	in	datePublished	ok	Lessons from the front lines: Defending against AI-powered cyber attacks | Cloudflare Blog	https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/
+90	2026-12-24	2026-12-02	out	datePublished	ok	Global TV, Film & Media Industry News Roundup, Wednesday 2 December 2026	https://furtherandbetter.substack.com/p/global-tv-film-and-media-industry-c7a
+91	2026-12-24	2026-12-22	in	datePublished	ok	Trump noncommittal on AI chip export bill	https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html
+92	2026-12-24	2026-09-25	out	arxiv v1	ok	Multi-agent Scaling Across Disjunctive and Compensatory Tasks	https://arxiv.org/abs/2609.31563
+93	2026-12-24	2026-11-06	out	arxiv v1	ok	Test-Time Compute Scales Better with Parallel Agent Teams	https://arxiv.org/abs/2611.09798
+94	2026-12-24	2026-12-16	out	arxiv v1	ok	Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Depl	https://arxiv.org/abs/2612.26858v1
+95	2026-12-24	2026-12-11	out	arxiv v1	ok	Containing Rogue AI Swarms with Defender Agents	https://arxiv.org/abs/2612.18956
+96	2026-12-24	2026-12-21	in	arxiv v1	ok	Trust, but Verify: Exact Safety Gains from Autonomous Agent Monitoring	https://arxiv.org/html/2612.34106
+97	2026-12-24	2026-12-21	in	arxiv v1	ok	Hydra: Scaling Multi-Agent Reinforcement Learning for Research	https://arxiv.org/abs/2612.35149
+98	2026-12-24	2026-12-18	out	arxiv v1	ok	Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and S	https://arxiv.org/abs/2612.30761
+99	2026-12-24	2026-12-18	out	arxiv v1	ok	Scaling Up While Scaling Down: Enabling Coordination for Teams of Smaller Open-Weight Agen	https://arxiv.org/pdf/2612.31619
+100	2026-12-24	2026-12-19	in	arxiv v1	ok	Coarse-Grained Dynamics and Scaling Laws of Multi-Agent Collective AutoResearch	https://arxiv.org/abs/2612.32244
+101	2026-12-24	2026-09-22	out	time element	ok	Anthropic/claude-protein-binder-design · Datasets at Hugging Face	https://huggingface.co/datasets/Anthropic/claude-protein-binder-design
+102	2026-12-25		undated	no date found	ok	Release v2.1.358 · anthropics/claude-code · GitHub	https://github.com/anthropics/claude-code/releases/tag/v2.1.358
+103	2026-12-25	2026-09-16	out	first long-form date in text	ok	Our framework for reporting model misalignment | OpenAI	https://openai.com/index/model-misalignment-reporting-framework/
+104	2026-12-25	2026-12-02	out	arxiv v1	ok	Reward Optimization Favors Undetected Violations and Motivated Reasoning	https://arxiv.org/html/2612.04113v1
+105	2026-12-25	2026-10-20	out	arxiv v1	ok	Reward Misspecification Degrades Chain-of-Thought Monitorability	https://arxiv.org/html/2610.28303v1
+106	2026-12-25	2026-11-23	out	first long-form date in text	ok	NVIDIA Board Reinstates Jensen Huang as President, CEO and Board Director | NVIDIA Newsroo	https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director
+107	2026-12-25	2026-12-24	in	datePublished	ok	Stock Market Today, Dec. 24: Nvidia Stock Climbs as SpaceX Reportedly Plans $250 Billion A	https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/
+108	2026-12-25	2026-12-24	in	datePublished	ok	Trump says he will sign AI chip export bill amid fallout from Nvidia scandal	https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html
+109	2026-12-25	2026-12-21	in	arxiv v1	ok	Monitoring Reward Hacking in Preference Training and Coding RL	https://arxiv.org/abs/2612.35224
+110	2026-12-25	2026-07-02	out	github repo created_at	ok	Daily Tracking of LLM Agent Security Papers on arXiv	https://github.com/NY1024/AgentSafety-Papers

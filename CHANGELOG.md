@@ -5,6 +5,10 @@ go at the top.
 
 ## [Unreleased]
 
+### December 25, 2026
+
+- Published W52, covering December 19 through 25, in the full format: six signals, 24 evidence cells and all ten sections. It leads with METR's count of planted attacks that reached a human reviewer in Anthropic's production monitoring.
+
 ### December 22, 2026
 
 - Replaced dashes used as all-purpose punctuation across the published issues and supporting documents. No claim, figure, quotation or link target changed; the review note is `ops/editorial-reviews/2026-12-22.md`.

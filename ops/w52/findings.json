@@ -1,0 +1,213 @@
+{
+ "window": "2026-12-19..2026-12-25",
+ "method": "Every candidate dated from its own primary (arXiv submission line, page datePublished/article:published_time/byline, URL date path, GitHub API published_at). Digest dates never used.",
+ "counts": {
+  "digest_candidates": {
+   "files": "fourteen daily digests 2026-12-19..25 (private, discovery only)",
+   "attempted": 110,
+   "in_window": 34,
+   "out_of_window": 66,
+   "undated_fetch_failed": 3,
+   "undated_no_date_on_page": 7,
+   "out_of_window_by_month": {
+    "2026-12": 36,
+    "2026-11": 12,
+    "2026-10": 4,
+    "2026-09": 6,
+    "2026-08": 3,
+    "2026-07": 1,
+    "2026-06": 1,
+    "2026-04": 1,
+    "2026-03": 1,
+    "2026-02": 1
+   }
+  },
+  "github_scout": {
+   "repos_checked": 32,
+   "repos_with_in_window_release": 20,
+   "in_window_releases": 120
+  },
+  "feed_sweep": {
+   "surfaces_attempted": 38,
+   "surfaces_ok": 38,
+   "surfaces_failed": [],
+   "surfaces_with_in_window_leads": 12,
+   "in_window_leads": 56
+  },
+  "arxiv": {
+   "in_window_listed": 1796,
+   "keyword_matches": 577,
+   "titles_screened": 130,
+   "abstracts_read": 7,
+   "read_at_length": 1
+  },
+  "primaries_fetched": {
+   "pages": 37,
+   "of_which_arxiv": 12,
+   "pages_failed": 0,
+   "release_bodies": 41
+  },
+  "quotes_verified_live": 110
+ },
+ "top_signals": [
+  {
+   "key": "METR",
+   "surface": "eval",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+   "date": "2026-12-22",
+   "how": "byline date and datePublished",
+   "lead": "digest"
+  },
+  {
+   "key": "EIM1",
+   "surface": "tool-policy",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "date": "2026-12-20/2026-12-23",
+   "how": "report header (first posted, last updated); full account dated on page",
+   "lead": "digest"
+  },
+  {
+   "key": "CASES",
+   "surface": "observability",
+   "url": "https://openai.com/index/openai-safety-cases-update/",
+   "date": "2026-12-22",
+   "how": "page date",
+   "lead": "digest"
+  },
+  {
+   "key": "HARNESS",
+   "surface": "security",
+   "url": "https://arxiv.org/abs/2612.39844",
+   "date": "2026-12-23",
+   "how": "arXiv v1 submission line",
+   "lead": "arXiv listing"
+  },
+  {
+   "key": "DEFAULTS",
+   "surface": "config",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.354",
+   "date": "2026-12-21/2026-12-23",
+   "how": "GitHub published_at (two releases); dated release-note entry",
+   "lead": "GitHub scout"
+  },
+  {
+   "key": "FUNNEL",
+   "surface": "cost",
+   "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+   "date": "2026-12-21",
+   "how": "page date and article:published_time",
+   "lead": "digest"
+  }
+ ],
+ "in_window_not_picked": [
+  {
+   "title": "Google DeepMind, Bringing real-time security oversight to AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "date": "2026-12-21",
+   "disposition": "scout_radar"
+  },
+  {
+   "title": "Who Is Watching Now, LLM or Human? (arXiv 2612.36092)",
+   "url": "https://arxiv.org/abs/2612.36092",
+   "date": "2026-12-22",
+   "disposition": "scout_radar"
+  },
+  {
+   "title": "Audit Starvation (arXiv 2612.41276)",
+   "url": "https://arxiv.org/abs/2612.41276",
+   "date": "2026-12-24",
+   "disposition": "scout_radar"
+  },
+  {
+   "title": "Meta Engineering, Accelerating Meta's Migration to Post-Quantum Cryptography",
+   "url": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+   "date": "2026-12-21",
+   "disposition": "watchlist"
+  },
+  {
+   "title": "METR, alignment assessment of Anthropic",
+   "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+   "date": "2026-12-22",
+   "disposition": "archive"
+  },
+  {
+   "title": "Anthropic, Claude Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "date": "2026-12-21",
+   "disposition": "archive"
+  },
+  {
+   "title": "Anthropic, Piloting a speed limit",
+   "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+   "date": "2026-12-21",
+   "disposition": "archive"
+  },
+  {
+   "title": "Trust, but Verify (arXiv 2612.34106)",
+   "url": "https://arxiv.org/abs/2612.34106",
+   "date": "2026-12-21",
+   "disposition": "archive"
+  },
+  {
+   "title": "Who Guards the Gatekeepers? (arXiv 2612.34508)",
+   "url": "https://arxiv.org/abs/2612.34508",
+   "date": "2026-12-21",
+   "disposition": "archive"
+  },
+  {
+   "title": "Monitoring Reward Hacking (arXiv 2612.35224)",
+   "url": "https://arxiv.org/abs/2612.35224",
+   "date": "2026-12-21",
+   "disposition": "archive"
+  },
+  {
+   "title": "Memory Is Not Permission (arXiv 2612.40629)",
+   "url": "https://arxiv.org/abs/2612.40629",
+   "date": "2026-12-24",
+   "disposition": "archive"
+  },
+  {
+   "title": "MCP Python SDK v2.4.1",
+   "url": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.1",
+   "date": "2026-12-21",
+   "disposition": "archive"
+  },
+  {
+   "title": "OpenAI Agents SDK v0.29.0",
+   "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+   "date": "2026-12-21",
+   "disposition": "archive"
+  },
+  {
+   "title": "Tesseract, coding agents report",
+   "url": "https://tesseract.dev/reports/coding-agents/",
+   "date": "2026-12-24",
+   "disposition": "archive"
+  }
+ ],
+ "dropped_unverified": [
+  "A share of merged changes attributed to agents, carried by a digest lead, does not appear in the Anthropic post.",
+  "A monitor-evasion rate attributed to arXiv 2612.34106 does not appear in its abstract.",
+  "An average approval time and a halt latency attributed to OpenAI's safety case update do not appear in it."
+ ],
+ "fetch_failures": [
+  {
+   "url": "https://fourweekmba.com/ai-nvidia-stock-nvda-falls-premarket-december-22/",
+   "status": "fail: HTTP Error 403: Forbidden"
+  },
+  {
+   "url": "https://levronlabs.substack.com/p/googles-new-ai-agent-can-call-your-business",
+   "status": "fail: HTTP Error 404: Not Found"
+  },
+  {
+   "url": "https://moneywise.com/investing/stocks/spacex-nvidia-orbital-data-center-vera-rubin-chips",
+   "status": "fail: HTTP Error 403: Forbidden"
+  }
+ ],
+ "not_read": [
+  "DeepMind technical paper",
+  "OpenAI redacted safety case PDF",
+  "assessment Meta attributes to CIRG",
+  "METR alignment assessment beyond its summary"
+ ]
+}

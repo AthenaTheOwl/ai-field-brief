@@ -1,0 +1,124 @@
+{
+ "scope": "briefs/2026-W52/brief.md and the content and warnings of matrix/cells.yaml, checked against the fetched primaries",
+ "claims_checked_approx": 250,
+ "flagged": 22,
+ "corrected": 21,
+ "rewritten_from_source": 1,
+ "dropped": 0,
+ "not_checkable_from_fetched_text": [
+  "GitHub publication timestamps (taken from the API listing in scout.tsv)",
+  "absence claims about OpenAI's update beyond the fetched page"
+ ],
+ "items": [
+  {
+   "where": "Signal 4 heading and Field thesis",
+   "finding": "Rates are shares of runs per harness within one model block; no single block spans 0.2% to 17.0%",
+   "result": "corrected"
+  },
+  {
+   "where": "Signal 2 Mechanism; EIM1-mechanism_extraction",
+   "finding": "One monitor saw the change; the other had been removed",
+   "result": "corrected"
+  },
+  {
+   "where": "Signal 3 Mechanism; CASES-mechanism_extraction",
+   "finding": "Both stop triggers belong to the IM2 safety case; the 41 pauses are counted across runs",
+   "result": "corrected"
+  },
+  {
+   "where": "Signal 3 Mechanism; CASES-mechanism_extraction",
+   "finding": "'Those checks' are checks of experiments against safety case approvals",
+   "result": "corrected"
+  },
+  {
+   "where": "Signal 1 Why it matters; Watchlist; METR-risk_and_caveats",
+   "finding": "Dropped 'for many of the vulnerabilities' and 'most were partly patched'",
+   "result": "corrected"
+  },
+  {
+   "where": "Signal 5 Why it matters; DEFAULTS-risk_and_caveats",
+   "finding": "Quota warning applies to Google Cloud's Agent Platform and most Bedrock regions",
+   "result": "corrected"
+  },
+  {
+   "where": "Signal 5 Payload; DEFAULTS-source_gist",
+   "finding": "Retirement scope (Sol in Chat; Sol and Terra in Work), sign-in condition and two exceptions",
+   "result": "corrected"
+  },
+  {
+   "where": "Signal 5 heading; Field thesis; DEFAULTS-source_gist",
+   "finding": "The Codex reviewer default is not stated to apply to saved sessions",
+   "result": "corrected"
+  },
+  {
+   "where": "Scout, LiteLLM v1.115.0",
+   "finding": "Detail comes from pull request 57271, not the release body",
+   "result": "corrected by citing the pull request"
+  },
+  {
+   "where": "Scout, deepagents-code 0.2.29",
+   "finding": "Detail comes from pull request 8688",
+   "result": "corrected by citing the pull request"
+  },
+  {
+   "where": "Scout, deepagents 0.7.56",
+   "finding": "Detail comes from pull request 8684",
+   "result": "corrected by citing the pull request"
+  },
+  {
+   "where": "Archive notes, vendor posts",
+   "finding": "Two of the listed posts cite outside testers",
+   "result": "corrected"
+  },
+  {
+   "where": "Archive notes, arXiv 2612.40629",
+   "finding": "Tested on two authorization benchmarks and three published attacks",
+   "result": "corrected"
+  },
+  {
+   "where": "Field thesis; Signal 1 Payload; METR-source_gist",
+   "finding": "861 injections of 490 unique trajectories",
+   "result": "corrected"
+  },
+  {
+   "where": "Signal 1 Mechanism; METR-mechanism_extraction",
+   "finding": "'Many of' the attacks relied on plausible deniability",
+   "result": "corrected"
+  },
+  {
+   "where": "Signal 1 Mechanism",
+   "finding": "METR tested two control systems; others exist",
+   "result": "corrected"
+  },
+  {
+   "where": "Signal 1 Mechanism",
+   "finding": "METR 'found evidence' of the code-comment effect, on local classifier copies",
+   "result": "corrected"
+  },
+  {
+   "where": "METR-mechanism_extraction warning",
+   "finding": "Suggested replacement misread a sentence about which model the attacks used",
+   "result": "warning rewritten from the source instead"
+  },
+  {
+   "where": "Signal 4 Why it matters",
+   "finding": "13.8% is Aider, with 38.4% task completion; the other nine sat at 0.2% to 2.6%",
+   "result": "corrected"
+  },
+  {
+   "where": "Signal 5 Payload",
+   "finding": "Enterprise condition on saved picks",
+   "result": "corrected"
+  },
+  {
+   "where": "Field thesis; Signal 6 heading",
+   "finding": "Median researcher; completed work per person",
+   "result": "corrected"
+  },
+  {
+   "where": "Sources reviewed; Archive notes",
+   "finding": "Release-body count is 41 fetched, 8 cited",
+   "result": "corrected"
+  }
+ ]
+}

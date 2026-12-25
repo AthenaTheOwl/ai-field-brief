@@ -16,15 +16,15 @@ every week.
 when `RESEND_API_KEY`, `RESEND_SEGMENT_ID`, `DIGEST_FROM_EMAIL`, and
 `CRON_SECRET` are set on the deployed app.
 
-**Latest:** [The single agent got a second draft (2026-W51)](https://ai-field-brief.vercel.app/briefs/2026-W51)
+**Latest:** [Of 861 planted attacks, 2% reached a reviewer and none was flagged (2026-W52)](https://ai-field-brief.vercel.app/briefs/2026-W52)
 
-Four of seven hand-designed teams beat the starting agent. Give the single agent
-design time too and all four wins disappear. [Replay the published comparisons](scripts/replay_w51_comparisons.py)
-with `python scripts/replay_w51_comparisons.py`. The missing result stays missing.
+METR injected crafted attack trajectories 861 times into Anthropic's production agent
+monitoring. Blocking classifiers stopped 15%, 2% were surfaced to human reviewers and none was flagged.
+Five more picks measure a control at the point where it acts, each with a test to run.
 
-The [weekly archive](briefs/INDEX.md) runs through Friday, December 18.
-The [December 20 notebook](briefs/2026-W51/brief.md#notebook) picks up the two days
-after the Wednesday issue and the weekend after Friday’s cutoff.
+The [weekly archive](briefs/INDEX.md) runs through Friday, December 25. The previous
+issue, [W51](briefs/2026-W51/brief.md), ships a replay of its published comparisons:
+`python scripts/replay_w51_comparisons.py`.
 
 ## What it does
 
