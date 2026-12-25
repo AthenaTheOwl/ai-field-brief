@@ -1,4 +1,4 @@
-# dream 2026-W21 — first weekly retrospective
+# dream 2026-W21: first weekly retrospective
 
 **week of 2026-05-18 through 2026-05-24 · generated 2026-05-24 · model: claude-opus-4-7 · run by: learning.dream-orchestrator**
 
@@ -11,15 +11,15 @@ against that window. The other five sit out v1 by design (see below).
 
 The mode-by-mode shape:
 
-- **memory_consolidation** — three candidates. Each one names a lesson
+- **memory_consolidation**: three candidates. Each one names a lesson
   that recurred across at least two commits and proposes a block of text
   for `.agents/AGENTS.md`. Recurrence is the threshold; novelty alone
   did not promote a candidate to the file.
-- **skill_extraction** — one candidate. The CDCP install ran for the
+- **skill_extraction**: one candidate. The CDCP install ran for the
   third time across the portfolio this week (athena-site and a sibling
   procurement repo carry the first two). Three repos with the same
   install shape is the dream's graduation threshold.
-- **eval_generation** — two candidates. Each one pins a load-bearing
+- **eval_generation**: two candidates. Each one pins a load-bearing
   behavior that today lives only in a code comment or a try/except
   block. Both target failure modes that do not throw, which is the
   hardest class of regression to catch by inspection.
@@ -64,7 +64,7 @@ fourth install re-discovers the steps from prior commits.
 Two regression-test candidates. Both target failure modes that compile
 clean, type-check clean, and break silently.
 
-- `eval-001` — js-yaml's `DEFAULT_SCHEMA` deserializes ISO-date strings
+- `eval-001`: js-yaml's `DEFAULT_SCHEMA` deserializes ISO-date strings
   into real `Date` objects, and React's reconciler throws at render
   time. The fix lives in one line of `apps/web/src/lib/briefs.ts` and
   one comment. A future refactor that loses the `{ schema:
@@ -72,7 +72,7 @@ clean, type-check clean, and break silently.
   unit-test signal. Proposed test: load `briefs/2026-W21/meta.yaml`
   through the production read path and assert no field is a `Date`
   instance.
-- `eval-002` — `scripts/validate_decisions.py` carries an offline-
+- `eval-002`: `scripts/validate_decisions.py` carries an offline-
   fallback path that only runs when the remote schema fetch fails. CI
   has internet, so the fallback path stays dark; the next engineer who
   hits the path is the engineer for whom the network is already broken.
@@ -86,25 +86,25 @@ Five of the eight dream modes sit out v1 by design. Each one gets a
 one-line reason so a later pass can pick the mode up when the input
 volume justifies the cost:
 
-- **failure_clustering** — only one CI failure in the week's window
+- **failure_clustering**: only one CI failure in the week's window
   (the 03:24 run before the vercel monorepo detection fix landed at
   `11efda1`). One failure does not cluster. Reopen when the failure
   count crosses three per week.
-- **adversarial_simulation** — no known-fragile parser, regex, or
+- **adversarial_simulation**: no known-fragile parser, regex, or
   prompt path is named in the spec ledger yet. The right input is a
   list of "things we are afraid will break" from the spec authors;
   that list does not exist. Reopen when spec 0003 (run workflow) lands
   the first inference path.
-- **counterfactual** — counterfactual replay needs a baseline run with
+- **counterfactual**: counterfactual replay needs a baseline run with
   recorded inputs, outputs, and cost. The current brief generator is
   manual; nothing to replay. Reopen when the inngest workflow tables
   ship in spec 0003 and a brief run carries a run_id.
-- **architecture_drift_detection** — the spec ledger and the file
+- **architecture_drift_detection**: the spec ledger and the file
   tree match cleanly this week (specs 0000, 0001, 0010, 0011 all
   shipped with their declared files). The 16 R-SRC-* deferrals in the
   spec_check allowlist are deliberate, not drift. Reopen when the
   allowlist holds a deferral older than three weeks.
-- **prompt_patch_generation** — no prompt files exist in the repo
+- **prompt_patch_generation**: no prompt files exist in the repo
   yet. Reopen when the brief generator's prompt graduates from the
   playbook into a versioned prompt file.
 

@@ -34,7 +34,7 @@ Research checked 2026-05-22:
 ## Open questions parked for later
 
 - Neon branch strategy for preview deploys (spec 0011 / spec 0012).
-- Migration drift CI job (`db:migrate:check`) — booked for spec 0001's
+- Migration drift CI job (`db:migrate:check`), booked for spec 0001's
   follow-up once a hosted Neon DB is provisioned.
 - Clerk webhook payload shape for `user.created` and
   `organization.created` (spec 0002's user-onboarding flow).

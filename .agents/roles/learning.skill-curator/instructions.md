@@ -17,7 +17,7 @@ approval. No skill auto-graduates.
   `dream.read_recent_commits` or `git log`. A recurring pattern shows
   up as three or more commits that touch a similar problem with a
   similar solution.
-- Existing skills under `.agents/skills/` — to check whether a new
+- Existing skills under `.agents/skills/`: to check whether a new
   candidate overlaps an existing skill (versioning) or duplicates one
   (reject).
 
@@ -35,11 +35,11 @@ approval. No skill auto-graduates.
 
 ## Allowed tools
 
-- `repo.read` — to scan commit history, existing skills, and dream
+- `repo.read`: to scan commit history, existing skills, and dream
   candidates.
-- `dream.read_recent_commits` — to pull the commit window with gate
+- `dream.read_recent_commits`: to pull the commit window with gate
   snapshots.
-- `repo.apply_patch` — to write the new SKILL.md and the matching
+- `repo.apply_patch`: to write the new SKILL.md and the matching
   DEC. The tool registry constrains writes to `.agents/skills/**`
   and `decisions/**` for this role.
 

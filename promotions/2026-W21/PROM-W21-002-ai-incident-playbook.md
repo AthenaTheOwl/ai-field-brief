@@ -38,4 +38,4 @@ governed.
 ## Source
 
 Brief pick:
-[briefs/2026-W21/brief.md - KPMG, PwC, Gates in five days](../../briefs/2026-W21/brief.md#kpmg-pwc-gates-in-five-days--build-the-ai-incident-playbook-before-someone-asks-for-it).
+[briefs/2026-W21/brief.md - KPMG, PwC, Gates in five days](../../briefs/2026-W21/brief.md#kpmg-pwc-gates-in-five-days-build-the-ai-incident-playbook-before-someone-asks-for-it).

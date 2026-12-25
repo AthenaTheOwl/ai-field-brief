@@ -5,6 +5,37 @@ go at the top.
 
 ## [Unreleased]
 
+### December 25, 2026
+
+- Published W52, covering December 19 through 25, in the full format: six signals, 24 evidence cells and all ten sections. It leads with METR's count of planted attacks that reached a human reviewer in Anthropic's production monitoring.
+
+### December 22, 2026
+
+- Replaced dashes used as all-purpose punctuation across the published issues and supporting documents. No claim, figure, quotation or link target changed; the review note is `ops/editorial-reviews/2026-12-22.md`.
+
+### December 20, 2026
+
+- Published W51 with a replay of the paper’s Table 2 and a dated notebook on December 10–11 and 19–20.
+- Open a citation group on an issue page to read evidence, source locators and links. Relative file links now point to the repository.
+
+### December 9, 2026
+
+- Published W50, covering December 5 through 9, in the full format: six signals, 24 evidence cells and all ten sections. It leads with an arXiv study in which a coding agent broke an owner's rule still in its input in about a third of runs. December 10 and 11 are not covered.
+- Reread the five December 8 issues against their sources. Four sentences in W46, W47 and W48 said more than the source or credited the wrong party; each is corrected with the smallest supported edit. The [review note](ops/editorial-reviews/2026-12-09.md) lists them.
+
+### December 8, 2026
+
+- Published the five Friday issues from November 6 through December 4. The November 13 issue draws on seven daily briefs and dated public research. A separate weekly digest for that date could not be located.
+- The December 4 issue traces two costs that disappear inside a turn count or an eight-hour shift. Each issue links the evidence, source dates and proposed tests behind its conclusions.
+
+### W43 and W44 issues
+
+- Add W43 (October 19–23, five signals, 18 cells) and W44 (October 24–30, six signals, 24 cells).
+  Discovery dated every digest lead by its own primary; 114 of 176 leads fell outside their window.
+  An independent skeptic re-opened 46 primaries and corrected nine claims, including W43's
+  original title figure, which an August report had already published. All 109 quoted spans
+  verified verbatim against live sources.
+
 ### Archive evidence and voice review (spec 0007)
 
 - Review all 23 canonical issues, W20–W42, against their source support

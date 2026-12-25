@@ -26,7 +26,7 @@ keeps its own voice.>
 
 **Source:** [<source name>](<url>)
 **Payload:** <one-sentence summary of what the source says>
-**Mechanism:** <what changed, or what pattern is exposed — the
+**Mechanism:** <what changed, or what pattern is exposed, the
 concrete behavior or structural shift, not the narrative>
 **Why it matters:** <why this is useful to a reader in this profile>
 **Reusable pattern:** <what transfers beyond this source>
@@ -48,7 +48,7 @@ software-control-plane, personal-knowledge-base>
 
 ### 2. <pick 2>
 
-<same shape — vary the cadence; one pick can be tighter, one can be
+<same shape. Vary the cadence; one pick can be tighter, one can be
 longer comment.>
 
 **Source:** [<source>](<url>)
@@ -134,7 +134,7 @@ proof point or a clearer adoption path.
 ## Archive notes
 
 High-quality items the sweep surfaced but that did not earn a pick this
-week. Kept searchable, not surfaced — recorded so the corpus stays
+week. Kept searchable, not surfaced, recorded so the corpus stays
 honest about what the week contained.
 
 - **<author>, "<title>"** ([<source>](<url>)). <one-line note on why

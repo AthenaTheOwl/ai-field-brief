@@ -68,11 +68,11 @@ billing scope live at the org tier. Membership tracks separately in
 
 ## alternatives
 
-- Flat workspaces with no org tier — billing and SSO attach to the
+- Flat workspaces with no org tier: billing and SSO attach to the
   org, not the workspace; later migration is expensive.
-- Clerk organizations only with no local mirror — every join would
+- Clerk organizations only with no local mirror: every join would
   proxy to Clerk; the local mirror keeps joins in Postgres.
-- Org membership inferred from workspace membership — a workspace
+- Org membership inferred from workspace membership: a workspace
   viewer should not automatically hold org-level rights.
 
 ## rationale
@@ -85,10 +85,10 @@ where to attach.
 
 ## evidence
 
-- `specs/0001-foundation/requirements.md` — R-FND-002 acceptance.
-- `packages/db/src/schema/identity.ts` — `orgs`, `org_members`,
+- `specs/0001-foundation/requirements.md`: R-FND-002 acceptance.
+- `packages/db/src/schema/identity.ts`: `orgs`, `org_members`,
   `users.twoFactorEnabled`.
-- `packages/db/src/schema/workspaces.ts` — `workspaces.orgId` non-null
+- `packages/db/src/schema/workspaces.ts`: `workspaces.orgId` non-null
   FK to `orgs.id`.
 
 ## rollback

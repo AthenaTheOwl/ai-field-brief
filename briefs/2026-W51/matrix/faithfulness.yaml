@@ -1,0 +1,94 @@
+matrix_run_id: MTRX-W51-second-column
+reviewer: Codex, source and counterexample reread
+checks_applied:
+- unsupported_claim
+- overstated_certainty
+- missing_caveat
+- invented_consensus
+- wrong_source_span
+- too_generic
+- unsupported_action
+results:
+- cell_id: MTRX-W51-TEAM-source_gist
+  verdict: PASS
+  scope: Checked all 16 rows, preserved the missing comparison and kept counts distinct from statistical conclusions.
+- cell_id: MTRX-W51-TEAM-claims_and_bets
+  verdict: PASS
+  scope: Kept the model, 120-query denominator, 1× budget, mean cost and base control attached to this independent
+    experiment.
+- cell_id: MTRX-W51-TEAM-mechanism_extraction
+  verdict: PASS
+  scope: Kept the hand-designed and automatically selected experiments separate, and the alternative workflow
+    distinct from the selected single agent.
+- cell_id: MTRX-W51-TEAM-reusable_pattern
+  verdict: PASS
+  scope: Editorial use of a source control. No claim that all contexts are interchangeable.
+- cell_id: MTRX-W51-TEAM-adoption_action
+  verdict: PASS
+  scope: Local proposal, distinct from the paper’s spend or latency measurements.
+- cell_id: MTRX-W51-TEAM-risk_and_caveats
+  verdict: PASS
+  scope: Counted endpoints equal to zero as containing zero. Did not impute or aggregate the missing team score.
+- cell_id: MTRX-W51-TEAM-systems_thinking
+  verdict: PASS
+  scope: Grounded the alternative mechanism in the stated same-workflow test.
+- cell_id: MTRX-W51-TEAM-transferable_principle
+  verdict: PASS
+  scope: Analogy, clearly outside the study domains.
+- cell_id: MTRX-W51-TEAM-falsification_test
+  verdict: PASS
+  scope: A proposed falsifier with an explicit weaker-model counterexample in the supplied source.
+- cell_id: MTRX-W51-PAIR-source_gist
+  verdict: PASS
+  scope: Confirmed the two model names, equal domain weighting and full-item versus paired subsets.
+- cell_id: MTRX-W51-PAIR-claims_and_bets
+  verdict: PASS
+  scope: Reported a within-judge contrast and called the oracle diagnostic.
+- cell_id: MTRX-W51-PAIR-mechanism_extraction
+  verdict: PASS
+  scope: Checked ternary labels and the all-or-nothing pair scoring rule.
+- cell_id: MTRX-W51-PAIR-reusable_pattern
+  verdict: PASS
+  scope: The refund example is an application of the source design, not an observed production case.
+- cell_id: MTRX-W51-PAIR-adoption_action
+  verdict: PASS
+  scope: Proposed test uses independent labels. The benchmark does not supply the reader’s order history.
+- cell_id: MTRX-W51-PAIR-risk_and_caveats
+  verdict: PASS
+  scope: Verified Tables 5 and 7 separately, including the rounded baseline in the latter.
+- cell_id: MTRX-W51-PAIR-systems_thinking
+  verdict: PASS
+  scope: Separated recovery from policy reasoning without estimating their causal shares.
+- cell_id: MTRX-W51-PAIR-transferable_principle
+  verdict: PASS
+  scope: Scheduling example is explicitly a proposed transfer.
+- cell_id: MTRX-W51-PAIR-falsification_test
+  verdict: PASS
+  scope: A falsification criterion, not a measured diagnosis for any customer workflow.
+- cell_id: MTRX-W51-SDK-source_gist
+  verdict: PASS
+  scope: Kept opt-in status and upstream shell-command limit. The implementation merged December 11; the release
+    shipped December 15.
+- cell_id: MTRX-W51-THREAD-source_gist
+  verdict: PASS
+  scope: Checked the command and the existing picker separately.
+- cell_id: MTRX-W51-BUDGET-source_gist
+  verdict: PASS
+  scope: A funded trial can overshoot within one pass. This is an outer-loop meter, not a universal team cap.
+- cell_id: MTRX-W51-LAB-source_gist
+  verdict: PASS
+  scope: Checked token denominator and model estimation. It measures neither the fraction of sessions nor the
+    gain from a team.
+- cell_id: MTRX-W51-RESUME-source_gist
+  verdict: PASS
+  scope: Distinguished skipping completed agents from recovery of subgraph state.
+    Ticket test is proposed.
+- cell_id: MTRX-W51-TOOLS-source_gist
+  verdict: PASS
+  scope: Kept backend condition and made no cache savings claim.
+- cell_id: MTRX-W51-ALERTS-source_gist
+  verdict: PASS
+  scope: Verified independent defaults on the 1.114 line.
+- cell_id: MTRX-W51-RECALL-source_gist
+  verdict: PASS
+  scope: Kept attempted questions as denominator and separated importance from disclosure.

@@ -177,6 +177,33 @@ export function getBrief(week: string): BriefRecord | null {
   return readBriefDir(root, week);
 }
 
+export interface EvidenceCell {
+  id: string;
+  lens_id: string;
+  content: string;
+  source_refs: { uri: string; quote_or_span: string; ref_type: string }[];
+}
+
+// Only issue pages need the matrix. Feeds and archive listings read the lighter record.
+export function readEvidence(week: string): Map<string, EvidenceCell> {
+  const cells = new Map<string, EvidenceCell>();
+  if (!isBriefWeekDir(week)) return cells;
+  const dir = path.join(resolveBriefsRoot(), week, "matrix");
+  if (!fs.existsSync(dir)) return cells;
+
+  for (const file of fs.readdirSync(dir).filter((name) => name.endsWith(".yaml"))) {
+    const matrix = yaml.load(fs.readFileSync(path.join(dir, file), "utf8"), {
+      schema: yaml.JSON_SCHEMA,
+    }) as { cells?: Array<EvidenceCell & { status: string; faithfulness_status: string }> };
+    for (const cell of matrix?.cells ?? []) {
+      if (cell.status === "verified" && cell.faithfulness_status === "passed" && cell.source_refs.length) {
+        cells.set(cell.id, cell);
+      }
+    }
+  }
+  return cells;
+}
+
 export function listWeeks(): string[] {
   const root = resolveBriefsRoot();
   return fs.readdirSync(root).filter(isBriefWeekDir).sort().reverse();

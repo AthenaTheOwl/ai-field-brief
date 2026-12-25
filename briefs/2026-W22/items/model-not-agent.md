@@ -50,6 +50,6 @@ The six-factor framing is conceptual not empirical in the
 AlphaSignal excerpt; without the full factor list and empirical
 attribution from Gu's paper, treat as a research direction more
 than a deployable recipe. Multi-agent systems compound error
-propagation — Co-Scientist's role-specialization gains are not
+propagation. Co-Scientist's role-specialization gains are not
 free, and may cost more than the single-agent baseline if roles
 are not strictly enforced.

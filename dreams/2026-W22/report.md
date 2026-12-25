@@ -1,6 +1,6 @@
-# dream 2026-W22 - Friday retrospective on the v2 engineering-grade rollout
+# dream 2026-W22: Friday retrospective on the v2 engineering-grade rollout
 
-**week of 2026-05-22 through 2026-05-29 - generated 2026-05-29 - model: claude-opus-4-7 - run by: learning.dream-orchestrator**
+**week of 2026-05-22 through 2026-05-29, generated 2026-05-29, model: claude-opus-4-7, run by: learning.dream-orchestrator**
 
 The second weekly dream pass against ai-field-brief, written on the Friday that closes the v2 engineering-grade run-evidence rollout. Twenty commits landed on `main` between 2026-05-22 and 2026-05-29, covering eight named rounds plus the two parallel workflows: typed event payloads (Rounds 1-2), the run-evidence emitter library and CLIs (Rounds 3-4), the validate_run_evidence gate with four cross-checks (Round 5), the replay equivalence CLI (Round 6), the portable `repo://` URI migration (Round 7), the sandbox-SHA finalize pass (Round 8), the CI run-evidence gate chain enforcement (Workflow A), and the source-registry W22 expansion (Workflow B). This pass runs four of the eight dream modes against that window and proposes five forward bets.
 
@@ -57,10 +57,10 @@ Four edges showed up during the rollout. Each one is the kind of edge that compi
 
 Each candidate names a concrete forward move. The mix:
 
-- One AUDIT - chaos-test the replay equivalence gate (`audit-001`).
-- One REDUCE - retire the two-pass tail via content-addressable sandbox refs (`reduce-001`).
+- One AUDIT: chaos-test the replay equivalence gate (`audit-001`).
+- One REDUCE: retire the two-pass tail via content-addressable sandbox refs (`reduce-001`).
 - Two EXTEND - `--explain` flag on replay (`extend-001`); run-evidence skill graduation that matrix-plane inherits (`extend-002`).
-- One CROSS-LINK - surface the three canonical samples in athena-site's portfolio replay panel (`crosslink-001`).
+- One CROSS-LINK: surface the three canonical samples in athena-site's portfolio replay panel (`crosslink-001`).
 
 Each candidate file under `candidates/` carries the proposal, the why, the cost, the risk, and the suggested timeline. Every candidate is human-gated; the dream does not auto-promote.
 

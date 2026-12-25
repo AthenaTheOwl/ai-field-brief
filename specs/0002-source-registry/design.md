@@ -63,11 +63,11 @@ running impls first and skipping the matching stub.
 
 Three keys land on each `SourceItem`:
 
-- `canonical_url` — URL canonicalization (strip utm_*, lowercase host,
+- `canonical_url`: URL canonicalization (strip utm_*, lowercase host,
   trim trailing slash, drop fragment, sort query keys).
-- `content_hash` — SHA-256 over `title + "\n" + canonical_url + "\n" +
+- `content_hash`: SHA-256 over `title + "\n" + canonical_url + "\n" +
   body`. Stable across runs.
-- `provenance.fetcher` — `<connector>@<VERSION>`. Same input + same
+- `provenance.fetcher`: `<connector>@<VERSION>`. Same input + same
   connector version reproduces the same item.
 
 The runner in spec 0003 uses `(workspace_id, canonical_url, content_hash)`

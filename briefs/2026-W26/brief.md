@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W26-loop-runtime
 
 # Loop engineering reached the runtime layer: discovery, durability, and audit gates now carry the work
 
-**Week of 2026-06-22 - Vol. 8**
+**Week of 2026-06-22, Vol. 8**
 
 ## Field thesis
 
@@ -382,4 +382,4 @@ Proposed prototypes; the brief has not run these repo tests.
 
 ## Closing thought
 
-The agent frontier is becoming less about a stronger worker and more about the loop around the worker. The teams that win will know what the agent saw, which tools it could reach, where it ran, why it stopped, and which artifact its failure created.
+The agent frontier is increasingly about the loop around the worker. The teams that win will know what the agent saw, which tools it could reach, where it ran, why it stopped, and which artifact its failure created.
