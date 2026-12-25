@@ -10,7 +10,7 @@
 
 **Mechanism:** Channel non-substitutability is baked into task specs; trajectory-aware judges audit the full action sequence to catch fabricated screenshots or hard-coded metric shortcuts.
 
-**Why matters:** Most computer-use benchmarks let agents cheese tasks through one interface. WeaveBench is the first to force cross-channel cooperation and grade trajectories — a sharper test for any agent claiming 'computer use'.
+**Why matters:** Most computer-use benchmarks let agents cheese tasks through one interface. WeaveBench is the first to force cross-channel cooperation and grade trajectories, a sharper test for any agent claiming 'computer use'.
 
 **Try:** Run your current computer-use agent against three WeaveBench tasks and record which channel it defaults to; check whether your harness even exposes both.
 

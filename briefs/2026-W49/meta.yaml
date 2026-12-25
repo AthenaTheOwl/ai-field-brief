@@ -1,0 +1,83 @@
+iso_week: 2026-W49
+through_date: '2026-12-04'
+generated_at: '2026-12-08T14:15:01Z'
+generated_by: Codex
+title: Eight hours, two compute bills
+summary: METR held developer hours fixed. The token and GPU bills kept moving. Two harness studies and a new Strands
+  budget control show what to hold constant before changing the default.
+volume: 32
+profile_id: personal
+registry_version: 14
+matrix_run_id: MTRX-W49-price-the-comparison
+sweep:
+  attempted: 222
+  succeeded: 208
+  failed: 14
+  skipped: 0
+source_mix:
+  scope: Registry surface reachability across the five-issue retrospective; figures are shared and do not represent
+    208 in-window publications.
+  framework_release_indexes: 32
+  framework_indexes_with_errors: 1
+  in_window_framework_release_records: 591
+  frameworks_with_in_window_records: 21
+  internal_daily_inputs: 7
+  internal_weekly_inputs: 1
+top_signal_count: 3
+action_packet_count: 3
+scout_count: 1
+cell_count: 27
+notes:
+- Retrospective Friday-through window from November 28 to December 4; generated December 8. Recap dates did not
+  determine source dates.
+- The weekly digest identified HarnessTax. The daily issues identified METR and the Foundry example. Separate paper
+  search turned up Freehand and the release scout turned up Strands. Checked issue archive for duplicates before
+  writing.
+- Sweep totals describe current registry reachability. The separate GitHub pass counted returned releases by published_at;
+  its Codex index encountered an error, so release counts are lower bounds. The private inputs supply leads only.
+- Cells cite source sections rather than quotes. No local cost, benchmark, rollout or holdout execution is claimed.
+- One framework release earned a scout slot for this window. Strands CLI, evaluator, PyPI, and implementation pages
+  describe the same change. They are not counted as four independent signals.
+sources_reviewed:
+- label: HarnessTax, Pan et al., December 3
+  url: https://arxiv.org/html/2612.05657v1
+  disposition: reviewed
+- label: Freehand, December 1
+  url: https://arxiv.org/html/2612.02442v1
+  disposition: reviewed
+- label: METR, November 30
+  url: https://metr.org/notes/2026-11-30-measuring-ai-uplift-on-a-fixed-research-task/
+  disposition: reviewed
+- label: Microsoft Foundry, December 2
+  url: https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/agent-optimizer-in-microsoft-foundry-from-evaluation-to-a-better-agent/4576836
+  disposition: reviewed
+- label: Strands harness CLI 0.6.1, November 30
+  url: https://github.com/strands-agents/harness-sdk/releases/tag/harness-cli/v0.6.1
+  disposition: reviewed
+- label: 'Strands CLI change #6650'
+  url: https://github.com/strands-agents/harness-sdk/pull/6650
+  disposition: reviewed
+- label: 'Strands evaluator change #687'
+  url: https://github.com/strands-agents/evals/pull/687
+  disposition: reviewed
+- label: Strands evaluator 1.13.2
+  url: https://pypi.org/project/strands-agents-evals/1.13.2/
+  disposition: reviewed
+next_run:
+- Return to the matched trace when the alternate harness uses the same acceptance tests and tools.
+- Revisit the Strands trial after a baseline with versioned token and outcome records exists.
+failures:
+- 'no-priors: connection failed'
+- 'hard-fork: HTTP 403'
+- 'mlops-community: HTTP 402'
+- 'hn-frontpage-ai: timeout'
+- 'hn-newest-llm-ai: timeout'
+- 'reddit-claudeai: HTTP 404'
+- 'reddit-openai: HTTP 429'
+- 'reddit-singularity: HTTP 429'
+- 'eleutherai-blog: HTTP 404'
+- 'slp3-jurafsky: TLS certificate validation failed'
+- 'reddit-prompt-engineering: HTTP 429'
+- 'reddit-stable-diffusion: HTTP 429'
+- 'reddit-ai-agents: HTTP 429'
+- 'agentic-memory-arxiv: timeout'

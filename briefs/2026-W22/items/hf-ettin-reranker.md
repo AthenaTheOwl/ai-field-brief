@@ -8,7 +8,7 @@
 
 ## What
 
-Hugging Face released the Ettin reranker family — six pointwise
+Hugging Face released the Ettin reranker family: six pointwise
 cross-encoder rerankers from 17M to 1B parameters, distilled from
 mxbai-rerank-large-v2. The 1B model matches the 1.54B teacher on
 MTEB NDCG@10 (0.6114) while running 2.4x faster on H100 (928 vs
@@ -29,8 +29,8 @@ config, eval
 ## Concrete move
 
 Pilot ettin-reranker-150m as the new balanced default in a
-retrieve-then-rerank pipeline. Run a domain-specific eval — the
-MTEB numbers are broad-domain — and confirm the lift before
+retrieve-then-rerank pipeline. Run a domain-specific eval (the
+MTEB numbers are broad-domain) and confirm the lift before
 swapping the production model.
 
 ## Caveats

@@ -8,7 +8,7 @@
 
 **Gist:** Hugging Face shipped a redesign of the hf CLI that detects agent environments (CLAUDECODE, CODEX_SANDBOX, etc.) and switches output to TSV/JSON with full untruncated values and suggested next commands.
 
-**Mechanism:** Single command, two renderings — humans get ANSI tables and prose; agents get clean TSV/JSON, no truncation, no interactive prompts, explicit '--yes to skip' hints; reports 1.3x-6x token efficiency vs hand-rolled REST or SDK calls.
+**Mechanism:** Single command, two renderings: humans get ANSI tables and prose; agents get clean TSV/JSON, no truncation, no interactive prompts, explicit '--yes to skip' hints; reports 1.3x-6x token efficiency vs hand-rolled REST or SDK calls.
 
 **Why matters:** Concrete pattern for the runtime-adapter lane: instead of building a wrapper agent tool, instrument the underlying CLI to detect non-human callers. Cheap to replicate in any CLI you ship.
 

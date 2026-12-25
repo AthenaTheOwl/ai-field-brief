@@ -1,0 +1,446 @@
+matrix_run_id: MTRX-W51-second-column
+profile_id: personal
+generated_at: '2026-12-20T18:05:11Z'
+schema_ref: schemas/matrix_cell.schema.json
+source_items:
+- src-w51-team
+- src-w51-pair
+- src-w51-sdk
+- src-w51-thread
+- src-w51-budget
+- src-w51-lab
+lenses:
+- source_gist
+- claims_and_bets
+- mechanism_extraction
+- reusable_pattern
+- adoption_action
+- risk_and_caveats
+- systems_thinking
+- transferable_principle
+- falsification_test
+cells:
+- id: MTRX-W51-TEAM-source_gist
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-team
+  lens_id: source_gist
+  mode: abstractive
+  content: Four of seven hand-designed team scores beat the starting agent and none beats the tuned single agent.
+    Across both blocks the corresponding counts are ten and three in fifteen paired rows. These counts reaggregate
+    the published point estimates.
+  structured:
+    interpretation: false
+    source_published_at: '2026-12-17'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.28759v1
+    quote_or_span: Table 2, automated optimizer survey and hand-designed systems. Each row gives starting single
+      (S0), tuned single, team and the authors’ paired interval for team minus tuned single. The Gemini survey
+      team result on BrowseComp-Plus is blank.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-TEAM-claims_and_bets
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-team
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: The case for delegation can survive the stronger control. In a separate 1× budget experiment, the Qwen
+    team beat the base on accuracy and mean cost across its 120 BrowseComp-Plus queries.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-17'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.28759v1
+    quote_or_span: 'Table 4, 1× budget, Qwen3-235B on 120 BrowseComp-Plus queries: base 17.5 at $0.52, team 31.7
+      at $0.37 per query.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-TEAM-mechanism_extraction
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-team
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: Optimizing the single agent changes the Sonnet 5 hand-designed comparison. On AutomationBench, copying
+    the Gemini team’s workflow into one context closes most of the gap to the selected team.
+  structured:
+    interpretation: false
+    source_published_at: '2026-12-17'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.28759v1
+    quote_or_span: 'Table 2, lower block, BrowseComp-Plus with Claude Sonnet 5: 69.3, 79.0 and 77.3. Team minus
+      tuned single −1.7, interval [−3.9, +0.4]. Section 3 and Appendix C.1, AutomationBench with Gemini 3.8 Flash:
+      selected single 47.2, team 56.0, same workflow in one context 55.5.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-TEAM-reusable_pattern
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-team
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Keep a tuned one-context version of the proposed workflow in the review so an improvement from the
+    workflow can survive the choice of architecture.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-17'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.28759v1
+    quote_or_span: 'Section 3 and Appendix C.1, AutomationBench with Gemini 3.8 Flash: selected single 47.2, team
+      56.0, same workflow in one context 55.5.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-TEAM-adoption_action
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-team
+  lens_id: adoption_action
+  mode: interpretive
+  content: Give both designs the same tools, tuning effort and spending ceiling. Choose held-out queries, then
+    compare accepted answers, cost and elapsed time.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-17'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.28759v1
+    quote_or_span: 'Table 2, automated optimizer survey and hand-designed systems. Each row gives starting single
+      (S0), tuned single, team and the authors’ paired interval for team minus tuned single. The Gemini survey
+      team result on BrowseComp-Plus is blank. Section 3 and Appendix C.1, AutomationBench with Gemini 3.8 Flash:
+      selected single 47.2, team 56.0, same workflow in one context 55.5.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-TEAM-risk_and_caveats
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-team
+  lens_id: risk_and_caveats
+  mode: critique
+  content: Five of seven hand-designed intervals touch or span zero. In the survey one Gemini team cell has no
+    result. The fifteen paired rows reuse backbones and benchmarks. They cannot estimate a universal probability
+    of a team win.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-17'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.28759v1
+    quote_or_span: Table 2, automated optimizer survey and hand-designed systems. Each row gives starting single
+      (S0), tuned single, team and the authors’ paired interval for team minus tuned single. The Gemini survey
+      team result on BrowseComp-Plus is blank.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-TEAM-systems_thinking
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-team
+  lens_id: systems_thinking
+  mode: synthetic
+  content: A separate worker changes context and adds coordination. The workflow can also improve within one context.
+    Testing it there helps isolate what a handoff adds.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-17'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.28759v1
+    quote_or_span: 'Section 3 and Appendix C.1, AutomationBench with Gemini 3.8 Flash: selected single 47.2, team
+      56.0, same workflow in one context 55.5.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-TEAM-transferable_principle
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-team
+  lens_id: transferable_principle
+  mode: interpretive
+  content: Give one reviewer the process used by two before crediting the second person with catching additional
+    mistakes.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-17'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.28759v1
+    quote_or_span: 'Table 2, lower block, BrowseComp-Plus with Claude Sonnet 5: 69.3, 79.0 and 77.3. Team minus
+      tuned single −1.7, interval [−3.9, +0.4].'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-TEAM-falsification_test
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-team
+  lens_id: falsification_test
+  mode: interpretive
+  content: Retain a team that repeatedly recovers additional correct held-out answers within the same ceiling
+    and deadline. Check the model tier before transferring the finding.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-17'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.28759v1
+    quote_or_span: 'Table 4, 1× budget, Qwen3-235B on 120 BrowseComp-Plus queries: base 17.5 at $0.52, team 31.7
+      at $0.37 per query.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-PAIR-source_gist
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-pair
+  lens_id: source_gist
+  mode: abstractive
+  content: Opus 4.8 leads individual verdicts at 81.08% and Gemini 3.1 Pro leads pair exact at 18.58%. They are
+    distinct leaders and denominators.
+  structured:
+    interpretation: false
+    source_published_at: '2026-12-16'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.25888v1
+    quote_or_span: 'Table 5: unweighted averages across banking, clinical, web shopping and code. Opus 4.8 81.08
+      item accuracy and 11.13 pair exact; Gemini 3.1 Pro 79.68 item accuracy and 18.58 pair exact.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-PAIR-claims_and_bets
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-pair
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: For Gemini, supplying the gold state yields far more correct pairs than the tested structured prompt.
+    Providing state perfectly in production is a separate problem.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-16'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.25888v1
+    quote_or_span: 'Table 7, Gemini 3.1 Pro pair exact: vanilla 18.6, structured 20.1, oracle state 61.2. Information
+      injection is a diagnostic bound.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-PAIR-mechanism_extraction
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-pair
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: Changing one decisive fact can change a rubric’s applicability. A judge can get one individual answer
+    right while failing the pair.
+  structured:
+    interpretation: false
+    source_published_at: '2026-12-16'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.25888v1
+    quote_or_span: Evaluation metrics, group-exact and pair-exact; Figure 1. Paired trajectories differ in one
+      decisive state variable. A correct pair requires both verdicts; satisfied, violated and inactive are distinct
+      labels.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-PAIR-reusable_pattern
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-pair
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Make two versions of a disputed decision. Keep the proposed action fixed and vary the event that changes
+    the expected verdict.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-16'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.25888v1
+    quote_or_span: Evaluation metrics, group-exact and pair-exact; Figure 1. Paired trajectories differ in one
+      decisive state variable. A correct pair requires both verdicts; satisfied, violated and inactive are distinct
+      labels.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-PAIR-adoption_action
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-pair
+  lens_id: adoption_action
+  mode: interpretive
+  content: Have a domain owner label the two histories. Replay the judge with and without checked state and keep
+    a count of inactive-rule errors.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-16'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.25888v1
+    quote_or_span: 'Table 7, Gemini 3.1 Pro pair exact: vanilla 18.6, structured 20.1, oracle state 61.2. Information
+      injection is a diagnostic bound. Evaluation metrics, group-exact and pair-exact; Figure 1. Paired trajectories
+      differ in one decisive state variable. A correct pair requires both verdicts; satisfied, violated and inactive
+      are distinct labels.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-PAIR-risk_and_caveats
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-pair
+  lens_id: risk_and_caveats
+  mode: critique
+  content: The best individual-verdict and paired results are domain averages over different sets. Oracle-state
+    scores measure a diagnostic ceiling under supplied information, not a deployed state extractor.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-16'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.25888v1
+    quote_or_span: 'Table 5: unweighted averages across banking, clinical, web shopping and code. Opus 4.8 81.08
+      item accuracy and 11.13 pair exact; Gemini 3.1 Pro 79.68 item accuracy and 18.58 pair exact. Table 7, Gemini
+      3.1 Pro pair exact: vanilla 18.6, structured 20.1, oracle state 61.2. Information injection is a diagnostic
+      bound.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-PAIR-systems_thinking
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-pair
+  lens_id: systems_thinking
+  mode: synthetic
+  content: Events change the state and hence the policy in force. Supplying that state lets a reviewer test the
+    remaining policy-application step.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-16'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.25888v1
+    quote_or_span: 'Evaluation metrics, group-exact and pair-exact; Figure 1. Paired trajectories differ in one
+      decisive state variable. A correct pair requires both verdicts; satisfied, violated and inactive are distinct
+      labels. Table 7, Gemini 3.1 Pro pair exact: vanilla 18.6, structured 20.1, oracle state 61.2. Information
+      injection is a diagnostic bound.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-PAIR-transferable_principle
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-pair
+  lens_id: transferable_principle
+  mode: interpretive
+  content: A canceled booking and an active booking can test a scheduling assistant on the same proposed reservation.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-16'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.25888v1
+    quote_or_span: Evaluation metrics, group-exact and pair-exact; Figure 1. Paired trajectories differ in one
+      decisive state variable. A correct pair requires both verdicts; satisfied, violated and inactive are distinct
+      labels.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-PAIR-falsification_test
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-pair
+  lens_id: falsification_test
+  mode: interpretive
+  content: If a judge still misses the cases with checked state, review the rule and its interpretation before
+    revising extraction.
+  structured:
+    interpretation: true
+    source_published_at: '2026-12-16'
+  source_refs:
+  - uri: https://arxiv.org/html/2612.25888v1
+    quote_or_span: 'Table 7, Gemini 3.1 Pro pair exact: vanilla 18.6, structured 20.1, oracle state 61.2. Information
+      injection is a diagnostic bound.'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-SDK-source_gist
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-sdk
+  lens_id: source_gist
+  mode: abstractive
+  content: The opt-in wait_for_background_agents lets receive_response() yield later subagent results while the
+    CLI reports outstanding work. A shell command did not gain the same guarantee in the maintainer’s test.
+  structured:
+    interpretation: false
+    source_published_at: '2026-12-15'
+  source_refs:
+  - uri: https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.194
+    quote_or_span: New Features, wait_for_background_agents option.
+    ref_type: chunk
+  - uri: https://github.com/anthropics/claude-agent-sdk-python/pull/1620
+    quote_or_span: Summary and Test plan, delayed subagent and separate background shell command with the flag
+      off and on.
+    ref_type: chunk
+  - uri: https://github.com/anthropics/claude-agent-sdk-python/blob/v0.2.194/tests/test_receive_response_background.py
+    quote_or_span: Release-tagged test module, default/opt-in response boundary and no-state fallbacks.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-THREAD-source_gist
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-thread
+  lens_id: source_gist
+  mode: abstractive
+  content: deepagents-code 0.2.27 finds the most recent checkpoint naming an agent, allowing resume by ID past
+    tool-subrun checkpoints without the name.
+  structured:
+    interpretation: false
+    source_published_at: '2026-12-17'
+  source_refs:
+  - uri: https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.27
+    quote_or_span: Bug Fixes, first bullet, thread agent lookup.
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/deepagents/pull/8569
+    quote_or_span: Why it happened and Fix, before/after behavior of /threads -r and the existing picker.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-BUDGET-source_gist
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-budget
+  lens_id: source_gist
+  mode: abstractive
+  content: Python Agent Framework 1.29.0 adds an opt-in outer-loop budget for tokens, estimated cost and time
+    with seed usage. Token and cost limits are checked between completed passes. Child agents and judges require
+    extra accounting.
+  structured:
+    interpretation: false
+    source_published_at: '2026-12-18'
+  source_refs:
+  - uri: https://github.com/microsoft/agent-framework/releases/tag/python-1.29.0
+    quote_or_span: Added, agent-framework-core AgentLoopMiddleware budgets.
+    ref_type: chunk
+  - uri: https://github.com/microsoft/agent-framework/pull/10823
+    quote_or_span: Description, execution modes and ownership; optional rates or cost callback, seeded usage,
+      between-pass accounting.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-LAB-source_gist
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-lab
+  lens_id: source_gist
+  mode: abstractive
+  content: At Anthropic, output tokens spent on tasks estimated to take a person at least one workweek rose from
+    about 4% of output tokens in March to about 70% in October. This is the mix of output at one lab. Human-equivalent
+    duration was estimated.
+  structured:
+    interpretation: false
+    source_published_at: '2026-12-15'
+  source_refs:
+  - uri: https://www.anthropic.com/institute/scaling-agents
+    quote_or_span: Agent work is getting longer and more open-ended; Figure Share of output tokens, by task length
+      for a person; paragraph describing estimates and human guidance.
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified

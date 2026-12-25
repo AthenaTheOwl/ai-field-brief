@@ -57,7 +57,7 @@ Research checked 2026-05-22:
 ## Content hash
 
 - SHA-256 over `title + "\n" + canonical_url + "\n" + (body ?? "")` as
-  UTF-8. Output as lowercase hex. Length 64 — matches the schema's
+  UTF-8. Output as lowercase hex. Length 64, matches the schema's
   `minLength: 32` floor with headroom.
 
 ## Connector versioning
@@ -97,6 +97,6 @@ asserts every distinct registry type value is covered.
 - The Readability swap (`@mozilla/readability` + `jsdom`) once we
   measure heuristic-extractor recall against a 50-article corpus
   (spec 0003 follow-up).
-- ETag + Last-Modified caching shape — the runner owns the cache;
+- ETag + Last-Modified caching shape: the runner owns the cache;
   the connector only sees fresh bytes.
-- Per-source-type backoff curves — booked for the spec 0003 runner.
+- Per-source-type backoff curves: booked for the spec 0003 runner.

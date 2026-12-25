@@ -25,6 +25,8 @@ I9  summary.cells_verified_passed matches the verified-cell count
 
 from __future__ import annotations
 
+import subprocess
+import sys
 from pathlib import Path
 from typing import Iterator
 
@@ -53,6 +55,18 @@ KNOWN_SUMMARY_DRIFT = {
 def iter_cells_files() -> Iterator[Path]:
     for p in sorted(BRIEFS.rglob("matrix/cells.yaml")):
         yield p
+
+
+def test_matrix_validator_fails_without_yaml() -> None:
+    # Isolated Python without site-packages reproduces a fresh checkout before setup.
+    result = subprocess.run(
+        [sys.executable, "-I", "-S", str(REPO / "scripts" / "validate_matrix_cells.py")],
+        capture_output=True,
+        text=True,
+    )
+    assert result.returncode == 1
+    assert "python -m pip install PyYAML" in result.stderr
+    assert "validate_matrix_cells OK" not in result.stdout
 
 
 def _load(path: Path) -> dict:

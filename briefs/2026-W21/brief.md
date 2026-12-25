@@ -13,7 +13,7 @@ Last quarter's LLM cost line: rerun it under the new Flash pricing now. Worked n
 
 ---
 
-## Anthropic acquires Stainless — pin your SDK versions this week
+## Anthropic acquires Stainless: pin your SDK versions this week
 
 **What changed.** Stainless makes the OpenAPI-to-SDK generation tooling
 behind the Anthropic Python and TypeScript clients. OpenAI is also a
@@ -36,7 +36,7 @@ its own signal.
    silently re-shapes an error, the contract test fails before your
    users do.
 3. Read the next two Anthropic SDK changelogs end-to-end. Watch for
-   "improved error handling" and "default timeout adjusted" — these
+   "improved error handling" and "default timeout adjusted". These
    are the cheap-to-write phrases that quietly break in-flight code.
 
 ```ts
@@ -102,7 +102,7 @@ keep the dependency test.
 ---
 
 **Confidence:** medium
-## KPMG, PwC, Gates in five days — build the AI incident playbook before someone asks for it
+## KPMG, PwC, Gates in five days: build the AI incident playbook before someone asks for it
 
 **What changed.** Three deployment headlines between May 14 and May 19.
 The Gates partnership combines $200M in grants, usage credits, and
@@ -164,7 +164,7 @@ vendor get pulled into roles the contract did not staff.
 
 **Transferable principle:** When a vendor tool crosses an
 organizational scale threshold, the runbook around it has to be
-rewritten before the first incident — not after. Same pattern held for
+rewritten before the first incident, not after. Same pattern held for
 Slack rollouts past 10k seats in 2015, for Workday rollouts at large
 firms in 2019, and for cloud-IAM rollouts at financial firms in 2020.
 
@@ -193,7 +193,7 @@ gaps. No publicly reported incident tells us little about coverage.
 ---
 
 **Confidence:** medium
-## Project Glasswing — add five items to your AI vendor review
+## Project Glasswing: add five items to your AI vendor review
 
 **What changed.** Anthropic published an update on a collaborative
 effort to secure critical software infrastructure across major
@@ -212,9 +212,9 @@ the vendor's audit log.
 vendor review, and refuse "industry-standard" as an answer to any of
 them.
 
-1. **SOC2 Type II — report date and audit firm.** The date matters as
+1. **SOC2 Type II: report date and audit firm.** The date matters as
    much as the report. A 2024 report on a 2026 stack is theater.
-2. **DPA terms.** Specifically — sub-processor list, data-residency
+2. **DPA terms.** Specifically: sub-processor list, data-residency
    options, deletion-on-request SLA, audit-log retention period.
 3. **Model-isolation guarantee.** Is your tenant data ever used for
    training? Eval suites? Red-teaming?
@@ -248,7 +248,7 @@ api_key_compromise_sla_seconds: <int>  # proposed target: < 60; approve per risk
 ```
 
 **Systems map:** AI vendors now occupy the role cloud vendors filled
-around 2014 — the security and compliance posture becomes the product
+around 2014: the security and compliance posture becomes the product
 in the customer's eyes before any single feature does. The review
 question moves from "is the model good" to "can I audit and revoke."
 
@@ -284,7 +284,7 @@ read.
 ---
 
 **Confidence:** medium
-## Gemini 3.5 Flash GA — rerun your unit economics this week
+## Gemini 3.5 Flash GA: rerun your unit economics this week
 
 **What changed.** Google launched Gemini 3.5 Flash to general availability
 and made it the default in the Gemini app and AI Mode in Search.
@@ -339,8 +339,8 @@ This is a proposed comparison, not a measured Q2 bill.
 
   - Minimum viable: pull last quarter's LLM cost line into a sheet and
     rerun the column under Flash 3.5 pricing at current call volume.
-  - Mid: add two adjacent columns — Flash 3.5 at +30% volume and a
-    mixed OSS/managed scenario — so the next routing decision is
+  - Mid: add two adjacent columns: Flash 3.5 at +30% volume and a
+    mixed OSS/managed scenario, so the next routing decision is
     informed by three rows, not one.
   - Full: rebuild model selection as a per-route choice priced
     against each model's input + output rates, gross margin per route
@@ -355,7 +355,7 @@ This is a proposed comparison, not a measured Q2 bill.
 ---
 
 **Confidence:** medium
-## Simon Willison's *Last Six Months in LLMs* — forward to one specific person
+## Simon Willison's *Last Six Months in LLMs*: forward to one specific person
 
 **What changed.** Simon published annotated slides from a PyCon US
 lightning talk covering November 2025 through May 2026.
@@ -398,7 +398,7 @@ keep it as a conversation. A decision-quality claim needs more.
   - Mid: hold the 15-minute discussion against the suggested prompt;
     name one decision in flight that each teammate would revisit
     after the talk.
-  - Full: standardize a quarterly "priors review" — one annotated
+  - Full: standardize a quarterly "priors review", with one annotated
     talk or post per quarter, 15 minutes per teammate, named
     decisions revisited as the output.
   - Monitoring: decisions explicitly revisited after the discussion;
@@ -413,7 +413,7 @@ keep it as a conversation. A decision-quality claim needs more.
 ## Three more, in shorter form
 
 **Eugene Yan, *How to Work and Compound with AI*** (May 3). Four
-frames — context infrastructure, taste configuration, verification,
+frames: context infrastructure, taste configuration, verification,
 delegation. For most builders the one that does the work is **context
 infrastructure**: the persistent decisions, preferences, and
 constraints you re-feed the agent so it doesn't relearn your taste
@@ -468,7 +468,7 @@ the case named in the issue.
 ```
 
 Run this against 20 PRs from your archive. If the judge disagrees with
-your team on more than 20% of them, the judge prompt is wrong — or
+your team on more than 20% of them, the judge prompt is wrong, or
 your team's review bar is. Either answer is useful.
 [hamel.dev/blog/posts/evals-skills](https://hamel.dev/blog/posts/evals-skills/index.html)
 
@@ -476,7 +476,7 @@ your team's review bar is. Either answer is useful.
 
 **Simon Willison, *Datasette Agent*** (May 21). Three years of work on
 the `llm` library, finally merged with Datasette. The artifact is
-small next to the time horizon — Simon's personal infra has compounded
+small next to the time horizon. Simon's personal infra has compounded
 for 23 years, which Karpathy publicly flagged this week. Most readers
 can't copy the path. The discipline behind it is the part that
 travels: pick one personal tool you intend to own for the next five
@@ -487,7 +487,7 @@ years, and treat the upkeep as a non-negotiable monthly hour.
 
 **Systems map (for the three shorter picks):** Each of Eugene Yan,
 Hamel Husain, and Simon Willison points at the same upstream
-mechanism — durable AI work compounds when a small persistent
+mechanism: durable AI work compounds when a small persistent
 artifact carries the context an agent or a team would otherwise have
 to relearn. Context-infrastructure files, LLM-as-judge eval prompts,
 and decade-spanning personal tooling are three instances of the same
@@ -513,11 +513,11 @@ preference than a system.
     or `CLAUDE.md`, an LLM-as-judge eval prompt for one failure
     mode, or one personal tool's monthly upkeep slot) and ship it
     before Friday.
-  - Mid: run all three in parallel — keep the `AGENTS.md` under 200
+  - Mid: run all three in parallel: keep the `AGENTS.md` under 200
     lines, run the judge prompt against 20 historical responses, and
     book the monthly upkeep hour on the calendar as a recurring
     event.
-  - Full: treat each artifact as a versioned control surface — the
+  - Full: treat each artifact as a versioned control surface: the
     `AGENTS.md` lives next to the code under PR review, the eval
     prompt sits in CI on a sampled subset of PRs, and the personal
     tool gets a quarterly retrospective on what the monthly hour

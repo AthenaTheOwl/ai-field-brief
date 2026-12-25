@@ -70,11 +70,11 @@ workspace_id and org_id.
 
 ## alternatives
 
-- Log to stdout or a separate logging service — external vendor
+- Log to stdout or a separate logging service: external vendor
   controls retention and access.
-- Direct inserts at each call site — a schema change touches every
+- Direct inserts at each call site: a schema change touches every
   call.
-- One audit table per workspace — explodes the schema and loses
+- One audit table per workspace, which explodes the schema and loses
   org-scoped events.
 
 ## rationale
@@ -86,13 +86,13 @@ row shape cover org-scoped and workspace-scoped events.
 
 ## evidence
 
-- `specs/0001-foundation/requirements.md` — R-FND-011 acceptance.
-- `packages/db/src/schema/audit.ts` — `audit_events` table with
+- `specs/0001-foundation/requirements.md`: R-FND-011 acceptance.
+- `packages/db/src/schema/audit.ts`: `audit_events` table with
   nullable workspace_id and org_id, jsonb before / after, ip + ua.
-- `packages/db/src/queries/audit.ts` — `log()` helper with
+- `packages/db/src/queries/audit.ts`: `log()` helper with
   `AuditScopeError` on missing actorUserId, action, targetType, or
   scope.
-- `packages/db/src/test/tenant-scoping.test.ts` — vitest covers
+- `packages/db/src/test/tenant-scoping.test.ts`: vitest covers
   the missing-args throw paths.
 
 ## rollback

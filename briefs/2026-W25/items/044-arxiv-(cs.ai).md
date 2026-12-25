@@ -12,6 +12,6 @@
 
 **Why matters:** Stepwise-verification + agent-agnostic env is the eval shape the rest of the field will copy. Worth using as a template if your control plane needs to compare role implementations head-to-head.
 
-**Try:** Adopt SciAgentArena's stepwise-verification shape for one of your own internal evals — split a single task into 3-5 checkpoint assertions instead of one final score.
+**Try:** Adopt SciAgentArena's stepwise-verification shape for one of your own internal evals: split a single task into 3-5 checkpoint assertions instead of one final score.
 
 **Related thread:** eval discipline shift

@@ -67,11 +67,11 @@ Spec 0010 later extends the gate set to eight.
 
 ## alternatives
 
-- Voice + spec gates only — schema and registry drift surfaces only
+- Voice + spec gates only: schema and registry drift surfaces only
   through downstream breakage.
-- Gates as warnings, not blockers — warnings that do not block get
+- Gates as warnings, not blockers. Warnings that do not block get
   ignored.
-- Single mega-script wrapper — hides which gate failed in the GitHub
+- Single mega-script wrapper: hides which gate failed in the GitHub
   UI.
 
 ## rationale
@@ -82,14 +82,14 @@ dependency-vulnerability bug classes the project commits to.
 
 ## evidence
 
-- `.github/workflows/ci.yml` — `gates` job runs the python set;
+- `.github/workflows/ci.yml`: `gates` job runs the python set;
   `node` job runs the turbo pipeline; `security` job runs `pnpm
   audit` plus gitleaks.
-- `scripts/spec_check.py` — structural check across spec ledgers.
-- `scripts/voice_lint.py` — banlist + structural rules.
-- `scripts/validate_schemas.py` — JSON Schema validation across
+- `scripts/spec_check.py`: structural check across spec ledgers.
+- `scripts/voice_lint.py`: banlist + structural rules.
+- `scripts/validate_schemas.py`: JSON Schema validation across
   `*.schema.json`.
-- `scripts/validate_registry.py` — sources/registry.yaml shape check.
+- `scripts/validate_registry.py`: sources/registry.yaml shape check.
 
 ## rollback
 

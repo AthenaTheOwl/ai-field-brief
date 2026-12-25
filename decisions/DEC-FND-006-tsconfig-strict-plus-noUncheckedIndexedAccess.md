@@ -65,11 +65,11 @@ base. CI runs `pnpm typecheck` across the workspace.
 
 ## alternatives
 
-- Strict mode only without `noUncheckedIndexedAccess` — hides the
+- Strict mode only without `noUncheckedIndexedAccess`, which hides the
   off-by-one / missing-key bug class.
-- Per-package tsconfig with no shared base — drift surfaces only
+- Per-package tsconfig with no shared base: drift surfaces only
   through cross-package imports.
-- Loose mode with a lint rule — lint misses what the type checker
+- Loose mode with a lint rule: lint misses what the type checker
   catches.
 
 ## rationale
@@ -80,11 +80,11 @@ every package inherits for free.
 
 ## evidence
 
-- `specs/0001-foundation/requirements.md` — R-FND-006 acceptance.
-- `tsconfig.base.json` — `strict: true`,
+- `specs/0001-foundation/requirements.md`: R-FND-006 acceptance.
+- `tsconfig.base.json`: `strict: true`,
   `noUncheckedIndexedAccess: true`, `noImplicitOverride: true`.
-- `apps/web/tsconfig.json` — `extends: ../../tsconfig.base.json`.
-- `packages/db/tsconfig.json` — same extends; CI typecheck passes.
+- `apps/web/tsconfig.json`: `extends: ../../tsconfig.base.json`.
+- `packages/db/tsconfig.json`: same extends; CI typecheck passes.
 
 ## rollback
 

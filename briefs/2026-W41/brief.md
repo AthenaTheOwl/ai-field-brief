@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W41-clean-exit-failures
 
 # Agents flagged a plausible wrong value from a tool in fifty-nine percent of trials, and a problem that was not there in twenty-seven.
 
-**Week 41 through 2026-10-09 - Vol. 24**
+**Week 41 through 2026-10-09, Vol. 24**
 
 ## Field thesis
 

@@ -1,0 +1,40 @@
+{
+  "divergences": [],
+  "head_check": {
+    "current_head": "ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3",
+    "match": true,
+    "recorded_sha": "ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3"
+  },
+  "outputs_check": {
+    "all_ok": true,
+    "details": [
+      {
+        "artifact_id": "repo://ai-field-brief@ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3/briefs/2026-W48/brief.md",
+        "exists": true,
+        "hash_recorded": false
+      },
+      {
+        "artifact_id": "repo://ai-field-brief@ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3/briefs/2026-W48/meta.yaml",
+        "exists": true,
+        "hash_recorded": false
+      }
+    ]
+  },
+  "packet_ref": "ops/replay-records/run-w48-20261208/e7b172ac-a6a4-44d2-a8ef-f9654b7deeae.json",
+  "prompt_snapshot_hash_check": {
+    "current": "3c96e298eb00de639424569c650b43984a03b1ee702d7768629d7aa5f14bc6dc",
+    "match": true,
+    "recorded": "3c96e298eb00de639424569c650b43984a03b1ee702d7768629d7aa5f14bc6dc"
+  },
+  "replay_equivalent": true,
+  "replay_event_id": "e7b172ac-a6a4-44d2-a8ef-f9654b7deeae",
+  "replay_method": "equivalence",
+  "replay_timestamp": "2026-12-08T14:32:34Z",
+  "run_id": "run-w48-20261208",
+  "spec_id": "specs/0007-publishing/",
+  "tool_schemas_snapshot_hash_check": {
+    "current": "0485846176d2661285a229dea99084b5454ea96346607818a685ef86f8701b7c",
+    "match": true,
+    "recorded": "0485846176d2661285a229dea99084b5454ea96346607818a685ef86f8701b7c"
+  }
+}

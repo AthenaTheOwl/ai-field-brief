@@ -1,0 +1,486 @@
+[
+ {
+  "id": "anthropic-news",
+  "url": "https://www.anthropic.com/news",
+  "status": "ok",
+  "hits": [
+   {
+    "date_text": "Dec 5, 2026",
+    "title": "Announcements",
+    "url": "https://www.anthropic.com/news/announcements",
+    "how": "index text near link"
+   },
+   {
+    "date_text": "Dec 5, 2026",
+    "title": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers ",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "how": "index text near link"
+   }
+  ],
+  "kind": "html"
+ },
+ {
+  "id": "anthropic-engineering",
+  "url": "https://www.anthropic.com/engineering",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 3
+ },
+ {
+  "id": "claude-blog",
+  "url": "https://claude.com/blog",
+  "status": "ok",
+  "hits": [
+   {
+    "date_text": "Dec 8, 2026",
+    "title": "Article Dec 8, 2026 Claude Tag is now generally available in Slack Tag @Claude in Slack like a teammate or have it monit",
+    "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+    "how": "index text near link"
+   },
+   {
+    "date_text": "Dec 8, 2026",
+    "title": "Article Dec 8, 2026 Workload Authorization Grant: an open standard for secure agent access Claude Managed Agents Claude ",
+    "url": "https://claude.com/resources/articles/workload-authorization-grant",
+    "how": "index text near link"
+   },
+   {
+    "date_text": "Dec 8, 2026",
+    "title": "Article Dec 8, 2026 Bringing QuickBooks Financial Platform into Claude Intuit’s QuickBooks and Accountant Suite plugins ",
+    "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+    "how": "index text near link"
+   },
+   {
+    "date_text": "Dec 7, 2026",
+    "title": "Article Dec 7, 2026 How Anthropic's engineers turn ideas into AI agents The process our forward deployed engineers use t",
+    "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents",
+    "how": "index text near link"
+   }
+  ],
+  "kind": "html"
+ },
+ {
+  "id": "anthropic-alignment",
+  "url": "https://alignment.anthropic.com",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "openai-news",
+  "url": "https://openai.com/news",
+  "status": "ok",
+  "hits": [
+   {
+    "date_text": "Dec 8, 2026",
+    "title": "Scaling a coordinated response to critical vulnerabilities Security Dec 8, 2026",
+    "url": "https://openai.com/index/vulnerability-response-with-ai/",
+    "how": "index text near link"
+   },
+   {
+    "date_text": "Dec 8, 2026",
+    "title": "Millennium expands access to OpenAI models and expertise Company Dec 8, 2026",
+    "url": "https://openai.com/index/millennium-expands-openai-access/",
+    "how": "index text near link"
+   },
+   {
+    "date_text": "Dec 5, 2026",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography Security Dec 5, 2026",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "how": "index text near link"
+   }
+  ],
+  "kind": "html"
+ },
+ {
+  "id": "openai-research",
+  "url": "https://openai.com/research",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "deepmind-blog",
+  "url": "https://deepmind.google/discover/blog/",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "google-ai-blog",
+  "url": "https://research.google/blog/",
+  "status": "ok",
+  "hits": [
+   {
+    "date_text": "December 8, 2026",
+    "title": "December 8, 2026 Global models, local rivers: our flood forecasting pilot with the WMO Climate & Sustainability · Earth ",
+    "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+    "how": "index text near link"
+   }
+  ],
+  "kind": "html"
+ },
+ {
+  "id": "google-research-blog",
+  "url": "https://research.google/blog/rss/",
+  "status": "ok",
+  "hits": [
+   {
+    "date": "2026-12-08",
+    "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
+    "url": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/",
+    "how": "feed date"
+   }
+  ],
+  "kind": "feed"
+ },
+ {
+  "id": "aws-ml-blog",
+  "url": "https://aws.amazon.com/blogs/machine-learning/",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "aws-open-source-blog",
+  "url": "https://aws.amazon.com/blogs/opensource/",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "huggingface-blog",
+  "url": "https://huggingface.co/blog",
+  "status": "ok",
+  "hits": [
+   {
+    "date_text": "December 8, 2026",
+    "title": "SPECTER3: Embeddings for scientific search and patent retrieval 10 December 8, 2026",
+    "url": "https://huggingface.co/blog/allenai/specter3",
+    "how": "index text near link"
+   },
+   {
+    "date_text": "December 8, 2026",
+    "title": "security announcement Post-quantum SSH on the Hub 50 December 8, 2026",
+    "url": "https://huggingface.co/blog/ssh-post-quantum",
+    "how": "index text near link"
+   },
+   {
+    "date_text": "December 7, 2026",
+    "title": "rl trl agents Harness Adapters for All, Now! 74 December 7, 2026",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "how": "index text near link"
+   }
+  ],
+  "kind": "html"
+ },
+ {
+  "id": "langchain-blog",
+  "url": "https://www.langchain.com/blog",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 4
+ },
+ {
+  "id": "google-developers-ai-blog",
+  "url": "https://developers.googleblog.com/en/search/?query=agents",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "llamaindex-blog",
+  "url": "https://www.llamaindex.ai/blog",
+  "status": "ok",
+  "hits": [
+   {
+    "date_text": "Dec 7, 2026",
+    "title": "Dec 7, 2026 Engineering Why document benchmarks need to keep evolving Read",
+    "url": "https://www.llamaindex.ai/blog/evaluation-how-good-is-a-parse",
+    "how": "index text near link"
+   }
+  ],
+  "kind": "html"
+ },
+ {
+  "id": "mcp-official-blog",
+  "url": "https://blog.modelcontextprotocol.io/",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "cloudflare-agents-changelog",
+  "url": "https://developers.cloudflare.com/changelog/product/agents/",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 3
+ },
+ {
+  "id": "openai-api-changelog",
+  "url": "https://developers.openai.com/api/docs/changelog",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "claude-platform-release-notes",
+  "url": "https://platform.claude.com/docs/en/release-notes/api",
+  "status": "ok",
+  "hits": [
+   {
+    "date_text": "December 8, 2026",
+    "title": "complete CHANGELOG.md",
+    "url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+    "how": "index text near link"
+   }
+  ],
+  "kind": "html"
+ },
+ {
+  "id": "microsoft-research-blog",
+  "url": "https://www.microsoft.com/en-us/research/blog/feed/",
+  "status": "ok",
+  "hits": [],
+  "kind": "feed"
+ },
+ {
+  "id": "microsoft-official-blog",
+  "url": "https://blogs.microsoft.com/feed/",
+  "status": "ok",
+  "hits": [
+   {
+    "date": "2026-12-08",
+    "title": "AI safety can’t wait—We need bold action now to protect the public",
+    "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+    "how": "feed date"
+   }
+  ],
+  "kind": "feed"
+ },
+ {
+  "id": "vercel-news",
+  "url": "https://vercel.com/blog/feed.xml",
+  "status": "ok",
+  "hits": [
+   {
+    "date": "2026-12-09",
+    "title": "Create custom monitors for Speed Insights and Web Analytics",
+    "url": "https://vercel.com/changelog/create-custom-monitors-for-speed-insights-and-web-analytics",
+    "how": "feed date"
+   },
+   {
+    "date": "2026-12-08",
+    "title": "Giving new grads tokens to build the future",
+    "url": "https://vercel.com/blog/giving-new-grads-tokens-to-build-the-future",
+    "how": "feed date"
+   },
+   {
+    "date": "2026-12-08",
+    "title": "Vercel Toolbar now supports custom commands",
+    "url": "https://vercel.com/changelog/vercel-toolbar-now-supports-custom-commands",
+    "how": "feed date"
+   },
+   {
+    "date": "2026-12-08",
+    "title": "Workflow SDK adds durable rate limits",
+    "url": "https://vercel.com/changelog/workflow-sdk-adds-durable-rate-limits",
+    "how": "feed date"
+   },
+   {
+    "date": "2026-12-08",
+    "title": "Gemini Nano Banana 3 now available on AI Gateway",
+    "url": "https://vercel.com/changelog/gemini-nano-banana-3-now-available-on-ai-gateway",
+    "how": "feed date"
+   },
+   {
+    "date": "2026-12-08",
+    "title": "Muse Ember 1.1 now available on AI Gateway for free",
+    "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+    "how": "feed date"
+   },
+   {
+    "date": "2026-12-07",
+    "title": "Stream a Vercel Sandbox desktop to your browser or chat client",
+    "url": "https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client",
+    "how": "feed date"
+   }
+  ],
+  "kind": "feed"
+ },
+ {
+  "id": "cursor-changelog",
+  "url": "https://cursor.com/changelog/rss.xml",
+  "status": "ok",
+  "hits": [
+   {
+    "date": "2026-12-07",
+    "title": "Multiplayer Agents Everywhere you Work",
+    "url": "https://cursor.com/changelog/multiplayer-slack",
+    "how": "feed date"
+   }
+  ],
+  "kind": "feed"
+ },
+ {
+  "id": "nvidia-dev-blog",
+  "url": "https://developer.nvidia.com/blog/",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 4
+ },
+ {
+  "id": "mistral-news",
+  "url": "https://mistral.ai/news/",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "meta-ai-blog",
+  "url": "https://ai.meta.com/blog/",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "meta-engineering",
+  "url": "https://engineering.fb.com/feed/",
+  "status": "ok",
+  "hits": [
+   {
+    "date": "2026-12-07",
+    "title": "Meta Is Contributing Velox to the Linux Foundation",
+    "url": "https://engineering.fb.com/2026/12/07/open-source/meta-is-contributing-velox-to-the-linux-foundation/",
+    "how": "feed date"
+   },
+   {
+    "date": "2026-12-07",
+    "title": "From Domain Expertise to AI Agents: Scaling Ads Inference Fleet Optimization at Meta",
+    "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/",
+    "how": "feed date"
+   }
+  ],
+  "kind": "feed"
+ },
+ {
+  "id": "simon-willison",
+  "url": "https://simonwillison.net",
+  "status": "ok",
+  "hits": [
+   {
+    "date_text": "Dec. 9, 2026",
+    "title": "november-2025-inflection",
+    "url": "https://simonwillison.net/tags/november-2025-inflection/",
+    "how": "index text near link"
+   },
+   {
+    "date_text": "Dec. 9, 2026",
+    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "how": "index text near link"
+   },
+   {
+    "date_text": "Dec. 7, 2026",
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "how": "index text near link"
+   }
+  ],
+  "kind": "html"
+ },
+ {
+  "id": "drew-breunig",
+  "url": "https://www.dbreunig.com/feed.xml",
+  "status": "ok",
+  "hits": [],
+  "kind": "feed"
+ },
+ {
+  "id": "hamel-husain",
+  "url": "https://hamel.dev",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "chip-huyen",
+  "url": "https://huyenchip.com/feed",
+  "status": "ok",
+  "hits": [],
+  "kind": "feed"
+ },
+ {
+  "id": "swyx-blog",
+  "url": "https://www.swyx.io/rss.xml",
+  "status": "ok",
+  "hits": [
+   {
+    "date": "2026-12-06",
+    "title": "AIE Sydney: Amazing Aussie Tech History",
+    "url": "https://swyx.io/aie-sydney-amazing-aussie-tech-history",
+    "how": "feed date"
+   }
+  ],
+  "kind": "feed"
+ },
+ {
+  "id": "addy-osmani",
+  "url": "https://addyosmani.com/blog/",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ },
+ {
+  "id": "lilianweng-blog-rss",
+  "url": "https://lilianweng.github.io/index.xml",
+  "status": "ok",
+  "hits": [],
+  "kind": "feed"
+ },
+ {
+  "id": "karpathy-bearblog",
+  "url": "https://karpathy.bearblog.dev/feed/",
+  "status": "ok",
+  "hits": [],
+  "kind": "feed"
+ },
+ {
+  "id": "redis-ai-blog",
+  "url": "https://redis.io/blog/",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 6
+ },
+ {
+  "id": "replicate-blog",
+  "url": "https://replicate.com/blog/rss",
+  "status": "ok",
+  "hits": [],
+  "kind": "feed"
+ },
+ {
+  "id": "openai-harness-engineering",
+  "url": "https://openai.com/index/harness-engineering/",
+  "status": "ok",
+  "hits": [],
+  "kind": "html",
+  "in_window_text_dates": 0
+ }
+]

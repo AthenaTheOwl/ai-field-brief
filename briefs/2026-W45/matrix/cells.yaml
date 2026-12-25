@@ -1,0 +1,622 @@
+matrix_run_id: MTRX-W45-three-denominators
+generated_at: '2026-12-08T14:20:48Z'
+schema_ref: schemas/matrix_cell.schema.json
+profile_id: personal
+source_items:
+- src-w45-mom
+- src-w45-route
+- src-w45-thread
+- src-w45-lg
+lenses:
+- source_gist
+- claims_and_bets
+- mechanism_extraction
+- risk_and_caveats
+- reusable_pattern
+- adoption_action
+- systems_thinking
+- transferable_principle
+- falsification_test
+- repo_project_scan
+cells:
+- id: MTRX-W45-MOM-source_gist
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-mom
+  lens_id: source_gist
+  mode: abstractive
+  content: At 60 minutes per area, Mo averaged 269.3 matches against 1,396 labeled bugs across four apps. Codex
+    with GPT-6.1 Sol and Playwright MCP averaged 86.3, and the Terra setup with the same browser tool averaged
+    82.7. Those are totals across 20 areas, with runs averaged within each area. An hour for the whole suite
+    would buy a different experiment.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/README.md
+    quote_or_span: Results table, 60-minute Mo, Codex Sol/Playwright MCP and Terra/Playwright MCP rows; Grading
+      and Costs definitions
+    ref_type: chunk
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/results/2026-11-02.csv
+    quote_or_span: 60 min rows across Gitea, Metabase, Twenty and Saleor
+    ref_type: chunk
+  - uri: https://momentic.ai/blog/qa-bench
+    quote_or_span: Sections 1 and 3, test conditions, judge and publisher disclosure
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-MOM-claims_and_bets
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-mom
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: Momentic built the benchmark and sells Mo. The benchmark compares complete setups, with different
+    browser tooling and reporting obligations. Even at the narrow published prices, Terra buys nearly as many
+    matches as Sol with the same browser tool and a lower average cost per match. For a release decision, the
+    remaining list of known bugs matters more than either price.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/README.md
+    quote_or_span: Results table, 60-minute Mo, Codex Sol/Playwright MCP and Terra/Playwright MCP rows; Grading
+      and Costs definitions
+    ref_type: chunk
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/results/2026-11-02.csv
+    quote_or_span: 60 min rows across Gitea, Metabase, Twenty and Saleor
+    ref_type: chunk
+  - uri: https://momentic.ai/blog/qa-bench
+    quote_or_span: Sections 1 and 3, test conditions, judge and publisher disclosure
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-MOM-mechanism_extraction
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-mom
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: The grader matches reports to known bugs and rejected claims. Mo reached 19.3% recall and 84.2% precision.
+    Codex reached 6.2% and 86.0%. A report that matches neither list stays unclassified and drops out of the
+    precision calculation. A reader who treats 86% as the fraction of all submitted reports worth acting on
+    has quietly given the grader a promotion. The published cost columns use list-price tokens plus estimated
+    browser time for Codex, and the reported session spend for Mo. Sandbox and grading costs sit outside both.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/README.md
+    quote_or_span: Results table, 60-minute Mo, Codex Sol/Playwright MCP and Terra/Playwright MCP rows; Grading
+      and Costs definitions
+    ref_type: chunk
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/results/2026-11-02.csv
+    quote_or_span: 60 min rows across Gitea, Metabase, Twenty and Saleor
+    ref_type: chunk
+  - uri: https://momentic.ai/blog/qa-bench
+    quote_or_span: Sections 1 and 3, test conditions, judge and publisher disclosure
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-MOM-risk_and_caveats
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-mom
+  lens_id: risk_and_caveats
+  mode: critique
+  content: Mo’s reported session spend and Codex’s list-price tokens plus estimated browser time use different
+    accounting inputs. Neither includes the E2B sandbox or grading. The benchmark author sells Mo, and unmatched
+    reports sit outside precision.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/README.md
+    quote_or_span: Results table, 60-minute Mo, Codex Sol/Playwright MCP and Terra/Playwright MCP rows; Grading
+      and Costs definitions
+    ref_type: chunk
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/results/2026-11-02.csv
+    quote_or_span: 60 min rows across Gitea, Metabase, Twenty and Saleor
+    ref_type: chunk
+  - uri: https://momentic.ai/blog/qa-bench
+    quote_or_span: Sections 1 and 3, test conditions, judge and publisher disclosure
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-MOM-reusable_pattern
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-mom
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Keep the inventory of known faults alongside the invoice for finding them.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/README.md
+    quote_or_span: Results table, 60-minute Mo, Codex Sol/Playwright MCP and Terra/Playwright MCP rows; Grading
+      and Costs definitions
+    ref_type: chunk
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/results/2026-11-02.csv
+    quote_or_span: 60 min rows across Gitea, Metabase, Twenty and Saleor
+    ref_type: chunk
+  - uri: https://momentic.ai/blog/qa-bench
+    quote_or_span: Sections 1 and 3, test conditions, judge and publisher disclosure
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-MOM-adoption_action
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-mom
+  lens_id: adoption_action
+  mode: synthetic
+  content: Give two QA setups the same seeded UI build and 30 minutes each. Blind the reviewer to the setup.
+    Keep unmatched reports in a separate review queue.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/README.md
+    quote_or_span: Results table, 60-minute Mo, Codex Sol/Playwright MCP and Terra/Playwright MCP rows; Grading
+      and Costs definitions
+    ref_type: chunk
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/results/2026-11-02.csv
+    quote_or_span: 60 min rows across Gitea, Metabase, Twenty and Saleor
+    ref_type: chunk
+  - uri: https://momentic.ai/blog/qa-bench
+    quote_or_span: Sections 1 and 3, test conditions, judge and publisher disclosure
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-MOM-systems_thinking
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-mom
+  lens_id: systems_thinking
+  mode: synthetic
+  content: Seeded defects → product areas visited → reports written → grader matches → dollars per match and
+    fraction of seeds recovered.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/README.md
+    quote_or_span: Results table, 60-minute Mo, Codex Sol/Playwright MCP and Terra/Playwright MCP rows; Grading
+      and Costs definitions
+    ref_type: chunk
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/results/2026-11-02.csv
+    quote_or_span: 60 min rows across Gitea, Metabase, Twenty and Saleor
+    ref_type: chunk
+  - uri: https://momentic.ai/blog/qa-bench
+    quote_or_span: Sections 1 and 3, test conditions, judge and publisher disclosure
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-MOM-transferable_principle
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-mom
+  lens_id: transferable_principle
+  mode: interpretive
+  content: A lower inspection cost can reward a short tour of the easy shelves. Keep the list of locations the
+    inspector had a chance to visit.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/README.md
+    quote_or_span: Results table, 60-minute Mo, Codex Sol/Playwright MCP and Terra/Playwright MCP rows; Grading
+      and Costs definitions
+    ref_type: chunk
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/results/2026-11-02.csv
+    quote_or_span: 60 min rows across Gitea, Metabase, Twenty and Saleor
+    ref_type: chunk
+  - uri: https://momentic.ai/blog/qa-bench
+    quote_or_span: Sections 1 and 3, test conditions, judge and publisher disclosure
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-MOM-falsification_test
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-mom
+  lens_id: falsification_test
+  mode: synthetic
+  content: If the cheaper setup recovers the same distinct seeds, including the high-consequence ones, at the
+    same time limit on held-out areas, it wins both comparisons there.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/README.md
+    quote_or_span: Results table, 60-minute Mo, Codex Sol/Playwright MCP and Terra/Playwright MCP rows; Grading
+      and Costs definitions
+    ref_type: chunk
+  - uri: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/results/2026-11-02.csv
+    quote_or_span: 60 min rows across Gitea, Metabase, Twenty and Saleor
+    ref_type: chunk
+  - uri: https://momentic.ai/blog/qa-bench
+    quote_or_span: Sections 1 and 3, test conditions, judge and publisher disclosure
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-ROUTE-source_gist
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-route
+  lens_id: source_gist
+  mode: abstractive
+  content: Google’s comparison used 50 short, automatically graded coding questions. Gemini 3.8 Flash on low
+    thinking answered all 50 correctly. A Jev classifier routing between Flash-Lite and low-thinking Flash also
+    answered all 50 correctly, with lower reported cost and response time. The simpler baseline had already
+    settled the accuracy contest.
+  structured:
+    source_published_at: '2026-11-03'
+    interpretation: false
+  source_refs:
+  - uri: https://developers.googleblog.com/en/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/
+    quote_or_span: Sections 1, 3 and 4, 16 development prompts, 34 held-out prompts, one-run limitation and
+      cache discussion
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-ROUTE-claims_and_bets
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-route
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: One run per setup on short prompts leaves room for a reversal. An agent that sends a large shared
+    prefix can lose cache savings as it changes models. Price the classifier, retries and cache misses against
+    correct answers before buying a new moving part.
+  structured:
+    source_published_at: '2026-11-03'
+    interpretation: true
+  source_refs:
+  - uri: https://developers.googleblog.com/en/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/
+    quote_or_span: Sections 1, 3 and 4, 16 development prompts, 34 held-out prompts, one-run limitation and
+      cache discussion
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-ROUTE-mechanism_extraction
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-route
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: A length-and-keyword rule agreed with the authors’ difficulty labels on 15 of the 16 prompts used
+    to design it. Frozen, it agreed on 70.6% of the next 34. A long traceback can contain a one-step question.
+    On the answer sheet the rule-based router finished at 48 of 50.
+  structured:
+    source_published_at: '2026-11-03'
+    interpretation: false
+  source_refs:
+  - uri: https://developers.googleblog.com/en/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/
+    quote_or_span: Sections 1, 3 and 4, 16 development prompts, 34 held-out prompts, one-run limitation and
+      cache discussion
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-ROUTE-risk_and_caveats
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-route
+  lens_id: risk_and_caveats
+  mode: critique
+  content: The study used hand-labeled difficulty and one run on 50 short questions. Warm multi-turn prefixes
+    were outside the experiment.
+  structured:
+    source_published_at: '2026-11-03'
+    interpretation: true
+  source_refs:
+  - uri: https://developers.googleblog.com/en/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/
+    quote_or_span: Sections 1, 3 and 4, 16 development prompts, 34 held-out prompts, one-run limitation and
+      cache discussion
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-ROUTE-reusable_pattern
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-route
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Put the cheapest single configuration that meets the quality bar on the same scorecard as the router.
+  structured:
+    source_published_at: '2026-11-03'
+    interpretation: true
+  source_refs:
+  - uri: https://developers.googleblog.com/en/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/
+    quote_or_span: Sections 1, 3 and 4, 16 development prompts, 34 held-out prompts, one-run limitation and
+      cache discussion
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-ROUTE-adoption_action
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-route
+  lens_id: adoption_action
+  mode: synthetic
+  content: Replay a frozen mix of short extractions and long, shared-prefix tasks through the current model
+    and a candidate router. Use identical expected answers and include the classifier charge.
+  structured:
+    source_published_at: '2026-11-03'
+    interpretation: true
+  source_refs:
+  - uri: https://developers.googleblog.com/en/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/
+    quote_or_span: Sections 1, 3 and 4, 16 development prompts, 34 held-out prompts, one-run limitation and
+      cache discussion
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-ROUTE-systems_thinking
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-route
+  lens_id: systems_thinking
+  mode: synthetic
+  content: Prompt shape → routing choice → model and cache used → answer graded → total spend divided by accepted
+    answers.
+  structured:
+    source_published_at: '2026-11-03'
+    interpretation: true
+  source_refs:
+  - uri: https://developers.googleblog.com/en/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/
+    quote_or_span: Sections 1, 3 and 4, 16 development prompts, 34 held-out prompts, one-run limitation and
+      cache discussion
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-ROUTE-transferable_principle
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-route
+  lens_id: transferable_principle
+  mode: interpretive
+  content: Sorting work earns its keep only when the saving exceeds the cost of classifying and sending it onward.
+  structured:
+    source_published_at: '2026-11-03'
+    interpretation: true
+  source_refs:
+  - uri: https://developers.googleblog.com/en/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/
+    quote_or_span: Sections 1, 3 and 4, 16 development prompts, 34 held-out prompts, one-run limitation and
+      cache discussion
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-ROUTE-falsification_test
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-route
+  lens_id: falsification_test
+  mode: synthetic
+  content: If the low-thinking baseline costs less per accepted answer after warm-cache runs, the short-prompt
+    result gives this workload no reason to add the router.
+  structured:
+    source_published_at: '2026-11-03'
+    interpretation: true
+  source_refs:
+  - uri: https://developers.googleblog.com/en/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/
+    quote_or_span: Sections 1, 3 and 4, 16 development prompts, 34 held-out prompts, one-run limitation and
+      cache discussion
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-THREAD-source_gist
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-thread
+  lens_id: source_gist
+  mode: abstractive
+  content: Anthropic’s public beta lets a client send the new messages and the previous response ID on the next
+    turn. In Claude Code, Anthropic reported roughly 35% lower median time to first token on requests with 500,000
+    to one million tokens. Claude still reads the conversation each turn. Token usage stays the same.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: false
+  source_refs:
+  - uri: https://claude.com/resources/articles/message-threads
+    quote_or_span: How message threads works, median TTFT cohort, transmission and token usage
+    ref_type: chunk
+  - uri: https://platform.claude.com/docs/en/build-with-claude/message-threads
+    quote_or_span: Continue a thread and thread_not_found recovery. Consulted for implementation detail, not
+      to date the launch.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-THREAD-claims_and_bets
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-thread
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: A transport saving belongs on a latency chart. The recovery bill belongs to whoever writes the client.
+    A short thread ID is a pleasant thing to keep until it becomes the only thing you kept.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://claude.com/resources/articles/message-threads
+    quote_or_span: How message threads works, median TTFT cohort, transmission and token usage
+    ref_type: chunk
+  - uri: https://platform.claude.com/docs/en/build-with-claude/message-threads
+    quote_or_span: Continue a thread and thread_not_found recovery. Consulted for implementation detail, not
+      to date the launch.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-THREAD-mechanism_extraction
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-thread
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: The server holds the previous conversation in memory. At launch Anthropic documented five minutes
+    of idle time before expiry. A client that keeps the transcript can send the full conversation again. Tool
+    results belong in that transcript. Rerunning a tool to rediscover yesterday’s result is a different operation.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: false
+  source_refs:
+  - uri: https://claude.com/resources/articles/message-threads
+    quote_or_span: How message threads works, median TTFT cohort, transmission and token usage
+    ref_type: chunk
+  - uri: https://platform.claude.com/docs/en/build-with-claude/message-threads
+    quote_or_span: Continue a thread and thread_not_found recovery. Consulted for implementation detail, not
+      to date the launch.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-THREAD-risk_and_caveats
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-thread
+  lens_id: risk_and_caveats
+  mode: critique
+  content: The 35% median comes from Anthropic’s Claude Code cohort of long requests. It measures first-token
+    delay, not whole-run savings.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://claude.com/resources/articles/message-threads
+    quote_or_span: How message threads works, median TTFT cohort, transmission and token usage
+    ref_type: chunk
+  - uri: https://platform.claude.com/docs/en/build-with-claude/message-threads
+    quote_or_span: Continue a thread and thread_not_found recovery. Consulted for implementation detail, not
+      to date the launch.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-THREAD-reusable_pattern
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-thread
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Test the long request that follows an idle gap as well as the small request that follows a busy turn.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://claude.com/resources/articles/message-threads
+    quote_or_span: How message threads works, median TTFT cohort, transmission and token usage
+    ref_type: chunk
+  - uri: https://platform.claude.com/docs/en/build-with-claude/message-threads
+    quote_or_span: Continue a thread and thread_not_found recovery. Consulted for implementation detail, not
+      to date the launch.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-THREAD-adoption_action
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-thread
+  lens_id: adoption_action
+  mode: synthetic
+  content: Use a synthetic two-turn transcript on an approved endpoint. Record request bytes, time to first
+    token and input tokens. Have a local stub return a thread-not-found error after the first turn and count
+    any repeated tool calls.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://claude.com/resources/articles/message-threads
+    quote_or_span: How message threads works, median TTFT cohort, transmission and token usage
+    ref_type: chunk
+  - uri: https://platform.claude.com/docs/en/build-with-claude/message-threads
+    quote_or_span: Continue a thread and thread_not_found recovery. Consulted for implementation detail, not
+      to date the launch.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-THREAD-systems_thinking
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-thread
+  lens_id: systems_thinking
+  mode: synthetic
+  content: Full first turn → server-held transcript → delta on continuation → smaller upload. Expiry → replay
+    saved messages and results → new thread.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://claude.com/resources/articles/message-threads
+    quote_or_span: How message threads works, median TTFT cohort, transmission and token usage
+    ref_type: chunk
+  - uri: https://platform.claude.com/docs/en/build-with-claude/message-threads
+    quote_or_span: Continue a thread and thread_not_found recovery. Consulted for implementation detail, not
+      to date the launch.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-THREAD-transferable_principle
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-thread
+  lens_id: transferable_principle
+  mode: interpretive
+  content: A short-lived server handle can save a trip across the network. Recovery still needs an owner with
+    a durable copy.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://claude.com/resources/articles/message-threads
+    quote_or_span: How message threads works, median TTFT cohort, transmission and token usage
+    ref_type: chunk
+  - uri: https://platform.claude.com/docs/en/build-with-claude/message-threads
+    quote_or_span: Continue a thread and thread_not_found recovery. Consulted for implementation detail, not
+      to date the launch.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-THREAD-falsification_test
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-thread
+  lens_id: falsification_test
+  mode: synthetic
+  content: If a representative session spends its time generating the answer, or expires between most turns,
+    the reported first-token gain may buy little end-to-end time.
+  structured:
+    source_published_at: '2026-11-02'
+    interpretation: true
+  source_refs:
+  - uri: https://claude.com/resources/articles/message-threads
+    quote_or_span: How message threads works, median TTFT cohort, transmission and token usage
+    ref_type: chunk
+  - uri: https://platform.claude.com/docs/en/build-with-claude/message-threads
+    quote_or_span: Continue a thread and thread_not_found recovery. Consulted for implementation detail, not
+      to date the launch.
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W45-LG-scout
+  matrix_run_id: MTRX-W45-three-denominators
+  source_item_id: src-w45-lg
+  lens_id: repo_project_scan
+  mode: synthetic
+  content: LangGraph’s Python SDK 0.4.14 exposes `strict_resume` on thread runs. On a supporting server, a second
+    tab answering an interrupt already handled by the first receives an error and the thread keeps its state.
+    An older server can ignore the flag. Spend 30 minutes answering one synthetic interrupt from two tabs. Promote
+    the flag after observing both the rejected second answer and the unchanged thread. Drop the proposal for
+    any deployed server that silently accepts it.
+  structured:
+    source_published_at: '2026-11-06'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/pull/9599
+    quote_or_span: 'Opening three paragraphs: behavior of strict_resume, old servers and stateless calls'
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.14
+    quote_or_span: 'Changes since sdk==0.4.13, entry for #9599'
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified

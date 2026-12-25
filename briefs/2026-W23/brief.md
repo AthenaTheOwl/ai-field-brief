@@ -12,7 +12,7 @@ meta:
 
 # The week replay became the operating contract
 
-**week of 2026-06-01 - audience: builder-tpms thinking about AI - vol. 001**
+**week of 2026-06-01 (audience: builder-tpms thinking about AI), vol. 001**
 
 ## Field thesis
 
@@ -22,7 +22,7 @@ Catch-up issue. Six Top signals, 24 verified cells, three Action packets.
 
 ## Top signals
 
-### 1. OpenAI Agents SDK sandbox + RunState - replay moves into the runtime
+### 1. OpenAI Agents SDK sandbox + RunState: replay moves into the runtime
 
 **Source:** [OpenAI, "The next evolution of the Agents SDK"](https://openai.com/index/the-next-evolution-of-the-agents-sdk/)
 
@@ -82,7 +82,7 @@ of truth.
 
 ---
 
-### 2. Codex role plugins + knowledge-work report - artifact work moves outside engineering
+### 2. Codex role plugins + knowledge-work report: artifact work moves outside engineering
 
 **Source:** [OpenAI, "Codex for every role, tool, and workflow"](https://openai.com/index/codex-for-every-role-tool-workflow/) and [OpenAI, "Codex is becoming a productivity tool for everyone"](https://openai.com/index/codex-for-knowledge-work/)
 
@@ -139,7 +139,7 @@ No reported incidents alone does not measure its value.
 
 ---
 
-### 3. Langfuse code evaluators - deterministic checks join trace review
+### 3. Langfuse code evaluators: deterministic checks join trace review
 
 **Source:** [Langfuse code evaluators changelog](https://langfuse.com/changelog/2026-05-28-code-evaluators) and [Langfuse code evaluator docs](https://langfuse.com/docs/evaluation/evaluation-methods/code-evaluators)
 
@@ -193,7 +193,7 @@ source review for claims code cannot settle.
 
 ---
 
-### 4. AgentTrust + SLEIGHT-Bench - monitors need a pre-execute policy layer
+### 4. AgentTrust + SLEIGHT-Bench: monitors need a pre-execute policy layer
 
 **Source:** [AgentTrust paper](https://arxiv.org/abs/2605.04785) and [Anthropic Alignment Science, "SLEIGHT-Bench"](https://alignment.anthropic.com/2026/sleight-bench/)
 
@@ -247,7 +247,7 @@ monitor score does not remove authorization requirements on real writes.
 
 ---
 
-### 5. ITBench-AA - enterprise agent tasks need stateful ops evals
+### 5. ITBench-AA: enterprise agent tasks need stateful ops evals
 
 **Source:** [Hugging Face / IBM Research, "ITBench-AA"](https://huggingface.co/blog/ibm-research/itbench-aa)
 
@@ -299,7 +299,7 @@ dimension. Add the real failure trace to the suite.
 
 ---
 
-### 6. Rosalind Biodefense - domain agents ship with access review attached
+### 6. Rosalind Biodefense: domain agents ship with access review attached
 
 **Source:** [OpenAI, "Strengthening societal resilience with Rosalind Biodefense"](https://openai.com/index/strengthening-societal-resilience-with-rosalind-biodefense/) and [OpenAI, "Introducing GPT-Rosalind"](https://openai.com/index/introducing-gpt-rosalind/)
 

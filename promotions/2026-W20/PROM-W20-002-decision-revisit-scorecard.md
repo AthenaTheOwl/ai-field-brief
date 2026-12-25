@@ -38,4 +38,4 @@ scorecard before the spike starts and again after the spike review.
 ## Source
 
 Brief pick:
-[briefs/2026-W20/brief.md - Not so locked in](../../briefs/2026-W20/brief.md#simon-willison-not-so-locked-in--write-down-the-one-technology-decision-you-are-still-afraid-to-revisit).
+[briefs/2026-W20/brief.md - Not so locked in](../../briefs/2026-W20/brief.md#simon-willison-not-so-locked-in-write-down-the-one-technology-decision-you-are-still-afraid-to-revisit).

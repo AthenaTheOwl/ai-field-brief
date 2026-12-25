@@ -58,7 +58,7 @@ agent_outbound_communications:
 ## Caveats
 
 Willison's writeup describes the chain but the excerpt does not
-include CVE, affected versions, or Microsoft's response status —
+include CVE, affected versions, or Microsoft's response status, so
 verify Microsoft's advisory and mitigation status before relying
 on a patch. Image-stripping mitigations can break legitimate
 inline-image flows; pair with a per-agent allowlist of inline-image

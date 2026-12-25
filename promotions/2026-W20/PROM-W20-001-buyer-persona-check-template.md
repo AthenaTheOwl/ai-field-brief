@@ -38,4 +38,4 @@ template, and the product page reads to one buyer shape, not three.
 ## Source
 
 Brief pick:
-[briefs/2026-W20/brief.md - Claude for Small Business](../../briefs/2026-W20/brief.md#claude-for-small-business--pick-the-buyer-persona-your-ai-feature-sells-to-today).
+[briefs/2026-W20/brief.md - Claude for Small Business](../../briefs/2026-W20/brief.md#claude-for-small-business-pick-the-buyer-persona-your-ai-feature-sells-to-today).

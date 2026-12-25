@@ -67,10 +67,10 @@ for offline runs. The script exits 1 on any violation.
 
 ## alternatives
 
-- Hand-rolled DEC structure check — drifts from the cross-repo
+- Hand-rolled DEC structure check: drifts from the cross-repo
   contract; lacks type and pattern validation.
-- Copy the schema into this repo — two copies drift independently.
-- Skip validation — phase 1 already proved the trust model fails.
+- Copy the schema into this repo. Two copies drift independently.
+- Skip validation: phase 1 already proved the trust model fails.
 
 ## rationale
 
@@ -83,13 +83,13 @@ env-var override on the schema URL (promoted from eval-002 in the
 
 ## evidence
 
-- `specs/0010-cognitive-delivery-control-plane/requirements.md` —
+- `specs/0010-cognitive-delivery-control-plane/requirements.md`:
   R-CDCP-002 acceptance.
-- `scripts/validate_decisions.py` — the gate implementation.
-- `ops/schemas-cache/decision.schema.json` — the offline cache.
-- `../athena-site/ops/schemas/decision.schema.json` — the source of
+- `scripts/validate_decisions.py`: the gate implementation.
+- `ops/schemas-cache/decision.schema.json`: the offline cache.
+- `../athena-site/ops/schemas/decision.schema.json`: the source of
   truth.
-- `tests/scripts/test_validate_decisions_offline.py` — the offline
+- `tests/scripts/test_validate_decisions_offline.py`: the offline
   path regression test (promoted from eval-002).
 
 ## rollback

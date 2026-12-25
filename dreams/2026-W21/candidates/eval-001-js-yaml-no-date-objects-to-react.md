@@ -54,7 +54,7 @@ function walk(node: unknown, visit: (v: unknown, p: string) => void, path = "$")
 
 ## why it earns its keep
 
-The Date-object bug is the kind of regression that does not fail in unit tests because it does not throw — `js-yaml`'s default `DEFAULT_SCHEMA` returns a real `Date` for any ISO-date string, and React's reconciler throws at render time. The fix lives in one line of `briefs.ts` and one comment. A future refactor that loses the `JSON_SCHEMA` argument compiles, type-checks, and breaks the production build silently.
+The Date-object bug is the kind of regression that does not fail in unit tests because it does not throw: `js-yaml`'s default `DEFAULT_SCHEMA` returns a real `Date` for any ISO-date string, and React's reconciler throws at render time. The fix lives in one line of `briefs.ts` and one comment. A future refactor that loses the `JSON_SCHEMA` argument compiles, type-checks, and breaks the production build silently.
 
 The test costs the build pipeline almost nothing (loads one YAML file and walks the object) and pins the contract: meta-yaml content stays string-typed through the read path. Without the test, the comment on line 70 of `briefs.ts` is the only memory of the bug.
 
@@ -78,16 +78,16 @@ The test costs the build pipeline almost nothing (loads one YAML file and walks 
 
 If approved, the change touches one new file plus one config check:
 
-- `apps/web/src/test/briefs-meta-no-date-objects.test.ts` — new file with the proposed test.
-- `apps/web/vitest.config.ts` — confirm the test glob already picks up `src/test/**`.
-- `apps/web/package.json` — confirm `vitest` is in `devDependencies` (it is, per `env.test.ts`).
+- `apps/web/src/test/briefs-meta-no-date-objects.test.ts`: new file with the proposed test.
+- `apps/web/vitest.config.ts`: confirm the test glob already picks up `src/test/**`.
+- `apps/web/package.json`: confirm `vitest` is in `devDependencies` (it is, per `env.test.ts`).
 - No new dependencies.
 
 Reviewer checks:
 
 1. The test passes against the current `briefs/2026-W21/meta.yaml` (green baseline).
 2. The test fails if the reviewer locally deletes the `{ schema: yaml.JSON_SCHEMA }` argument (red on regression).
-3. The test name and the assertion message are self-documenting — a future failure points at the bug class without needing the dream report.
+3. The test name and the assertion message are self-documenting, a future failure points at the bug class without needing the dream report.
 4. The walker handles nested objects and arrays without infinite recursion on a circular reference (the current `BriefMeta` is acyclic; the walker is conservative).
 
 Owner role: `engineering.implementation`.

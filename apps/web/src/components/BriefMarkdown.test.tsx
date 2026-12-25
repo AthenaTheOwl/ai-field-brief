@@ -46,3 +46,40 @@ The useful agent framework is no longer a prettier way to call a model.
     expect(html).toContain('class="min-w-[44rem]"');
   });
 });
+
+describe("evidence on issue pages", () => {
+  const cell = {
+    id: "MTRX-X", content: "Three trials received a verdict.", lens_id: "source_gist",
+    source_refs: [{ uri: "https://example.org/record", ref_type: "chunk", quote_or_span: "Table 2" }],
+  };
+  const evidence = new Map([[cell.id, cell]]);
+  function render(source: string) {
+    return renderToStaticMarkup(createElement(BriefMarkdown, { source, evidence }));
+  }
+
+  it("shows the source locator, link and audit ID beside the claim", () => {
+    const html = render("**Evidence:** MTRX-X");
+    expect(html).toContain("Inspect the evidence");
+    expect(html).toContain(cell.content);
+    expect(html).toContain('href="https://example.org/record"');
+    expect(html).toContain("Table 2");
+    expect(html).toContain("MTRX-X");
+  });
+
+  it("routes older issues locally and sends files to the exact repository path", () => {
+    const html = renderToStaticMarkup(createElement(BriefMarkdown, {
+      week: "2026-W51",
+      source: "[old](../2026-W48/brief.md) [data](evidence/table-2.csv) [script](../../scripts/replay.py)",
+    }));
+    expect(html).toContain('href="/briefs/2026-W48"');
+    expect(html).toContain('blob/main/briefs/2026-W51/evidence/table-2.csv');
+    expect(html).toContain('blob/main/scripts/replay.py');
+  });
+
+  it("keeps unresolved citations and code samples intact", () => {
+    const html = render("**Evidence:** MTRX-X, MTRX-UNKNOWN\n\n```\n**Evidence:** MTRX-X\n```");
+    expect(html).not.toContain("<details");
+    expect(html).toContain("MTRX-X, MTRX-UNKNOWN");
+    expect(html).toContain("<pre>");
+  });
+});

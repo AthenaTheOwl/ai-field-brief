@@ -72,10 +72,10 @@ the node job runs lint, typecheck, test, and build.
 
 ## alternatives
 
-- Warn-only mode — warn-only gates get ignored.
-- Block on a subset — each gate catches a different drift class;
+- Warn-only mode: warn-only gates get ignored.
+- Block on a subset: each gate catches a different drift class;
   a subset leaves a gap.
-- Pre-commit hook only — skippable (--no-verify); local-only.
+- Pre-commit hook only: skippable (--no-verify); local-only.
 
 ## rationale
 
@@ -87,12 +87,12 @@ behavior for every future PR.
 
 ## evidence
 
-- `specs/0010-cognitive-delivery-control-plane/requirements.md` —
+- `specs/0010-cognitive-delivery-control-plane/requirements.md`:
   R-CDCP-008 acceptance.
-- `.github/workflows/ci.yml` — the gates job with all eight python
+- `.github/workflows/ci.yml`: the gates job with all eight python
   gates wired.
 - `scripts/spec_check.py`, `scripts/voice_lint.py`,
-  `scripts/validate_decisions.py` — three of the eight; the others
+  `scripts/validate_decisions.py`: three of the eight; the others
   follow the same shape.
 
 ## rollback

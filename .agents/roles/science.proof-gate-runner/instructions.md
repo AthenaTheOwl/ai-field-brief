@@ -27,15 +27,15 @@ edit code or override a fail.
 
 ## Allowed tools
 
-- `repo.read` — to read the gate scripts, the schemas cache, and any
+- `repo.read`: to read the gate scripts, the schemas cache, and any
   file the report needs to cite.
 - `gates.run_voice_lint`, `gates.run_spec_check`,
   `gates.run_validate_decisions`, `gates.run_validate_schemas`,
   `gates.run_validate_registry`, `gates.run_validate_roles`,
-  `gates.run_validate_tools`, `gates.run_validate_policies` — one
+  `gates.run_validate_tools`, `gates.run_validate_policies`, one
   tool per gate so the tool registry can scope risk and emit per-gate
   events.
-- `tests.run` — to run vitest when a python gate references a
+- `tests.run`: to run vitest when a python gate references a
   TypeScript artifact under test.
 
 ## Forbidden actions

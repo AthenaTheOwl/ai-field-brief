@@ -1,0 +1,84 @@
+iso_week: 2026-W45
+through_date: '2026-11-06'
+generated_at: '2026-12-08T14:20:48Z'
+generated_by: Codex, retrospective research and editorial pass
+title: Eighty cents a bug bought 6.2% coverage
+summary: A QA benchmark prices a confirmed bug, a routing experiment prices a correct answer, and Claude’s message
+  threads cut first-token delay. Keep the units on the invoice.
+volume: 28
+profile_id: personal
+registry_version: 14
+matrix_run_id: MTRX-W45-three-denominators
+sweep:
+  attempted: 254
+  succeeded: 239
+  failed: 15
+  skipped: 0
+source_mix:
+  registry_feeds: 222
+  framework_repositories: 32
+  in_window_framework_releases: 80
+  daily_systems_briefs: 7
+  weekly_agentic_patterns_digests: 1
+  public_sources_cited: 9
+top_signal_count: 3
+action_packet_count: 3
+scout_count: 1
+cell_count: 28
+notes:
+- Coverage 2026-10-31 through 2026-11-06. Compiled on December 8 as a retrospective. Seven Daily Systems Briefs
+  and the November 6 GenAI & Agentic Patterns digest supplied leads for this retrospective.
+- The shared registry sweep visited current surfaces. Their retrieval date does not establish publication dates.
+  The 32 release indexes were filtered by GitHub published_at; counts describe observed releases and are lower
+  bounds where pagination failed.
+- Only public primaries appear in the digest. Numeric results are the publishers' observations. The editorial
+  tests and adoption steps are proposals.
+- The scoring formula weights source quality, profile relevance and actionability 40/35/25 percent, then multiplies
+  by four and subtracts penalties.
+sources_reviewed:
+- label: Momentic’s launch-day results and grading rules
+  url: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/README.md
+  disposition: top_signal
+- label: Per-area results at the November 2 commit
+  url: https://github.com/momentic-ai/qa-bench/blob/a4dc8987edab813482e5f849c9a85eb7780f6979/results/2026-11-02.csv
+  disposition: top_signal
+- label: Momentic’s account of the setup
+  url: https://momentic.ai/blog/qa-bench
+  disposition: top_signal
+- label: Google Developers’ routing experiment
+  url: https://developers.googleblog.com/en/cost-per-task-using-cheap-classifiers-to-route-across-gemini-models-and-thinking-levels/
+  disposition: top_signal
+- label: Anthropic’s November 2 launch note
+  url: https://claude.com/resources/articles/message-threads
+  disposition: top_signal
+- label: Messages API thread recovery contract
+  url: https://platform.claude.com/docs/en/build-with-claude/message-threads
+  disposition: top_signal
+- label: LangGraph Python SDK 0.4.14
+  url: https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.14
+  disposition: scout_radar
+- label: LangGraph PR 9599
+  url: https://github.com/langchain-ai/langgraph/pull/9599
+  disposition: scout_radar
+- label: Retrieval Augmented Generation Compositionality
+  url: https://arxiv.org/abs/2610.29722
+  disposition: archive_outside_window
+failures:
+- 'no-priors: <urlopen error [WinError 10061] No connection could be made because the target machine act'
+- 'hard-fork: HTTP Error 403: Forbidden'
+- 'mlops-community: HTTP Error 402: Payment Required'
+- 'hn-frontpage-ai: <urlopen error timed out>'
+- 'hn-newest-llm-ai: The read operation timed out'
+- 'reddit-claudeai: HTTP Error 404: Not Found'
+- 'reddit-openai: HTTP Error 429: Too Many Requests'
+- 'reddit-singularity: HTTP Error 429: Too Many Requests'
+- 'eleutherai-blog: HTTP Error 404: Not Found'
+- 'slp3-jurafsky: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get l'
+- 'reddit-prompt-engineering: HTTP Error 429: Too Many Requests'
+- 'reddit-stable-diffusion: HTTP Error 429: Too Many Requests'
+- 'reddit-ai-agents: HTTP Error 429: Too Many Requests'
+- 'agentic-memory-arxiv: The read operation timed out'
+- 'openai/codex: incomplete GitHub release pagination'
+next_run:
+- Revisit thread adoption when the client can show how often users return after the idle window. A fast median
+  on adjacent turns leaves that question open.

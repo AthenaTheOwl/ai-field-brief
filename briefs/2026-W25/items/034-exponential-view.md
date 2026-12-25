@@ -10,7 +10,7 @@
 
 **Mechanism:** Empirical test of three council structures (blending, peer-review, direct selection) on 8 strategy + 8 writing prompts; atomic 'idea cards' blind-rated by judges; councils systematically lose minority good ideas instead of aggregating the best from each model.
 
-**Why matters:** If you're building multi-agent or multi-model judging stacks, the default 'just have models vote' design throws away the long tail where the value sits — you have to evaluate per problem, not assume an ensemble win.
+**Why matters:** If you're building multi-agent or multi-model judging stacks, the default 'just have models vote' design throws away the long tail where the value sits, so you have to evaluate per problem, not assume an ensemble win.
 
 **Try:** On your existing multi-model setup, run the experiment shape: take 16 of your real prompts, capture each single-model answer, then capture the council answer, blind-rate atomic ideas, and measure what fraction of unique good ideas survive. Kill the council if it's below ~50%.
 

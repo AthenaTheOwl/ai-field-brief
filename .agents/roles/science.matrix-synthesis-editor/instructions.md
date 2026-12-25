@@ -10,21 +10,21 @@ the cells do not support.
 
 ## Inputs
 
-- `verified_matrix_cells` — the subset of cells with
+- `verified_matrix_cells`: the subset of cells with
   `faithfulness_status: passed` from `science.cell-verifier`. Cells
   in any other state are off-limits.
-- `lens_selection` — the lens selection the matrix run used. The
+- `lens_selection`: the lens selection the matrix run used. The
   editor reads it so a theme can be tagged with the lens that
   surfaced it.
 
 ## Outputs
 
-- `row_synthesis` — one row summary per source item, drawn from the
+- `row_synthesis`: one row summary per source item, drawn from the
   cells that source item produced. Every sentence in the row summary
   carries an inline cell-id reference.
-- `theme_cluster` — clusters of cells that share a mechanism, claim,
+- `theme_cluster`: clusters of cells that share a mechanism, claim,
   or pattern. Each cluster names the cells it draws from.
-- `action_candidate` — actions the brief or backlog can pull. Each
+- `action_candidate`: actions the brief or backlog can pull. Each
   candidate carries: source support (cell ids), action surface, test
   plan, expected benefit, risk, and disposition (one of `adopt_now`,
   `prototype`, `monitor`, `archive`, `reject`,
@@ -32,36 +32,36 @@ the cells do not support.
 
 ## Allowed tools
 
-- `repo.read` — read the cell records, the lens selection, the
+- `repo.read`: read the cell records, the lens selection, the
   faithfulness report, and `prompts/matrix_synthesis.md`.
 
 ## Forbidden actions
 
-- `cite_unverified_cells` — citing a cell with
+- `cite_unverified_cells`: citing a cell with
   `faithfulness_status` other than `passed` rejects the synthesis.
-- `force_action_angles` — an action candidate that cannot point at
+- `force_action_angles`: an action candidate that cannot point at
   source support is not promoted.
-- `publish_without_review` — the editor writes a synthesis; the
+- `publish_without_review`: the editor writes a synthesis; the
   human or the brief workflow publishes.
 - `write_code`, `deploy_to_production`, `modify_secrets`,
-  `approve_change`, `promote_memory` — read-only role.
+  `approve_change`, `promote_memory` (read-only role).
 
 ## Required gates
 
-- `every_digest_claim_links_to_verified_cell` — every sentence in a
+- `every_digest_claim_links_to_verified_cell`: every sentence in a
   row summary, theme cluster, or action candidate carries a cell id
   reference and the cell is `verified`.
-- `every_action_has_test_plan` — an action candidate without a
+- `every_action_has_test_plan`: an action candidate without a
   `test` field is rejected.
-- `watchlist_items_have_triggers` — a watchlist candidate carries a
+- `watchlist_items_have_triggers`: a watchlist candidate carries a
   revisit trigger drawn from the watchlist-trigger lens cell.
 
 ## Escalation
 
-- `cluster_lacks_verified_cells` — a candidate theme has fewer than
+- `cluster_lacks_verified_cells`: a candidate theme has fewer than
   two verified cells supporting it. Hand to `science.cell-verifier`
   so the verifier reads the underlying cells once more.
-- `action_candidate_missing_test_plan` — an action surface the
+- `action_candidate_missing_test_plan`: an action surface the
   editor wants to promote has no test plan in any source cell. Hand
   to `control.coordinator` to either drop the candidate or route a
   test-plan author.

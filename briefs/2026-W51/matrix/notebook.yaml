@@ -1,0 +1,91 @@
+matrix_run_id: MTRX-W51-second-column
+generated_at: '2026-12-20T18:05:41Z'
+schema_ref: schemas/matrix_cell.schema.json
+profile_id: personal
+source_items:
+- src-w51-resume
+- src-w51-tools
+- src-w51-alerts
+- src-w51-recall
+lenses:
+- source_gist
+cells:
+- id: MTRX-W51-RESUME-source_gist
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-resume
+  lens_id: source_gist
+  mode: extractive
+  content: Claude Code lets a stopped or failed workflow skip agents that finished. LangGraph fixes a separate replay
+    hazard when a subgraph drains before saving progress.
+  structured:
+    source_published_at: '2026-12-10'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/anthropics/claude-code/releases/tag/v2.1.345
+    quote_or_span: Workflow resume entry in 2.1.345
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/1.3.2
+    quote_or_span: Release 1.3.2, change 10088
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/10088
+    quote_or_span: Exit durability and the subgraph drain regression case
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-TOOLS-source_gist
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-tools
+  lens_id: source_gist
+  mode: extractive
+  content: On backends that support tools added mid-conversation, Deep Agents Code can introduce extension tools
+    after the initial call without changing the initial tool list.
+  structured:
+    source_published_at: '2026-12-11'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/langchain-ai/deepagents/releases/tag/deepagents-code%3D%3D0.2.21
+    quote_or_span: deepagents-code 0.2.21, change 7900
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/deepagents/pull/7900
+    quote_or_span: Extension activation after the first model call and fallback for other backends
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-ALERTS-source_gist
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-alerts
+  lens_id: source_gist
+  mode: extractive
+  content: The 1.114 line gates prompt cache alerts and spend reconciliation independently. Both default to off.
+  structured:
+    source_published_at: '2026-12-19'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/BerriAI/litellm/releases/tag/v1.114.2
+    quote_or_span: LiteLLM v1.114.2, change 59822
+    ref_type: chunk
+  - uri: https://github.com/BerriAI/litellm/pull/59822
+    quote_or_span: Default state of both experimental switches on the 1.114 branch
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W51-RECALL-source_gist
+  matrix_run_id: MTRX-W51-second-column
+  source_item_id: src-w51-recall
+  lens_id: source_gist
+  mode: extractive
+  content: In a study of 94 researchers and 540 comprehension questions, accuracy on attempted questions was 45%
+    overall and 51% for decisions researchers rated most important.
+  structured:
+    source_published_at: '2026-12-18'
+    interpretation: false
+  source_refs:
+  - uri: https://openai.com/index/human-oversight-of-ai-research/
+    quote_or_span: Comprehension questions and ratings on the seven-point importance scale
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified

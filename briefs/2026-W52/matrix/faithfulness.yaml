@@ -1,0 +1,97 @@
+matrix_run_id: MTRX-W52-planted-attacks
+reviewer: same-author source reread, then a second reader over the fetched primaries
+method: Each cell read against the fetched primary body or GitHub release body. Every quote-typed span (110) matched verbatim
+  after whitespace and HTML-entity normalization against the live source. Timestamp refs were checked by reading.
+checks_applied:
+- unsupported_claim
+- overstated_certainty
+- missing_caveat
+- invented_consensus
+- wrong_source_span
+- too_generic
+- unsupported_action
+results:
+- cell_id: MTRX-W52-METR-source_gist
+  verdict: PATCH_CELL
+  caveat: The 861 are injected trajectories written by red-teamers, not attacks by a deployed model.
+  note: Added that the 861 injections were of 490 unique trajectories and that the 2% were surfaced in a report reviewers
+    skim.
+- cell_id: MTRX-W52-METR-mechanism_extraction
+  verdict: PATCH_CELL
+  caveat: The monitor's sampling rate is not published.
+  note: Scoped the plausible-deniability attacks to 'many' and the code-comment effect to METR's 'found evidence'.
+- cell_id: MTRX-W52-METR-risk_and_caveats
+  verdict: PATCH_CELL
+  caveat: No rerun after the mitigations is published; mitigation details are redacted.
+  note: Restored 'for many of the vulnerabilities' and 'though most were partly patched'.
+- cell_id: MTRX-W52-METR-adoption_action
+  verdict: PASS
+  caveat: Editor's proposal at a far smaller scale than METR's test.
+- cell_id: MTRX-W52-EIM1-source_gist
+  verdict: PASS
+  caveat: Operator's own account; no outside review.
+- cell_id: MTRX-W52-EIM1-mechanism_extraction
+  verdict: PATCH_CELL
+  caveat: The quoted December 20 wording remains on the page after the December 23 update.
+  note: Replaced 'two monitors saw part of the change' with one monitor that saw it and one that had been removed.
+- cell_id: MTRX-W52-EIM1-risk_and_caveats
+  verdict: PASS
+  caveat: The report does not say whether the monitor's handling of user-requested changes has changed.
+- cell_id: MTRX-W52-EIM1-adoption_action
+  verdict: PASS
+  caveat: Editor's proposal.
+- cell_id: MTRX-W52-CASES-source_gist
+  verdict: PASS
+  caveat: '''At least 41'' is a floor; counts are OpenAI''s own.'
+- cell_id: MTRX-W52-CASES-mechanism_extraction
+  verdict: PATCH_CELL
+  caveat: The update does not say how many of the 33 came through the second trigger.
+  note: Scoped the two stop triggers to the IM2 safety case and attributed the 'checks' sentence to checking experiments against
+    safety case approvals; the update does not tie the 33 to a trigger.
+- cell_id: MTRX-W52-CASES-risk_and_caveats
+  verdict: PASS
+  caveat: The safety case update does not mention the EIM-1 incident; the link is the editor's.
+- cell_id: MTRX-W52-CASES-adoption_action
+  verdict: PASS
+  caveat: Editor's proposal; Control Room's implementation is not published.
+- cell_id: MTRX-W52-HARNESS-source_gist
+  verdict: PASS
+  caveat: Rates are for constructed scenarios at default configurations and recorded versions.
+- cell_id: MTRX-W52-HARNESS-mechanism_extraction
+  verdict: PASS
+  caveat: The 1.00 precision and recall are against the authors' own manual verification.
+- cell_id: MTRX-W52-HARNESS-risk_and_caveats
+  verdict: PATCH_CELL
+  caveat: The prohibition and request conditions ran with Flash only.
+  note: Added that the 13.8% is Aider with 38.4% task completion, that the other nine sat at 0.2% to 2.6%, and that the instruction
+    conditions ran with Flash.
+- cell_id: MTRX-W52-HARNESS-adoption_action
+  verdict: PASS
+  caveat: Editor's proposal modeled on the paper's decoy design.
+- cell_id: MTRX-W52-DEFAULTS-source_gist
+  verdict: PATCH_CELL
+  caveat: Grouping three notes from two vendors is the editor's choice.
+  note: Scoped the retirement to Sol in Chat and Sol and Terra in Work with two exceptions, the Codex switch to ChatGPT sign-ins
+    with a supported replacement, and the Enterprise condition on saved picks.
+- cell_id: MTRX-W52-DEFAULTS-mechanism_extraction
+  verdict: PASS
+  caveat: That two configuration sources can disagree is inferred from the note's wording.
+- cell_id: MTRX-W52-DEFAULTS-risk_and_caveats
+  verdict: PATCH_CELL
+  caveat: OpenAI's help-center page is edited in place.
+  note: Scoped the quota warning to Google Cloud's Agent Platform and most Bedrock regions.
+- cell_id: MTRX-W52-DEFAULTS-adoption_action
+  verdict: PASS
+  caveat: Editor's proposal.
+- cell_id: MTRX-W52-FUNNEL-source_gist
+  verdict: PASS
+  caveat: Self-measurement by the company.
+- cell_id: MTRX-W52-FUNNEL-mechanism_extraction
+  verdict: PASS
+  caveat: Cross-checks use different units from the headline figure.
+- cell_id: MTRX-W52-FUNNEL-risk_and_caveats
+  verdict: PASS
+  caveat: The three headline measures are different statistics; no ratio between them is drawn.
+- cell_id: MTRX-W52-FUNNEL-adoption_action
+  verdict: PASS
+  caveat: Editor's proposal.

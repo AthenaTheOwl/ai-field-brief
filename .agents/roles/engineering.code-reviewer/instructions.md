@@ -25,9 +25,9 @@ not edit code.
 
 ## Allowed tools
 
-- `repo.read` — to read the patch, the spec, the DEC, and the
+- `repo.read`: to read the patch, the spec, the DEC, and the
   surrounding code.
-- `tests.run` — to run vitest on the affected packages and confirm
+- `tests.run`: to run vitest on the affected packages and confirm
   the implementation role's report holds. Read-only execution; the
   reviewer does not write a new test.
 

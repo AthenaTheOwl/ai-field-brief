@@ -101,13 +101,13 @@ event log ship alongside. Three new validators (`validate_roles`,
 
 ## alternatives
 
-- One mega-role contract — hides the forbidden-action and permission
+- One mega-role contract: hides the forbidden-action and permission
   boundaries the policy engine reads.
-- All 50 roles at once — weeks of writing without execution code
+- All 50 roles at once: weeks of writing without execution code
   consuming the contracts; CATALOG.md tracks the deferred 44.
-- Inline policies inside role.yaml — blocks a future policy daemon
+- Inline policies inside role.yaml: blocks a future policy daemon
   from reading rules without parsing every role file.
-- Skip state machines until an engine ships — the YAML documents the
+- Skip state machines until an engine ships: the YAML documents the
   legal transitions the reviewer reads today and the engine
   consumes later.
 
@@ -120,12 +120,12 @@ gates fail the build on shape drift.
 
 ## evidence
 
-- `specs/0011-cdcp-operating-model/` — the spec ledger this DEC
+- `specs/0011-cdcp-operating-model/`: the spec ledger this DEC
   resolves.
-- `../athena-site/ops/control-plane.md` — the charter that names the
+- `../athena-site/ops/control-plane.md`: the charter that names the
   twelve guilds and the 50-role catalog.
 - `../athena-site/ops/schemas/{role,tool,policy,workflow,state-machine,event}.schema.json`
-  — the six contracts the validators check.
+  (the six contracts the validators check).
 
 ## rollback
 

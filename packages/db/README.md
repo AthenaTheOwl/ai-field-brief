@@ -20,15 +20,15 @@ string is the runtime guard.
 
 ## Layout
 
-- `src/schema/identity.ts` — `users`, `orgs`, `org_members`.
-- `src/schema/workspaces.ts` — `workspaces`, `workspace_members`,
+- `src/schema/identity.ts`: `users`, `orgs`, `org_members`.
+- `src/schema/workspaces.ts`: `workspaces`, `workspace_members`,
   `workspace_invites`.
-- `src/schema/audit.ts` — `audit_events`.
-- `src/schema/api_keys.ts` — `workspace_api_keys`.
-- `src/queries/workspaces.ts` — workspace helpers.
-- `src/queries/audit.ts` — `log()` for `audit_events`.
-- `src/env.ts` — zod schema for `DATABASE_URL` + `DIRECT_DATABASE_URL`.
-- `src/client.ts` — Neon HTTP driver + Drizzle bindings.
+- `src/schema/audit.ts`: `audit_events`.
+- `src/schema/api_keys.ts`: `workspace_api_keys`.
+- `src/queries/workspaces.ts`: workspace helpers.
+- `src/queries/audit.ts`: `log()` for `audit_events`.
+- `src/env.ts`: zod schema for `DATABASE_URL` + `DIRECT_DATABASE_URL`.
+- `src/client.ts`: Neon HTTP driver + Drizzle bindings.
 
 ## Migrations
 
@@ -39,6 +39,6 @@ because no hosted Postgres is wired; both commands work locally once
 
 ## Out of scope here
 
-- pgvector tables and embedding helpers — spec 0005.
-- Inngest run tables — spec 0003.
-- Stripe billing tables — spec 0011.
+- pgvector tables and embedding helpers (spec 0005).
+- Inngest run tables: spec 0003.
+- Stripe billing tables: spec 0011.

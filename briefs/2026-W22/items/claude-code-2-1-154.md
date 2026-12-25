@@ -24,13 +24,13 @@ Dynamic workflows move the orchestration boundary inside the
 model. The model now plans, branches, and dispatches sub-agents at
 runtime; the operator's `/workflows` view is the surface that
 makes the run tree visible. The trade is operator certainty for
-agent-side adaptability — and a meaningfully higher per-run cost
+agent-side adaptability, and a meaningfully higher per-run cost
 ceiling when xhigh-effort pairs with multi-agent dispatch.
 Combined with the same week's Cursor Auto-review (a three-tier
 policy ladder on the IDE side) and Vercel's BYOK-enforced provider
 allowlist on the gateway side, the message is consistent: the
 agent platform is the policy ladder, the cost cap, and the audit
-log — not the model.
+log, not the model.
 
 ## Action surface
 
@@ -58,13 +58,13 @@ require_human_review_when:
 ```
 
 Pin Claude Code at v2.1.156 or later before standardizing on the
-new flag set — the .154 thinking-block regression was real and
+new flag set: the .154 thinking-block regression was real and
 .156 fixed it.
 
 ## Caveats
 
 Treat v2.1.154 as still settling. The cadence (eight versions in
-eight days) is itself the carrier signal — the surface is moving
+eight days) is itself the carrier signal: the surface is moving
 faster than the documentation. A team scripting against new flags
 should wait one cycle. Lean-system-prompt-default and effort-knob-
 default change response behavior; A/B comparisons against the
