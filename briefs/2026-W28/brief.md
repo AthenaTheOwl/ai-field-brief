@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W28-late-legible-harness
 
 # The harness stopped being a secret
 
-**Week 28 update through 2026-07-11 - Vol. 11**
+**Week 28 update through 2026-07-11, Vol. 11**
 
 ## Field thesis
 
@@ -20,9 +20,9 @@ Four public artifacts made the operating layer easier to inspect this week. Open
 
 **Source:** [OpenAI, "GPT-5.6: Frontier intelligence that scales with your ambition"](https://openai.com/index/gpt-5-6/), [TechCrunch launch report](https://techcrunch.com/2026/07/09/openai-launches-its-new-family-of-models-with-gpt-5-6/)
 
-**Payload:** GPT-5.6 launched July 9 in three tiers - Sol at $5 input / $30 output per million tokens, Terra at $2.50 / $15, Luna at $1 / $6. The generation number and the capability tier are now separate axes: 5.6 names the generation, Sol/Terra/Luna name tiers that advance on their own cadence. The Agents SDK added GPT-5.6 model defaults in [v0.18.1](https://github.com/openai/openai-agents-python/releases/tag/v0.18.1) the same day.
+**Payload:** GPT-5.6 launched July 9 in three tiers: Sol at $5 input / $30 output per million tokens, Terra at $2.50 / $15, Luna at $1 / $6. The generation number and the capability tier are now separate axes: 5.6 names the generation, Sol/Terra/Luna name tiers that advance on their own cadence. The Agents SDK added GPT-5.6 model defaults in [v0.18.1](https://github.com/openai/openai-agents-python/releases/tag/v0.18.1) the same day.
 
-**Mechanism:** The vendor now publishes the cost structure of the routing decision instead of hiding it behind one flagship price. Luna costs one fifth of Sol on both input and output, so the break-even question - which tasks clear the quality bar on the cheap tier - moved from vendor marketing into the buyer's eval harness.
+**Mechanism:** The vendor now publishes the cost structure of the routing decision instead of hiding it behind one flagship price. Luna costs one fifth of Sol on both input and output, so the break-even question (which tasks clear the quality bar on the cheap tier) moved from vendor marketing into the buyer's eval harness.
 
 **Why it matters:** Sol carries a 5x per-token price over Luna at launch. Cost per accepted task still depends on token use, retries, and escalation. The price list is an invitation to measure that subset.
 
@@ -116,7 +116,7 @@ Four public artifacts made the operating layer easier to inspect this week. Open
 
 **Source:** [arXiv:2606.02240, "AgentRedBench: Dynamic Redteaming and Integration-Aware Defense for LLM Agents over SaaS Integrations"](https://arxiv.org/abs/2606.02240)
 
-**Payload:** Across eight models and 24 enterprise SaaS integrations, injection attacks riding tool responses succeeded between 32 percent (Claude Sonnet 4.6) and 81 percent (Gemini 3 Flash) of the time. The benchmark includes 215 scenarios built on underspecified authorization - requests the tool policy permits but the user never meant. Their guard model, trained on integration-diverse adversarial tool responses, cut attack success from 69.9 to 2.4 percent at a 0.37 percent false-positive rate.
+**Payload:** Across eight models and 24 enterprise SaaS integrations, injection attacks riding tool responses succeeded between 32 percent (Claude Sonnet 4.6) and 81 percent (Gemini 3 Flash) of the time. The benchmark includes 215 scenarios built on underspecified authorization: requests the tool policy permits but the user never meant. Their guard model, trained on integration-diverse adversarial tool responses, cut attack success from 69.9 to 2.4 percent at a 0.37 percent false-positive rate.
 
 **Mechanism:** The failing boundary sits between what the user asked for and what the tools permit. Attacks live in tool-response content and in scope gaps, so a guard that sees only the user prompt misses both; the working defense reads the integration context around each tool response.
 
@@ -152,9 +152,9 @@ Four public artifacts made the operating layer easier to inspect this week. Open
 
 **Mechanism:** Capture repositories expose a watchable commit feed: claimed instruction budgets, tool definitions, and behavioral rules, diffable across files and versions. The feed records what the archive published; it cannot authenticate the vendor runtime.
 
-**Why it matters:** These archives offer concrete harness hypotheses to test. Their provenance limits the inference: captures are unofficial, unverified, and adversarially obtained. They are diff signal and hypothesis fuel - never ground truth, and never text to paste into your own systems.
+**Why it matters:** These archives offer concrete harness hypotheses to test. Their provenance limits the inference: captures are unofficial, unverified, and adversarially obtained. They are diff signal and hypothesis fuel, never ground truth, and never text to paste into your own systems.
 
-**Reusable pattern:** A capture-diff watch: subscribe to the archive's commit feed, and when a vendor ships, read the harness diff for techniques worth testing - as untrusted data, summarized and cited, never copied.
+**Reusable pattern:** A capture-diff watch: subscribe to the archive's commit feed, and when a vendor ships, read the harness diff for techniques worth testing (as untrusted data, summarized and cited, never copied).
 
 **Action surface:** `source-registry`, `watchlist`
 
@@ -180,11 +180,11 @@ Four public artifacts made the operating layer easier to inspect this week. Open
 
 **Source:** [Simon Willison, "sqlite-utils 4.0, now with database schema migrations"](https://simonwillison.net/2026/Jul/7/sqlite-utils-4/)
 
-**Payload:** Willison shipped sqlite-utils 4.0 on July 7 - schema migrations, nested transactions, compound foreign keys - and wrote up the agentic engineering behind the rewrite. The release-candidate cycle included a detailed code review by Claude Fable 5; Willison describes working through its findings before the stable cut.
+**Payload:** Willison shipped sqlite-utils 4.0 on July 7 (schema migrations, nested transactions, compound foreign keys) and wrote up the agentic engineering behind the rewrite. The release-candidate cycle included a detailed code review by Claude Fable 5; Willison describes working through its findings before the stable cut.
 
 **Mechanism:** Mature-library maintenance ran through an agent loop with the maintainer as gate: agents drafted the rewrite labor, the RC cycle plus a model code review served as verifier, and the human owned the merge. The writeup names the workflow, so the pattern is inspectable end to end on a real release.
 
-**Why it matters:** The common story for agentic coding is greenfield demos. A major release of a library designed in 2018 is a harder case - backwards compatibility, real users, real blame - and it shipped with the loop documented by a maintainer with a reputation to lose.
+**Why it matters:** The common story for agentic coding is greenfield demos. A major release of a library designed in 2018 is a harder case (backwards compatibility, real users, real blame), and it shipped with the loop documented by a maintainer with a reputation to lose.
 
 **Reusable pattern:** Agent-drafted upgrades behind the project's existing release gates, with a model code review as one verifier among several, and the human sign-off kept at the merge.
 
@@ -212,7 +212,7 @@ Four public artifacts made the operating layer easier to inspect this week. Open
 
 **Source:** [LangChain, "Introducing OpenWiki Brains, general-purpose wiki memory for agents"](https://www.langchain.com/blog/introducing-openwiki-brains-general-purpose-wiki-memory-for-agents)
 
-**Payload:** LangChain shipped OpenWiki Brains on July 10: a general-purpose, editable wiki that agents read and write as persistent memory. W27 scouted wiki memory as an early pattern; W28's watchlist asked whether memory governance would move from papers into tooling. This is a partial trigger fire - the substrate arrived, the governance fields have not.
+**Payload:** LangChain shipped OpenWiki Brains on July 10: a general-purpose, editable wiki that agents read and write as persistent memory. W27 scouted wiki memory as an early pattern; W28's watchlist asked whether memory governance would move from papers into tooling. This is a partial trigger fire: the substrate arrived, the governance fields have not.
 
 **Mechanism:** Memory arrives as plain Markdown on the filesystem. A wrong memory becomes a wrong sentence on a page, findable by reading and fixable by editing. Put the wiki under version control if reviewable diffs and reverts are part of the contract.
 
@@ -276,7 +276,7 @@ Four public artifacts made the operating layer easier to inspect this week. Open
 | [Anthropic-TeraWulf 20-year lease](https://www.sec.gov/Archives/edgar/data/1083301/000110465926080583/tm2619468d1_8k.htm) | A frontier lab contracting approximately 401 MW of critical IT load for two decades is behaving like a hyperscaler. | Whether other labs sign multi-decade capacity or stay asset-light. | A second lab signs a comparable lease. |
 | [MaxText elastic training](https://developers.googleblog.com/we-terminated-a-tpu-mid-training-and-it-recovered-in-seconds-introduction-to-elastic-training-with-maxtext/) | Google reports TPU failure mid-training recovering in seconds as a catchable exception. | Whether elastic recovery reaches public training stacks beyond Pathways. | An open-source training run publishes recovery-time numbers. |
 | [Norm AI $120M raise](https://www.norm.ai/resources/norm-ai-raises-20-million-at-a-1-2-billion-valuation) | Compliance-as-agent is a wedge where regulation writes the eval criteria. | Whether shipped agents carry auditable decision trails regulators accept. | A regulator publicly accepts agent-produced compliance evidence. |
-| LangGraph prebuilt deploy images | CLI 0.4.31 allows prebuilt images for deploys - runtime packaging is standardizing. | Whether agent deploys converge on container contracts like web apps did. | A second framework ships the same primitive. |
+| LangGraph prebuilt deploy images | CLI 0.4.31 allows prebuilt images for deploys, so runtime packaging is standardizing. | Whether agent deploys converge on container contracts like web apps did. | A second framework ships the same primitive. |
 | Anthropic usage reflection | A vendor surface for reviewing your own Claude usage patterns. | Whether reflection data exports, and whether it reaches team plans. | An exportable usage ledger lands in the API. |
 
 ## Watchlist

@@ -84,13 +84,13 @@ as resolved through that single DEC.
 
 ## Cross-repo links
 
-- `../athena-site/ops/control-plane.md` — the charter that names the
+- `../athena-site/ops/control-plane.md`: the charter that names the
   contracts.
-- `../athena-site/ops/schemas/decision.schema.json` — the contract for
+- `../athena-site/ops/schemas/decision.schema.json`: the contract for
   DEC files in this repo.
-- `../athena-site/ops/schemas/skill.schema.json` — the contract for
+- `../athena-site/ops/schemas/skill.schema.json`: the contract for
   SKILL.md front-matter.
-- `../athena-site/ops/schemas/dream-output.schema.json` — the contract
+- `../athena-site/ops/schemas/dream-output.schema.json`: the contract
   for future dream outputs.
 
 ## Failure modes

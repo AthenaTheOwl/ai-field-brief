@@ -45,68 +45,68 @@ running the install.
 Run these three checks at the repo root in order. The first branch that
 matches drives the install:
 
-1. **Greenfield** — no `.agents/` directory. The install lands both the
+1. **Greenfield**: no `.agents/` directory. The install lands both the
    governance base (spec 0010) and the operating-model layer
    (spec 0011) in two sequential commits. See branch (a) below.
-2. **Base-CDCP-already-present** — `.agents/AGENTS.md` exists and
+2. **Base-CDCP-already-present**: `.agents/AGENTS.md` exists and
    `decisions/DEC-CDCP-001-*.md` exists, but `.agents/roles/` is
    absent. The install lands only the operating-model layer. See
    branch (b) below.
-3. **Operating-model-already-present** — `.agents/roles/` exists with
+3. **Operating-model-already-present**: `.agents/roles/` exists with
    one or more role directories. The install is complete; this skill
    does not apply. Open a DEC for whatever extension you intended
    instead.
 
 ## Steps
 
-### Branch (a) — greenfield install (two commits)
+### Branch (a): greenfield install (two commits)
 
 Commit 1: governance scaffold (mirror of `5b3b792` in ai-field-brief).
 File order matters because some files reference others:
 
-1. `ops/schemas-cache/` — fetch the seven cross-repo schemas from
+1. `ops/schemas-cache/`: fetch the seven cross-repo schemas from
    `athena-site/ops/schemas/` and cache locally. Validators read
    the cache when CI runs offline.
 2. `specs/README.md` and `specs/0010-cognitive-delivery-control-plane/`
-   — the six-file spec ledger (requirements, design, tasks, acceptance,
+   hold the six-file spec ledger (requirements, design, tasks, acceptance,
    research, traceability). Reserves the R-CDCP-* prefix.
 3. `decisions/README.md` and the first two DECs:
    `DEC-CDCP-001-install-cdcp-governance.md` (records the install),
    `decisions/.spec-check-allowlist.yaml` (defers backfill R-* IDs).
-4. `dreams/README.md` — reserves the dream contract; no per-week
+4. `dreams/README.md`: reserves the dream contract; no per-week
    directories yet.
-5. `ops/event-log/` and `ops/RELEASE_LEDGER.md` — append-only ledgers.
-6. `.agents/AGENTS.md` — the agent contract.
-7. `scripts/` — `spec_check.py`, `voice_lint.py`,
+5. `ops/event-log/` and `ops/RELEASE_LEDGER.md`: append-only ledgers.
+6. `.agents/AGENTS.md`: the agent contract.
+7. `scripts/`: `spec_check.py`, `voice_lint.py`,
    `validate_schemas.py`, `validate_registry.py`,
    `validate_decisions.py` (five gates at this point).
-8. `.github/workflows/ci.yml` — add a `gates` job that runs the five
+8. `.github/workflows/ci.yml`: add a `gates` job that runs the five
    python gates. Keep the existing `node` and `security` jobs.
 
 Commit 2: operating-model layer (mirror of `b4b9cf2` in ai-field-brief):
 
-1. `.agents/tools.yaml` — 16 seed tools. Cross-checked against
+1. `.agents/tools.yaml`: 16 seed tools. Cross-checked against
    `tool.schema.json` by `validate_tools.py`.
-2. `.agents/policies/*.yaml` — 5 declarative permission rules.
+2. `.agents/policies/*.yaml`: 5 declarative permission rules.
    Default-deny baseline (priority 0); explicit allows (priority 100);
    reviewer-cannot-edit-code deny (priority 200).
-3. `.agents/state-machines/*.yaml` — 3 artifact lifecycles
+3. `.agents/state-machines/*.yaml`: 3 artifact lifecycles
    (spec, run, release).
-4. `.agents/workflows/*.yaml` — 3 step graphs (single-change,
+4. `.agents/workflows/*.yaml`: 3 step graphs (single-change,
    weekly-dream, incident-response).
-5. `.agents/roles/<id>/` — 6 worked-example role directories. Each
+5. `.agents/roles/<id>/`: 6 worked-example role directories. Each
    carries `role.yaml`, `instructions.md`, `tools.yaml`,
    `output.schema.json`, `gates.yaml`.
-6. `.agents/CATALOG.md` — the 44 deferred role TODO list.
+6. `.agents/CATALOG.md`: the 44 deferred role TODO list.
 7. `scripts/validate_roles.py`, `validate_tools.py`,
-   `validate_policies.py` — the three new gates.
-8. `.github/workflows/ci.yml` — extend the `gates` job to run the
+   `validate_policies.py`: the three new gates.
+8. `.github/workflows/ci.yml`: extend the `gates` job to run the
    three new gates (eight gates total).
-9. `decisions/DEC-CDCP-002-install-operating-model.md` — records the
+9. `decisions/DEC-CDCP-002-install-operating-model.md`: records the
    layer install. Add R-CDCP-001..010 entries to the allowlist's
    `roles_deferred` section.
 
-### Branch (b) — base-CDCP-already-present (one commit)
+### Branch (b): base-CDCP-already-present (one commit)
 
 Run commit 2 from branch (a) only. The governance base is already on
 disk; the install adds the operating-model layer on top.
@@ -185,18 +185,18 @@ deferred item ship as silently absent.
 Exemplar install commits across the portfolio (read these before
 running the install for the first time):
 
-- `ai-field-brief` `b4b9cf2` — operating-model layer install
+- `ai-field-brief` `b4b9cf2`: operating-model layer install
   (six roles, 16 tools, five policies, three state machines, three
   workflows, three validators, CATALOG of 44 deferred roles).
-- `supplier-risk-rag-agent` `5274a4d` — sibling install in the
+- `supplier-risk-rag-agent` `5274a4d`: sibling install in the
   RAG-agent product surface.
-- `procurement-lab` `3cd9314` — sibling install in the legacy
+- `procurement-lab` `3cd9314`: sibling install in the legacy
   procurement-negotiation-lab repo.
 
 Source-of-truth schemas:
 
 - [athena-site/ops/schemas/](https://github.com/AthenaTheOwl/athena-site/tree/main/ops/schemas)
-  — the seven cross-repo schemas the install caches and validates against.
+  (the seven cross-repo schemas the install caches and validates against).
 - [athena-site/ops/control-plane.md](https://github.com/AthenaTheOwl/athena-site/blob/main/ops/control-plane.md)
-  — the CDCP charter naming the six artifact types and the cross-repo
+  is the CDCP charter naming the six artifact types and the cross-repo
   contracts.

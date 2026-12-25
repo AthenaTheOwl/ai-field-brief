@@ -1,0 +1,560 @@
+matrix_run_id: MTRX-W48-what-matched
+profile_id: personal
+generated_at: '2026-12-08T14:21:03Z'
+schema_ref: schemas/matrix_cell.schema.json
+cells:
+- id: MTRX-W48-RUST-source_gist
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-rust
+  lens_id: source_gist
+  mode: extractive
+  content: Anthropic reported on November 25 how it tested its Messages API rewrite. The team compared the inputs
+    Rust and Python constructed. On the way out, it fed both implementations the same stream of model tokens. Two
+    generated replies could differ even with identical code.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: false
+  source_refs:
+  - uri: https://www.anthropic.com/research/migrating-api-to-rust
+    quote_or_span: Tests section before Figure 4, followed by Figures 5–8 and the discussion of shadow comparisons,
+      side effects and diff records
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-RUST-claims_and_bets
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-rust
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: Two implementations can share the same model output, making their handling of that output directly comparable.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://www.anthropic.com/research/migrating-api-to-rust
+    quote_or_span: Tests section before Figure 4, followed by Figures 5–8 and the discussion of shadow comparisons,
+      side effects and diff records
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-RUST-mechanism_extraction
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-rust
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: One version might accept a field the other rejected, or build a different prompt while returning an apparently
+    valid response. Comparing intermediate stages located the first divergence. Recording its position and length
+    let engineers group failures without reading customer text.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: false
+  source_refs:
+  - uri: https://www.anthropic.com/research/migrating-api-to-rust
+    quote_or_span: Tests section before Figure 4, followed by Figures 5–8 and the discussion of shadow comparisons,
+      side effects and diff records
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-RUST-risk_and_caveats
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-rust
+  lens_id: risk_and_caveats
+  mode: critique
+  content: The audit of the ported suite found more than 100 weakened assertions. Traffic also weights common inputs
+    more heavily than a test suite does. The early parity figure counts matching inputs in the sample. Replies had
+    a separate comparison, and the sample changed during the migration.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: false
+  source_refs:
+  - uri: https://www.anthropic.com/research/migrating-api-to-rust
+    quote_or_span: Tests section before Figure 4, followed by Figures 5–8 and the discussion of shadow comparisons,
+      side effects and diff records
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-RUST-reusable_pattern
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-rust
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: For a replay, record the output of the nondeterministic step once. Compare the deterministic work on both
+    sides of it.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://www.anthropic.com/research/migrating-api-to-rust
+    quote_or_span: Tests section before Figure 4, followed by Figures 5–8 and the discussion of shadow comparisons,
+      side effects and diff records
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-RUST-adoption_action
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-rust
+  lens_id: adoption_action
+  mode: synthetic
+  content: Feed one recorded synthetic model stream through both versions of a parser. Compare the tool-call arguments
+    and usage events. Give the shadow a recording sink so the fixture can also assert exactly one customer-visible
+    charge.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://www.anthropic.com/research/migrating-api-to-rust
+    quote_or_span: Tests section before Figure 4, followed by Figures 5–8 and the discussion of shadow comparisons,
+      side effects and diff records
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-RUST-systems_thinking
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-rust
+  lens_id: systems_thinking
+  mode: synthetic
+  content: The same tokens enter each parser. The first differing intermediate record identifies a stage to inspect.
+    Only the serving path writes the bill.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://www.anthropic.com/research/migrating-api-to-rust
+    quote_or_span: Tests section before Figure 4, followed by Figures 5–8 and the discussion of shadow comparisons,
+      side effects and diff records
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-RUST-transferable_principle
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-rust
+  lens_id: transferable_principle
+  mode: interpretive
+  content: An order migration can replay one recorded payment decision through two accounting paths. Only one path
+    may settle the order.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://www.anthropic.com/research/migrating-api-to-rust
+    quote_or_span: Tests section before Figure 4, followed by Figures 5–8 and the discussion of shadow comparisons,
+      side effects and diff records
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-RUST-falsification_test
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-rust
+  lens_id: falsification_test
+  mode: synthetic
+  content: If the two old parsers disagree on the same recording, the fixture still contains noise. Fix that before
+    assigning differences to the rewrite.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://www.anthropic.com/research/migrating-api-to-rust
+    quote_or_span: Tests section before Figure 4, followed by Figures 5–8 and the discussion of shadow comparisons,
+      side effects and diff records
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-LOSS-source_gist
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-loss
+  lens_id: source_gist
+  mode: extractive
+  content: On November 22 OpenAI published measurements of how well its base models predicted text in a fixed sample
+    of its internal code. On November 24 METR examined the series across 13 models and found a steeper decline in
+    loss in early 2026 than in 2022–25. Benchmark scores had yet to show a comparable change in pace.
+  structured:
+    source_published_at: '2026-11-24'
+    interpretation: false
+  source_refs:
+  - uri: https://openai.com/index/perplexity-and-intelligence/
+    quote_or_span: Loss chart and footnotes on data selection, tokenization and fixed snapshot
+    ref_type: chunk
+  - uri: https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+    quote_or_span: Original November 24 analysis and dated November 30 change note identifying the original estimate
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-LOSS-claims_and_bets
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-loss
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: The reported slope is conditional on the data and period used to fit it.
+  structured:
+    source_published_at: '2026-11-24'
+    interpretation: true
+  source_refs:
+  - uri: https://openai.com/index/perplexity-and-intelligence/
+    quote_or_span: Loss chart and footnotes on data selection, tokenization and fixed snapshot
+    ref_type: chunk
+  - uri: https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+    quote_or_span: Original November 24 analysis and dated November 30 change note identifying the original estimate
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-LOSS-mechanism_extraction
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-loss
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: Loss grades a model on how much probability it assigns to the next token. A workflow grades the agent on
+    finishing a task under a particular budget. The former can improve across an entire corpus while the latter stays
+    flat on the tasks a team runs.
+  structured:
+    source_published_at: '2026-11-24'
+    interpretation: false
+  source_refs:
+  - uri: https://openai.com/index/perplexity-and-intelligence/
+    quote_or_span: Loss chart and footnotes on data selection, tokenization and fixed snapshot
+    ref_type: chunk
+  - uri: https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+    quote_or_span: Original November 24 analysis and dated November 30 change note identifying the original estimate
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-LOSS-risk_and_caveats
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-loss
+  lens_id: risk_and_caveats
+  mode: critique
+  content: One code corpus supplies the whole series. A steeper line does not identify which training change caused
+    it or how many more jobs an agent can finish. The as-of-Friday takeaway is that loss fell faster on this sample;
+    the fitted multiple is less stable.
+  structured:
+    source_published_at: '2026-11-24'
+    interpretation: false
+  source_refs:
+  - uri: https://openai.com/index/perplexity-and-intelligence/
+    quote_or_span: Loss chart and footnotes on data selection, tokenization and fixed snapshot
+    ref_type: chunk
+  - uri: https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+    quote_or_span: Original November 24 analysis and dated November 30 change note identifying the original estimate
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-LOSS-reusable_pattern
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-loss
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: Keep the training measure beside an outcome with a different failure mode.
+  structured:
+    source_published_at: '2026-11-24'
+    interpretation: true
+  source_refs:
+  - uri: https://openai.com/index/perplexity-and-intelligence/
+    quote_or_span: Loss chart and footnotes on data selection, tokenization and fixed snapshot
+    ref_type: chunk
+  - uri: https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+    quote_or_span: Original November 24 analysis and dated November 30 change note identifying the original estimate
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-LOSS-adoption_action
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-loss
+  lens_id: adoption_action
+  mode: synthetic
+  content: For the next model comparison, freeze a held-out task set, a tool budget and a pass condition. Enter the
+    provider’s loss result in its own column, with the corpus and dates. Count completed tasks in the next column.
+  structured:
+    source_published_at: '2026-11-24'
+    interpretation: true
+  source_refs:
+  - uri: https://openai.com/index/perplexity-and-intelligence/
+    quote_or_span: Loss chart and footnotes on data selection, tokenization and fixed snapshot
+    ref_type: chunk
+  - uri: https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+    quote_or_span: Original November 24 analysis and dated November 30 change note identifying the original estimate
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-LOSS-systems_thinking
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-loss
+  lens_id: systems_thinking
+  mode: synthetic
+  content: A base model predicts held-out tokens. A fitted trend summarizes those predictions. A separate task suite
+    measures what a deployed model and its harness can finish.
+  structured:
+    source_published_at: '2026-11-24'
+    interpretation: true
+  source_refs:
+  - uri: https://openai.com/index/perplexity-and-intelligence/
+    quote_or_span: Loss chart and footnotes on data selection, tokenization and fixed snapshot
+    ref_type: chunk
+  - uri: https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+    quote_or_span: Original November 24 analysis and dated November 30 change note identifying the original estimate
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-LOSS-transferable_principle
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-loss
+  lens_id: transferable_principle
+  mode: interpretive
+  content: A procurement forecast can lower its error on historical demand while costly stockouts persist. The service
+    measure deserves its own column too.
+  structured:
+    source_published_at: '2026-11-24'
+    interpretation: true
+  source_refs:
+  - uri: https://openai.com/index/perplexity-and-intelligence/
+    quote_or_span: Loss chart and footnotes on data selection, tokenization and fixed snapshot
+    ref_type: chunk
+  - uri: https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+    quote_or_span: Original November 24 analysis and dated November 30 change note identifying the original estimate
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-LOSS-falsification_test
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-loss
+  lens_id: falsification_test
+  mode: synthetic
+  content: If the proxy improves while repeated runs show flat completion at fixed spend, the proxy alone gives this
+    team no reason to switch models.
+  structured:
+    source_published_at: '2026-11-24'
+    interpretation: true
+  source_refs:
+  - uri: https://openai.com/index/perplexity-and-intelligence/
+    quote_or_span: Loss chart and footnotes on data selection, tokenization and fixed snapshot
+    ref_type: chunk
+  - uri: https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/
+    quote_or_span: Original November 24 analysis and dated November 30 change note identifying the original estimate
+    ref_type: chunk
+  confidence: medium
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-PATCH-source_gist
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-patch
+  lens_id: source_gist
+  mode: extractive
+  content: LangGraph CLI 0.4.44 shipped on November 25. Before the fix, updating a deployment from a project with
+    no local secret values sent an empty list. The service already interpreted that list as an instruction to preserve
+    the current values. The new client omits the field on update.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44
+    quote_or_span: Release notes, entry for pull request 9737
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9737
+    quote_or_span: Summary, test plan and captures of create and update requests against a local server
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-PATCH-claims_and_bets
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-patch
+  lens_id: claims_and_bets
+  mode: interpretive
+  content: A difference in a request body can be inconsequential to the current server even when it is worth fixing
+    in the client.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44
+    quote_or_span: Release notes, entry for pull request 9737
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9737
+    quote_or_span: Summary, test plan and captures of create and update requests against a local server
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-PATCH-mechanism_extraction
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-patch
+  lens_id: mechanism_extraction
+  mode: abstractive
+  content: The same field behaves differently on create, where the service requires it even if the list is empty.
+    An update with real values still sends them. The maintainers captured the outgoing requests against a local server
+    and added cases for the empty and populated update paths.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44
+    quote_or_span: Release notes, entry for pull request 9737
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9737
+    quote_or_span: Summary, test plan and captures of create and update requests against a local server
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-PATCH-risk_and_caveats
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-patch
+  lens_id: risk_and_caveats
+  mode: critique
+  content: The old request looked like a request to erase the values. It preserved them on the service described in
+    the patch. The release fixes what the client expresses. It reports no lost credentials.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: false
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44
+    quote_or_span: Release notes, entry for pull request 9737
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9737
+    quote_or_span: Summary, test plan and captures of create and update requests against a local server
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-PATCH-reusable_pattern
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-patch
+  lens_id: reusable_pattern
+  mode: interpretive
+  content: For an optional field, test omission, an empty value and a real value. Do that separately for create and
+    update.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44
+    quote_or_span: Release notes, entry for pull request 9737
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9737
+    quote_or_span: Summary, test plan and captures of create and update requests against a local server
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-PATCH-adoption_action
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-patch
+  lens_id: adoption_action
+  mode: synthetic
+  content: Capture create and update requests locally using dummy values. Pair the request assertions with a stateful
+    fixture. An update with no local values must leave an existing remote value alone.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44
+    quote_or_span: Release notes, entry for pull request 9737
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9737
+    quote_or_span: Summary, test plan and captures of create and update requests against a local server
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-PATCH-systems_thinking
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-patch
+  lens_id: systems_thinking
+  mode: synthetic
+  content: Local settings build a request. The operation determines how the server interprets a missing or empty field.
+    The stored value is the last place to check.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44
+    quote_or_span: Release notes, entry for pull request 9737
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9737
+    quote_or_span: Summary, test plan and captures of create and update requests against a local server
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-PATCH-transferable_principle
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-patch
+  lens_id: transferable_principle
+  mode: interpretive
+  content: An empty list of notification recipients can mean clear on one endpoint and preserve on another. A JSON
+    diff cannot make that decision for the API owner.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44
+    quote_or_span: Release notes, entry for pull request 9737
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9737
+    quote_or_span: Summary, test plan and captures of create and update requests against a local server
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-PATCH-falsification_test
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-patch
+  lens_id: falsification_test
+  mode: synthetic
+  content: If a tested service treats omission differently from an empty list on update, do not assume the compatibility
+    that LangGraph’s control plane provided.
+  structured:
+    source_published_at: '2026-11-25'
+    interpretation: true
+  source_refs:
+  - uri: https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44
+    quote_or_span: Release notes, entry for pull request 9737
+    ref_type: chunk
+  - uri: https://github.com/langchain-ai/langgraph/pull/9737
+    quote_or_span: Summary, test plan and captures of create and update requests against a local server
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-OLDCC-source_gist
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-oldcc
+  lens_id: source_gist
+  mode: abstractive
+  content: Claude Code 2.1.329 shipped November 19.
+  source_refs:
+  - uri: https://github.com/anthropics/claude-code/releases/tag/v2.1.329
+    quote_or_span: GitHub release date
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified
+- id: MTRX-W48-PAX-source_gist
+  matrix_run_id: MTRX-W48-what-matched
+  source_item_id: src-w48-pax
+  lens_id: source_gist
+  mode: abstractive
+  content: Pydantic reports single-run averages of 58.5 for Pax and 58.2 for OpenCode across eight models on SWE81,
+    with a relaxed rescore for Sol and Opus.
+  source_refs:
+  - uri: https://pydantic.dev/articles/pax-harness-beta
+    quote_or_span: Harness-Bench SWE81 figures and qualifications below the model score chart
+    ref_type: chunk
+  confidence: high
+  faithfulness_status: passed
+  status: verified

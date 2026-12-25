@@ -200,7 +200,7 @@ event payloads and emitter cross-checks. Round 5 closes the loop with
 a replay command per repo: the engineering claim is that a Run record
 plus its event ledger can be verified at any later point, not just at
 write time. For a deterministic pipeline that claim is byte-replay;
-for an LLM-agent pipeline like ai-field-brief it is equivalence — the
+for an LLM-agent pipeline like ai-field-brief it is equivalence, the
 recorded preconditions still hold and the artifacts still exist with
 the same content.
 

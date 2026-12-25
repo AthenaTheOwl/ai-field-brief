@@ -68,11 +68,11 @@ Graduation past v0.1.0 requires `human_approval`. The
 
 ## alternatives
 
-- Implicit reuse (copy-paste across roles) — three copies diverge
+- Implicit reuse (copy-paste across roles): three copies diverge
   in three weeks.
-- Un-versioned playbooks — a SKILL update silently changes
+- Un-versioned playbooks: a SKILL update silently changes
   downstream behavior.
-- Graduate every recurrence on first occurrence — a pattern is
+- Graduate every recurrence on first occurrence: a pattern is
   not a skill until it recurs (three-recurrence rule).
 
 ## rationale
@@ -87,14 +87,14 @@ and the matching DEC, a human signs off, and the patch lands.
 
 ## evidence
 
-- `specs/0010-cognitive-delivery-control-plane/requirements.md` —
+- `specs/0010-cognitive-delivery-control-plane/requirements.md`:
   R-CDCP-007 acceptance.
-- `.agents/skills/run-weekly-brief/SKILL.md` — v0.1.0, the first
+- `.agents/skills/run-weekly-brief/SKILL.md`: v0.1.0, the first
   graduated skill.
-- `.agents/skills/install-cdcp-governance/SKILL.md` — second
+- `.agents/skills/install-cdcp-governance/SKILL.md`: second
   graduated skill (promoted in 2026-W21 dream pass).
-- `.agents/roles/learning.skill-curator/` — the owning role.
-- `../athena-site/ops/schemas/skill.schema.json` — the cross-repo
+- `.agents/roles/learning.skill-curator/`: the owning role.
+- `../athena-site/ops/schemas/skill.schema.json`: the cross-repo
   contract.
 
 ## rollback

@@ -8,7 +8,7 @@ matrix_run_id: MTRX-W30-behavioral-proof
 
 # Green dashboards stopped counting as proof
 
-**Week 30 through 2026-07-25 - Vol. 13**
+**Week 30 through 2026-07-25, Vol. 13**
 
 ## Field thesis
 

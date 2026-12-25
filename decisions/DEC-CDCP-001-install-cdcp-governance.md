@@ -80,11 +80,11 @@ reference.
 
 ## alternatives
 
-- Spec-only discipline — already in place; records no audit trail
+- Spec-only discipline: already in place; records no audit trail
   for decisions.
-- Framework stack (LangGraph, CrewAI, Strands) — framework soup; does
+- Framework stack (LangGraph, CrewAI, Strands): framework soup; does
   not change behavior the gates check.
-- 12-screen control-plane SaaS — premature; markdown ledgers cover
+- 12-screen control-plane SaaS: premature; markdown ledgers cover
   the audit-trail need at current artifact volume.
 
 ## rationale
@@ -98,11 +98,11 @@ from the start and turns the discipline into executable gates.
 
 ## evidence
 
-- `specs/0010-cognitive-delivery-control-plane/` — the spec ledger
+- `specs/0010-cognitive-delivery-control-plane/`: the spec ledger
   this DEC resolves.
-- `../athena-site/ops/control-plane.md` — the cross-repo charter that
+- `../athena-site/ops/control-plane.md`: the cross-repo charter that
   names the six artifact types.
-- `../athena-site/ops/schemas/decision.schema.json` — the contract
+- `../athena-site/ops/schemas/decision.schema.json`: the contract
   this DEC parses against.
 
 ## rollback

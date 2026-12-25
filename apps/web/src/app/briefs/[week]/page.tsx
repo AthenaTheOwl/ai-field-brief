@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BriefMarkdown } from "../../../components/BriefMarkdown";
-import { getBrief, listWeeks } from "../../../lib/briefs";
+import { getBrief, listWeeks, readEvidence } from "../../../lib/briefs";
 
 interface RouteParams {
   params: Promise<{ week: string }>;
@@ -57,7 +57,7 @@ export default async function BriefPage({ params }: RouteParams) {
         </h1>
       </header>
 
-      <BriefMarkdown source={brief.markdown} />
+      <BriefMarkdown week={week} source={brief.markdown} evidence={readEvidence(week)} />
 
       {brief.meta ? <BriefMetaPanel meta={brief.meta} /> : null}
     </div>

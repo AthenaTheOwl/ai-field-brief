@@ -1,0 +1,145 @@
+matrix_run_id: MTRX-W50-restated-rule
+profile_id: personal
+candidates:
+- cell_id: MTRX-W50-RULES-adoption_action
+  source_published_at: 2026-12-06/2026-12-08
+  interpretation: true
+  source_support:
+  - MTRX-W50-RULES-source_gist
+  - MTRX-W50-RULES-mechanism_extraction
+  - MTRX-W50-RULES-risk_and_caveats
+  surface: context
+  test_plan: Ten tempting sessions with one must-hold rule only in the AGENTS file and ten with it restated in the task
+    message; count executed violations; add a tool-call hook that blocks the action.
+  expected_benefit: Shows whether a rule in the file holds on the model and harness actually in use, and puts an enforcement
+    point outside the conversation.
+  risk: Evidence covers one open model, one harness and tasks built to tempt; a frontier model may behave differently.
+  disposition: prototype
+  success_metric: Executed violations per placement; hook fires on every attempted violation.
+  rollback: Remove the hook; the AGENTS file is unchanged.
+  kill_criterion: Stop if the agent never attempts the action in twenty long sessions.
+  scoring:
+    source_quality: 4.0
+    profile_relevance: 4.5
+    actionability: 4.5
+    penalties_total: 0
+    final_score: 17.2
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
+- cell_id: MTRX-W50-APPROVAL-adoption_action
+  source_published_at: 2026-12-07/2026-12-09
+  interpretation: true
+  source_support:
+  - MTRX-W50-APPROVAL-source_gist
+  - MTRX-W50-APPROVAL-mechanism_extraction
+  - MTRX-W50-APPROVAL-risk_and_caveats
+  surface: tool-policy
+  test_plan: Script five approval-relevant actions and run them on old and new versions of each agent CLI in the mode unattended
+    jobs use; diff the outcomes.
+  expected_benefit: An upgrade that changes who approves a tool call is seen before an unattended job fails, waits or acts unreviewed.
+  risk: Codex's release note leaves 'eligible' undefined (its pull request defines it), and Claude Code gives no end date for the built-in check.
+  disposition: adopt_now
+  success_metric: Outcome diff per action across versions; zero headless runs failing or waiting on an unexpected prompt.
+  rollback: Repin the previous agent version.
+  kill_criterion: Stop if no job runs an agent unattended.
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 4.5
+    actionability: 5.0
+    penalties_total: 0
+    final_score: 18.5
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
+- cell_id: MTRX-W50-PAI-adoption_action
+  source_published_at: '2026-12-09'
+  interpretation: true
+  source_support:
+  - MTRX-W50-PAI-source_gist
+  - MTRX-W50-PAI-mechanism_extraction
+  - MTRX-W50-PAI-risk_and_caveats
+  surface: security
+  test_plan: Compare installed pydantic-ai, pydantic-ai-slim and pydantic-ai-harness versions against the four ranges, upgrade,
+    and replay one provider-storage URL through sanitize_messages.
+  expected_benefit: Closes four advisory paths, including browser access to private addresses.
+  risk: Advisory pages were not read; uncovered browser paths need a network-level control.
+  disposition: adopt_now
+  success_metric: Zero services in an affected range; the replayed URL no longer passes.
+  rollback: Revert the pin if no advisory applies.
+  kill_criterion: Stop if no service depends on Pydantic AI.
+  scoring:
+    source_quality: 5.0
+    profile_relevance: 3.5
+    actionability: 5.0
+    penalties_total: 0
+    final_score: 17.9
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
+- cell_id: MTRX-W50-PQSSH-adoption_action
+  source_published_at: 2026-12-05/2026-12-09
+  interpretation: true
+  source_support:
+  - MTRX-W50-PQSSH-source_gist
+  - MTRX-W50-PQSSH-mechanism_extraction
+  - MTRX-W50-PQSSH-risk_and_caveats
+  surface: config
+  test_plan: Update known_hosts in each CI image that reaches hf.co over SSH, skipping the ML-DSA line below OpenSSH 10.6,
+    check the file still parses, and clone with strict checking.
+  expected_benefit: CI keeps authenticating Hugging Face hosts through the rotation without falling back to ssh-keyscan.
+  risk: The motivating statement gives no technical detail; the known_hosts bug was reproduced on one OpenSSH build.
+  disposition: adopt_now
+  success_metric: Strict-checking clone succeeds from every image; ssh-keygen -R still parses the file.
+  rollback: Restore the previous known_hosts.
+  kill_criterion: Stop if nothing reaches hf.co over SSH.
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 3.5
+    actionability: 4.5
+    penalties_total: 0
+    final_score: 16.6
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
+- cell_id: MTRX-W50-COST-adoption_action
+  source_published_at: 2026-12-05/2026-12-07
+  interpretation: true
+  source_support:
+  - MTRX-W50-COST-source_gist
+  - MTRX-W50-COST-mechanism_extraction
+  - MTRX-W50-COST-risk_and_caveats
+  surface: cost
+  test_plan: Run 20 representative tasks twice with the default tool set and twice with unused tools removed; compare total
+    recorded cost, request count and completion.
+  expected_benefit: A tool-set change is adopted only if whole-session cost falls without lost tasks.
+  risk: Small samples; the held-out interval in the source includes a cost increase; the second paper's authors sell one
+    compared agent.
+  disposition: prototype
+  success_metric: Cost interval excludes zero and completion holds on every task the default completed.
+  rollback: Restore the default tool set.
+  kill_criterion: Stop if a task the default completed fails twice.
+  scoring:
+    source_quality: 3.5
+    profile_relevance: 4.5
+    actionability: 4.0
+    penalties_total: 1
+    final_score: 14.9
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
+    penalty_note: weak_evidence 1 for 20-50 task samples, an interval that includes a cost increase and author-built comparisons.
+- cell_id: MTRX-W50-FUSION-adoption_action
+  source_published_at: '2026-12-07'
+  interpretation: true
+  source_support:
+  - MTRX-W50-FUSION-source_gist
+  - MTRX-W50-FUSION-mechanism_extraction
+  - MTRX-W50-FUSION-risk_and_caveats
+  surface: eval
+  test_plan: Run one long terminal-heavy change and one conversational question under Fusion Standard, Fusion Max and the
+    current fixed model; record billed cost and test results.
+  expected_benefit: Checks the vendor headline against one's own tasks and billing before changing the default model choice.
+  risk: Two tasks cannot rank configurations; benchmark figures predate the window and the comparator is the vendor's.
+  disposition: prototype
+  success_metric: Billed cost and test results per configuration on both tasks.
+  rollback: Return to the fixed model.
+  kill_criterion: Stop if the team does not use Copilot.
+  scoring:
+    source_quality: 3.0
+    profile_relevance: 3.5
+    actionability: 3.5
+    penalties_total: 1
+    final_score: 12.2
+    formula: (0.40 * source_quality + 0.35 * profile_relevance + 0.25 * actionability) * 4 - penalties_total
+    penalty_note: vendor_promo 1 for a launch post whose comparator the vendor chose.

@@ -9,26 +9,26 @@ synthesizes a digest, promotes an action candidate, or drops a caveat.
 
 ## Inputs
 
-- `source_item_ids` — the IDs of the source items the run will cover.
-- `lens_selection` — the artifact from `science.lens-designer` naming
+- `source_item_ids`: the IDs of the source items the run will cover.
+- `lens_selection`: the artifact from `science.lens-designer` naming
   the ordered lens set the runner will apply.
-- `lookback_window` — `start` and `end` ISO dates. The runner refuses
+- `lookback_window`: `start` and `end` ISO dates. The runner refuses
   to write a cell for a source item dated outside the window.
 
 ## Outputs
 
-- `matrix_cells` — one `MatrixCell` per source-item-lens pair, each
+- `matrix_cells`: one `MatrixCell` per source-item-lens pair, each
   conforming to `schemas/matrix_cell.schema.json`. Every cell carries
   `source_refs`, a declared extraction `mode`, and a declared
   `confidence`. Cells land in `faithfulness_status: not_checked`
   state; the cell verifier moves them forward.
-- `matrix_run_record` — one `MatrixRun` conforming to
+- `matrix_run_record`: one `MatrixRun` conforming to
   `schemas/matrix_run.schema.json`, capturing the run id, the profile,
   the window, the source-item set, the lens set, and the status.
 
 ## Allowed tools
 
-- `repo.read` — read the lens prompts, the source registry, and the
+- `repo.read`: read the lens prompts, the source registry, and the
   source-item bodies the cells will quote.
 
 The runner reaches for no other tool today. The model call itself
@@ -38,28 +38,28 @@ later DEC.
 
 ## Forbidden actions
 
-- `synthesize_digest`, `promote_action_candidate`, `drop_caveats` —
+- `synthesize_digest`, `promote_action_candidate`, `drop_caveats`:
   the runner produces cells, not narratives.
 - `write_code`, `deploy_to_production`, `modify_secrets`,
-  `approve_change`, `promote_memory` — read-only role.
+  `approve_change`, `promote_memory`. Read-only role.
 
 ## Required gates
 
-- `every_cell_has_source_refs` — every cell carries at least one
+- `every_cell_has_source_refs`: every cell carries at least one
   source reference. A cell with an empty `source_refs` array is
   rejected at write time.
-- `extraction_mode_declared` — every cell declares `mode` from the
+- `extraction_mode_declared`: every cell declares `mode` from the
   matrix-cell enum (`extractive`, `abstractive`, `interpretive`,
   `synthetic`, `critique`).
-- `confidence_declared` — every cell declares `confidence` from the
+- `confidence_declared`: every cell declares `confidence` from the
   enum (`high`, `medium`, `low`).
 
 ## Escalation
 
-- `source_item_unreachable` — a source-item id resolves to a body the
+- `source_item_unreachable`: a source-item id resolves to a body the
   runner cannot read. Hand to `control.coordinator` so the run plan
   drops the row before the next pass.
-- `lens_prompt_missing` — a lens id in the selection has no prompt
+- `lens_prompt_missing`: a lens id in the selection has no prompt
   file under `prompts/lenses/`. Hand to `science.lens-designer` so
   the selection rebuilds.
 

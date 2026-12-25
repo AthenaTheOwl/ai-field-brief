@@ -6,16 +6,16 @@ are gated on schemas that already exist.
 
 ## Contracts
 
-- `schemas/source-item.schema.json` — canonical shape for any item ingested
+- `schemas/source-item.schema.json`: canonical shape for any item ingested
   from any source type (RSS, podcast, YouTube, article, vendor changelog,
   arXiv, HF Papers, inbox-forward, Slack/Discord, Twitter/X, Reddit, HN,
   GitHub releases, generic webhook).
-- `schemas/transcript.schema.json` — diarized transcript for audio/video.
-- `schemas/citation.schema.json` — citation pointing into a source-item's
+- `schemas/transcript.schema.json`: diarized transcript for audio/video.
+- `schemas/citation.schema.json`: citation pointing into a source-item's
   raw text or a transcript span; required on every claim in a published
   brief (R-BOOT-004).
-- `schemas/provenance.schema.json` — fetcher, fetched_at, source_id,
-  source_version — survives into brief citations (R-BOOT-002).
+- `schemas/provenance.schema.json`: fetcher, fetched_at, source_id,
+  source_version, all surviving into brief citations (R-BOOT-002).
 
 Each schema has a sibling `*.fixtures.json` covering the seven seed source
 types from `specs/0000-bootstrap/tasks.md`:

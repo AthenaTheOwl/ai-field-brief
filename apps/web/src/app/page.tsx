@@ -13,56 +13,13 @@ export default function HomePage() {
     <div className="min-h-screen bg-white text-neutral-900 dark:bg-neutral-950 dark:text-neutral-100">
       <SiteNav tagline="weekly AI digest with concrete moves" />
       <main className="mx-auto max-w-3xl space-y-12 px-4 py-12">
-        <section className="space-y-4">
-          <h1 className="text-4xl font-semibold tracking-tight">
-            ai-field-brief
-          </h1>
+        <header className="space-y-3">
+          <h1 className="text-4xl font-semibold tracking-tight">AI Field Brief</h1>
           <p className="text-lg text-neutral-700 dark:text-neutral-200">
-            A weekly AI digest for builder-TPMs. Each pick names one
-            thing to do before next Friday and shows the artifact — a
-            contract test, an incident runbook, a procurement
-            checklist, a unit-economics table, a judge prompt.
+            A weekly letter about building with AI. Pick a claim, open the evidence beside it,
+            and try the test on your own system.
           </p>
-          <p className="text-neutral-600 dark:text-neutral-300">
-            Sources curated for primary-source signal: Anthropic,
-            OpenAI, Latent Space, Simon Willison, Dwarkesh, Eugene
-            Yan, Hamel Husain, Applied LLMs, plus a small set of
-            strategy reads.
-          </p>
-        </section>
-
-        <section className="space-y-4">
-          <h3 className="text-sm font-medium uppercase tracking-wide text-neutral-500">
-            what makes this different
-          </h3>
-          <ul className="space-y-3 text-neutral-700 dark:text-neutral-200">
-            <li>
-              <strong className="font-medium">
-                Concrete moves, not summaries.
-              </strong>{" "}
-              Every pick ends with one move you can run this week, and
-              the worked artifact that goes with it.
-            </li>
-            <li>
-              <strong className="font-medium">
-                Voice-lint enforced.
-              </strong>{" "}
-              The eight-gate CI runs <code>scripts/voice_lint.py</code>{" "}
-              against every brief. The banlist covers the usual AI
-              cadence and the antithetical-reversal patterns; failure
-              blocks the merge.
-            </li>
-            <li>
-              <strong className="font-medium">
-                Primary-source curated.
-              </strong>{" "}
-              The source list lives in{" "}
-              <code>sources/registry.yaml</code> with lane, cadence,
-              and quality tags. Selection rule: each entry has a
-              verifiable tie to a tier-one operator.
-            </li>
-          </ul>
-        </section>
+        </header>
 
         {latest ? (
           <section className="space-y-3 rounded border border-neutral-200 p-6 dark:border-neutral-800">
@@ -76,14 +33,14 @@ export default function HomePage() {
               </Link>
             </h2>
             <p className="text-sm text-neutral-600 dark:text-neutral-300">
-              {formatBriefActivity(latest.meta)}
+              {latest.meta?.summary || formatBriefActivity(latest.meta)}
             </p>
             <p>
               <Link
                 href={`/briefs/${latest.week}`}
                 className="text-sm font-medium hover:underline"
               >
-                read →
+                Read the issue →
               </Link>
             </p>
           </section>
@@ -94,7 +51,7 @@ export default function HomePage() {
             what's in the archive
           </h3>
           <ul className="space-y-2 text-neutral-700 dark:text-neutral-200">
-            {briefs.slice(0, 10).map((b) => (
+            {briefs.slice(1, 11).map((b) => (
               <li key={b.week}>
                 <Link
                   href={`/briefs/${b.week}`}
@@ -108,7 +65,7 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
-          {briefs.length > 10 ? (
+          {briefs.length > 11 ? (
             <Link href="/briefs" className="text-sm hover:underline">
               see all {briefs.length} →
             </Link>

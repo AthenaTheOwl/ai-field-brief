@@ -1,0 +1,59 @@
+matrix_run_id: MTRX-W51-second-column
+profile_id: personal
+candidates:
+- cell_id: MTRX-W51-TEAM-adoption_action
+  source_support:
+  - MTRX-W51-TEAM-source_gist
+  - MTRX-W51-TEAM-claims_and_bets
+  - MTRX-W51-TEAM-mechanism_extraction
+  - MTRX-W51-TEAM-reusable_pattern
+  - MTRX-W51-TEAM-risk_and_caveats
+  - MTRX-W51-TEAM-systems_thinking
+  - MTRX-W51-TEAM-transferable_principle
+  - MTRX-W51-TEAM-falsification_test
+  surface: experiment
+  proposed_action: Select a fixed search job. Tune both designs under equal development and spending allowances.
+    Compare held-out accepted answers, cost and time.
+  test_plan: Select a fixed search job. Tune both designs under equal development and spending allowances. Compare
+    held-out accepted answers, cost and time.
+  expected_benefit: Avoid paying for a worker when the single agent can use the same workflow.
+  risk: A tuned team might win on a weaker model even when it loses on a stronger one.
+  disposition: prototype
+  success_metric: Accepted answers, dollars per query and deadline misses on matched holdouts.
+  rollback: Retain current routing.
+  kill_criterion: Discard results if either arm saw held-out questions during design.
+  confidence: high
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 4.5
+    actionability: 4.5
+    penalties_total: 0
+    final_score: 18.0
+- cell_id: MTRX-W51-PAIR-adoption_action
+  source_support:
+  - MTRX-W51-PAIR-source_gist
+  - MTRX-W51-PAIR-claims_and_bets
+  - MTRX-W51-PAIR-mechanism_extraction
+  - MTRX-W51-PAIR-reusable_pattern
+  - MTRX-W51-PAIR-risk_and_caveats
+  - MTRX-W51-PAIR-systems_thinking
+  - MTRX-W51-PAIR-transferable_principle
+  - MTRX-W51-PAIR-falsification_test
+  surface: eval
+  proposed_action: Have a domain owner label matched order histories that change one policy transition. Compare
+    the judge with the normal history and with a checked state.
+  test_plan: Have a domain owner label matched order histories that change one policy transition. Compare the
+    judge with the normal history and with a checked state.
+  expected_benefit: Detect a judge that gives the same answer on both sides of a policy change.
+  risk: Gold state may be expensive or unavailable in production.
+  disposition: prototype
+  success_metric: Correct verdicts on both sides, by state condition.
+  rollback: Keep human sign-off.
+  kill_criterion: Exclude a pair if reviewers disagree on its decisive event.
+  confidence: high
+  scoring:
+    source_quality: 4.5
+    profile_relevance: 4.5
+    actionability: 4.0
+    penalties_total: 0
+    final_score: 17.5

@@ -17,7 +17,7 @@ models and review reports, never patches.
   `decisions/DEC-SEC-*-threat-model-*.md` when the surface is a
   revision of an existing one. The new model carries a `supersedes`
   pointer.
-- Schema changes — when a `packages/db/src/schema/` file changes,
+- Schema changes: when a `packages/db/src/schema/` file changes,
   the threat-modeler reviews the tenant-id propagation and the audit
   trail before signing off.
 
@@ -37,7 +37,7 @@ models and review reports, never patches.
 
 ## Allowed tools
 
-- `repo.read` — the threat-modeler is a read-only role. It reads
+- `repo.read`: the threat-modeler is a read-only role. It reads
   specs, design docs, schema files, and prior threat models. It
   writes no code; the matching DEC is drafted in a separate role
   hand-off to `product.spec-writer`.

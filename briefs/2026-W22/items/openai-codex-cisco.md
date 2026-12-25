@@ -18,7 +18,7 @@ day later with the line that Codex reduced requirements analysis
 
 The coding-agent rollout case is the new "AI strategy" conference
 keynote. Two paired vendor case studies in 48 hours from a single
-lab is the playbook signal — expect every Fortune 500 to publish
+lab is the playbook signal, so expect every Fortune 500 to publish
 one in 2026.
 
 ## Action surface
