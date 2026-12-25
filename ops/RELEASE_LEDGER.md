@@ -373,3 +373,22 @@ Fifteen Python publication checks and the lint, typecheck, test and production b
   - `ops/run-records/run-w51-20261220.json` binds to d809bf4490f8c3dd1cbc4efce0fffc8f2d0d86da.
     The local replay under `ops/replay-records/run-w51-20261220/` found equivalent artifacts.
     It compares the recorded files without rerunning a model.
+
+## 2026-12-25 — beeb590 brief: publish the 2026-W52 field brief
+
+- scope: W52, December 19 through 25, in the full format: six Top signals, 24 cells and all ten sections.
+  Items the W51 notebook recorded for December 19 and 20 are not repeated as new.
+- acceptance: a second reader checked about 250 claims against the fetched primaries and flagged 22; each
+  was corrected before publication; record in `ops/w52/skeptic-review.json`.
+- proof:
+  - eighteen repository gates passed locally, including `cadence_check` and `voice_lint`. Disclosure
+    validation used a fresh export of the tracked and new files, so ignored research downloads were outside
+    the tree.
+  - the CI test selection passed, 354 passed and 40 skipped; workspace lint, typecheck, tests and the
+    production build passed
+  - 110 of 110 quoted spans verified verbatim against live sources
+  - the locally built page shows all ten sections and resolves the 24 evidence notes in six groups
+  - `ops/run-records/run-w52-20261225.json` binds to beeb5906be9d1f99047636088b434f89932b7e49
+  - the replay record under `ops/replay-records/run-w52-20261225/` reports equivalent at that commit; it
+    compares the recorded files without rerunning a model
+- publication: pull request for branch CI; this record does not claim a deployment or email delivery.
