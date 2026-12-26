@@ -50,7 +50,9 @@ def fallback_check(cell: dict[str, Any], schema: dict[str, Any]) -> list[str]:
         allowed = props[key].get("enum")
         if allowed and value not in allowed:
             errors.append(f"'{value}' is not one of {allowed} for '{key}'")
-    ref_enum = props["source_refs"]["items"]["properties"]["ref_type"]["enum"]
+    ref_props = props["source_refs"]["items"]["properties"]
+    ref_enum = ref_props["ref_type"]["enum"]
+    depth_enum = ref_props["read_depth"]["enum"]
     for ref in cell.get("source_refs") or []:
         if not isinstance(ref, dict):
             errors.append("source_refs entry is not a mapping")
@@ -60,6 +62,8 @@ def fallback_check(cell: dict[str, Any], schema: dict[str, Any]) -> list[str]:
                 errors.append(f"source_refs entry missing '{key}'")
         if ref.get("ref_type") not in ref_enum:
             errors.append(f"'{ref.get('ref_type')}' is not one of {ref_enum} for 'ref_type'")
+        if "read_depth" in ref and ref["read_depth"] not in depth_enum:
+            errors.append(f"'{ref['read_depth']}' is not one of {depth_enum} for 'read_depth'")
     return errors
 
 

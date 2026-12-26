@@ -83,9 +83,13 @@ weekly pass. Read this top-to-bottom before starting.
    `claims_and_bets`, `mechanism_extraction`. Each cell records:
    source-item id, lens id, extraction mode, answer text, source
    refs (every claim cites a span), confidence (`high`/`medium`/
-   `low`), and `faithfulness_status: not_checked`. Cells land in the
-   run-evidence path so the brief generation can reference them
-   later. The cell shape matches `schemas/matrix_cell.schema.json`;
+   `low`), and `faithfulness_status: not_checked`. Each source ref also
+   records `read_depth`: `full` (whole body read), `partial` (named
+   sections read), `snippet` (a search excerpt or third-party abstract)
+   or `title_only`. A source whose body could not be fetched stays at
+   `snippet` or `title_only` and does not produce a finding on its own.
+   Cells land in the run-evidence path so the brief generation can
+   reference them later. The cell shape matches `schemas/matrix_cell.schema.json`;
    the lens prompts live at `prompts/lenses/`. This step pins to the
    `science.matrix-runner` role; see
    `.agents/roles/science.matrix-runner/instructions.md` for the

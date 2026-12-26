@@ -32,6 +32,7 @@ example_cell:
     - uri: source://article_agent_runtime_checkpointing_2026_05_24
       quote_or_span: section describing durable run snapshots and checkpoint restore
       ref_type: chunk
+      read_depth: partial
   confidence: medium
   faithfulness_status: passed
   status: verified
