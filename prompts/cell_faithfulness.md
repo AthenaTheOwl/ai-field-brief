@@ -17,6 +17,11 @@ Check:
 - too generic to be useful
 - action recommendation not supported by the source
 
+A passage supports a claim only if the passage would be wrong when the
+claim is wrong. A real citation that supports a different claim does not
+support this one. A cell whose sources were seen only as a snippet or a
+title cannot pass.
+
 Verdict:
 - PASS
 - PATCH_CELL

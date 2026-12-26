@@ -25,6 +25,8 @@ Quality gates before publish:
 
 - source link exists and resolves
 - faithfulness pass completed for every cell that feeds the digest
+- no cited cell rests only on `snippet` or `title_only` sources; after
+  2026-W52 every source ref records `read_depth` (DEC-MTRX-010)
 - duplicate check completed
 - no forced action angle: when a source has nothing actionable, it
   belongs in Archive notes, not Top signals
@@ -68,7 +70,11 @@ is gated by a role contract under `.agents/roles/`.
   mechanisms, implementation_details, contradictions, open_questions,
   risks, caveats, notable_terms. Lenses: `source_gist`,
   `claims_and_bets`, `mechanism_extraction`. Role:
-  `science.matrix-runner`.
+  `science.matrix-runner`. Each cell source ref records `read_depth`:
+  `full` (whole body read), `partial` (named sections read), `snippet`
+  (a search excerpt or third-party abstract) or `title_only`. A source
+  whose body could not be fetched stays at `snippet` or `title_only` and
+  does not produce a finding on its own.
 - **Pass 2: Faithfulness audit.** For every Pass 1 cell, run the
   seven-question check in `prompts/cell_faithfulness.md`: unsupported
   claim, overstated certainty, missing caveat, invented consensus,

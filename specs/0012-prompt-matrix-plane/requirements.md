@@ -340,3 +340,17 @@ Acceptance:
 - The gate runs in `.github/workflows/ci.yml` and appears in the
   AGENTS.md pre-commit list.
 
+### R-MTRX-020: cited cells rest on sources that were read
+
+WHEN a brief cites a matrix cell, THE SYSTEM SHALL reject a cell whose
+source refs are all declared `snippet` or `title_only`.
+
+Owner role: `science.cell-verifier`.
+
+Acceptance:
+- `schemas/matrix_cell.schema.json` accepts an optional `read_depth` on
+  each source ref: `full`, `partial`, `snippet` or `title_only`.
+- `scripts/validate_editorial_evidence.py` rejects an unknown value.
+- For issues after `2026-W52`, every source ref of a cited cell carries
+  `read_depth`.
+- Issues up to and including `2026-W52` pass without it.

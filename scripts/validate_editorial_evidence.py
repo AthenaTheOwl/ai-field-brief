@@ -4,6 +4,11 @@
 This gate checks reference integrity, not semantic entailment. The separate
 editorial review must read the claims against their source material. Original
 run records are not rewritten when an old issue receives a current backfill.
+
+It also checks the declared ``read_depth`` on each cited cell's sources: a
+cell resting only on snippets or titles fails, and issues after 2026-W52 must
+declare it on every source. The value is the author's record and is not
+verified against the source. See DEC-MTRX-010.
 """
 from __future__ import annotations
 
@@ -19,6 +24,10 @@ ROOT = Path(__file__).resolve().parents[1]
 WEEK = re.compile(r"^\d{4}-W\d{2}$")
 EVIDENCE = re.compile(r"^[ \t]*\*\*Evidence:?\*\*:?[ \t]*(.*)$", re.M | re.I)
 PLACEHOLDERS = {"todo", "tbd", "pending", "unknown", "placeholder"}
+READ_DEPTHS = ("full", "partial", "snippet", "title_only")
+UNREAD_DEPTHS = ("snippet", "title_only")
+# Issues up to and including this folder label predate the field.
+LAST_ISSUE_WITHOUT_READ_DEPTH = "2026-W52"
 FENCE = re.compile(r"^[ \t]*(`{3,}|~{3,})(.*)$")
 NUMERIC_HOST = re.compile(r"(?:0x[0-9a-f]+|[0-9]+)(?:\.(?:0x[0-9a-f]+|[0-9]+)){0,3}", re.I)
 
@@ -163,6 +172,13 @@ def check_brief(brief_dir: Path) -> list[str]:
                 errors.append(f"{prefix} has no public HTTP source URI")
             if not isinstance(span, str) or not span.strip() or span.strip().lower() in PLACEHOLDERS:
                 errors.append(f"{prefix} has no usable source span or locator")
+            if "read_depth" not in ref:
+                if label > LAST_ISSUE_WITHOUT_READ_DEPTH:
+                    errors.append(f"{prefix} has a source reference without read_depth")
+            elif ref["read_depth"] not in READ_DEPTHS:
+                errors.append(f"{prefix} has an unknown read_depth {ref['read_depth']!r}")
+        if all(isinstance(ref, dict) and ref.get("read_depth") in UNREAD_DEPTHS for ref in refs):
+            errors.append(f"{prefix} rests only on sources that were not read")
     return errors
 
 

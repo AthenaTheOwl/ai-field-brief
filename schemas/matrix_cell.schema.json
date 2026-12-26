@@ -70,6 +70,15 @@
               "line",
               "url"
             ]
+          },
+          "read_depth": {
+            "type": "string",
+            "enum": [
+              "full",
+              "partial",
+              "snippet",
+              "title_only"
+            ]
           }
         },
         "additionalProperties": false

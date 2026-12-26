@@ -21,7 +21,11 @@ synthesizes a digest, promotes an action candidate, or drops a caveat.
   conforming to `schemas/matrix_cell.schema.json`. Every cell carries
   `source_refs`, a declared extraction `mode`, and a declared
   `confidence`. Cells land in `faithfulness_status: not_checked`
-  state; the cell verifier moves them forward.
+  state; the cell verifier moves them forward. Each source ref records
+  `read_depth`: `full` (whole body read), `partial` (named sections
+  read), `snippet` (a search excerpt or third-party abstract) or
+  `title_only`. A source whose body could not be fetched stays at
+  `snippet` or `title_only` and does not produce a finding on its own.
 - `matrix_run_record`: one `MatrixRun` conforming to
   `schemas/matrix_run.schema.json`, capturing the run id, the profile,
   the window, the source-item set, the lens set, and the status.

@@ -13,8 +13,8 @@ gate = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(gate)
 
 
-def make_brief(tmp_path, cell=None, text="**Evidence:** CELL-1\n"):
-    brief = tmp_path / "briefs/2026-W20"
+def make_brief(tmp_path, cell=None, text="**Evidence:** CELL-1\n", week="2026-W20"):
+    brief = tmp_path / "briefs" / week
     (brief / "matrix").mkdir(parents=True)
     (brief / "brief.md").write_text(text, encoding="utf-8")
     if cell is None:
@@ -161,3 +161,45 @@ def test_fenced_binding_cannot_fill_a_real_signal_gap(tmp_path):
         "### 2. Second\n\n```markdown\n**Evidence:** CELL-1\n```\n"
     ))
     assert any("Second" in error and "no Evidence" in error for error in gate.check_brief(brief))
+
+
+def refs_at(*depths):
+    """One source reference per depth; None leaves read_depth off."""
+    refs = []
+    for depth in depths:
+        ref = {"uri": "https://example.com/paper", "quote_or_span": "Section 2"}
+        if depth is not None:
+            ref["read_depth"] = depth
+        refs.append(ref)
+    return refs
+
+
+def brief_at(tmp_path, depths, week):
+    text = "## Top signals\n\n### 1. Pick\n\n**Evidence:** CELL-1\n"
+    brief = make_brief(tmp_path, text=text, week=week)
+    change_cell(brief, "source_refs", refs_at(*depths))
+    return brief
+
+
+@pytest.mark.parametrize("week,depths", [
+    ("2026-W53", ("full", "snippet")),
+    ("2027-W01", ("partial",)),
+    ("2026-W52", (None,)),
+    ("2026-W52", ("snippet", None)),
+])
+def test_read_depth_accepts(tmp_path, week, depths):
+    assert gate.check_brief(brief_at(tmp_path, depths, week)) == []
+
+
+@pytest.mark.parametrize("week,depths,expected", [
+    ("2026-W20", ("snippet", "snippet"), "not read"),
+    ("2026-W20", ("title_only", "title_only"), "not read"),
+    ("2026-W53", ("snippet", "title_only"), "not read"),
+    ("2026-W20", ("skimmed",), "unknown read_depth"),
+    ("2026-W20", (["full"],), "unknown read_depth"),
+    ("2026-W53", ("full", None), "without read_depth"),
+    ("2027-W01", (None,), "without read_depth"),
+])
+def test_read_depth_rejects(tmp_path, week, depths, expected):
+    errors = gate.check_brief(brief_at(tmp_path, depths, week))
+    assert len(errors) == 1 and expected in errors[0], errors
