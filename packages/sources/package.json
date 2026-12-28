@@ -28,7 +28,7 @@
     "build": "echo \"@aifieldbrief/sources: source-only package, no build step\""
   },
   "devDependencies": {
-    "@types/node": "^22.10.1",
+    "@types/node": "^26.6.12",
     "typescript": "^5.6.3",
     "vitest": "^2.1.8"
   }
